@@ -4,5 +4,6 @@ import react from '@vitejs/plugin-react'
 // Set base to your repo name for GitHub Pages, e.g. '/b1-grammatik-trainer/'
 export default defineConfig({
   plugins: [react()],
-  base: '/b1-grammatik-trainer/',
+  base: '/b1-app/',
 })
+
