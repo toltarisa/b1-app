@@ -190,6 +190,32 @@
         ]
       },
       {
+        "t": "bsp",
+        "h": "Präsens in Aktion",
+        "paare": [
+          [
+            "Ich **lerne** jeden Abend eine halbe Stunde Vokabeln.",
+            "regelmäßig — Endung -e"
+          ],
+          [
+            "Du **sprichst** wirklich gut Deutsch.",
+            "e → i bei du"
+          ],
+          [
+            "Er **fährt** jeden Morgen mit dem Rad zur Arbeit.",
+            "a → ä bei er/sie/es"
+          ],
+          [
+            "Wir **sind** seit zwei Jahren in Berlin.",
+            "sein, unregelmäßig, bei wir aber einfach"
+          ],
+          [
+            "**Morgen** **fahre** ich nach Hamburg.",
+            "Präsens statt Futur — die Zeitangabe reicht"
+          ]
+        ]
+      },
+      {
         "t": "regel",
         "h": "Was es im Deutschen nicht gibt",
         "punkte": [
@@ -263,6 +289,49 @@
         ],
         "a": 1,
         "w": "*nehmen* → **nimmt** (unregelmäßig, doppeltes m)."
+      },
+      {
+        "t": "mc",
+        "f": "___ du schon fertig?",
+        "o": [
+          "Bist",
+          "Bin",
+          "Seid"
+        ],
+        "a": 0,
+        "w": "*sein* bei *du* → **bist**."
+      },
+      {
+        "t": "luecke",
+        "f": "Ich ___ (wissen) die Antwort leider nicht.",
+        "a": [
+          "weiß"
+        ],
+        "w": "*wissen* ist bei *ich* unregelmäßig: **weiß** (kein -e)."
+      },
+      {
+        "t": "mc",
+        "f": "Er ___ jeden Morgen die Zeitung.",
+        "o": [
+          "liest",
+          "lest",
+          "liesst"
+        ],
+        "a": 0,
+        "w": "*lesen* wechselt e → ie bei *er*: **liest** — nur ein s, trotz der Aussprache."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Satz — Präsens für die Zukunft:",
+        "chips": [
+          "morgen",
+          "fahre",
+          "ich",
+          "nach",
+          "hamburg"
+        ],
+        "a": "morgen fahre ich nach hamburg",
+        "w": "Steht die Zeitangabe zuerst, bleibt das Verb trotzdem auf Position 2 — *ich* rutscht nach hinten."
       }
     ]
   },
@@ -344,6 +413,32 @@
         "hinweis": "Im Plural heißt der Artikel immer die — egal welches Genus das Nomen im Singular hatte."
       },
       {
+        "t": "bsp",
+        "h": "Genus in Aktion",
+        "paare": [
+          [
+            "Die **Freundschaft** hält schon zehn Jahre.",
+            "Endung -schaft → die"
+          ],
+          [
+            "Der **Lehrer** kommt aus München.",
+            "Endung -er → der"
+          ],
+          [
+            "Das **Dokument** liegt auf dem Tisch.",
+            "Endung -ment → das"
+          ],
+          [
+            "Die **Kinder** spielen im Garten.",
+            "Plural: der Artikel ist immer die"
+          ],
+          [
+            "Der **Arbeitsplatz** ist modern.",
+            "Kompositum: Artikel vom letzten Wort"
+          ]
+        ]
+      },
+      {
         "t": "regel",
         "h": "Der wichtigste Lerntipp",
         "punkte": [
@@ -420,6 +515,44 @@
         ],
         "a": 0,
         "w": "Komposita nehmen den Artikel vom **letzten** Wort: der Platz → **der** Arbeitsplatz."
+      },
+      {
+        "t": "luecke",
+        "f": "___ (Artikel) Freundschaft dauert schon zehn Jahre.",
+        "a": [
+          "die"
+        ],
+        "w": "Endung *-schaft* → immer **die**."
+      },
+      {
+        "t": "mc",
+        "f": "Wie heißt der Plural von „die Frau“?",
+        "o": [
+          "die Fraue",
+          "die Frauen",
+          "die Frauens"
+        ],
+        "a": 1,
+        "w": "Feminine Nomen bilden den Plural meist mit **-(e)n**: die Frauen."
+      },
+      {
+        "t": "mc",
+        "f": "Welcher Artikel? ___ Universität",
+        "o": [
+          "der",
+          "die",
+          "das"
+        ],
+        "a": 1,
+        "w": "Endung *-tät* → immer **die**."
+      },
+      {
+        "t": "luecke",
+        "f": "Er spielt mit den ___ (Kind, Dativ Plural) im Park.",
+        "a": [
+          "kindern"
+        ],
+        "w": "Dativ Plural bekommt ein zusätzliches **-n**: den Kind**ern**."
       }
     ]
   },
@@ -559,6 +692,32 @@
         "hinweis": "Das Präfix trennt sich nur im Hauptsatz und im Imperativ. In allen anderen Fällen bleibt das Verb zusammen."
       },
       {
+        "t": "bsp",
+        "h": "Trennbare Verben in Aktion",
+        "paare": [
+          [
+            "Ich **rufe** dich heute Abend **an**.",
+            "Hauptsatz — Präfix trennt sich"
+          ],
+          [
+            "…, weil ich dich heute Abend **anrufe**.",
+            "Nebensatz — Verb bleibt zusammen"
+          ],
+          [
+            "Ich habe das Formular **ausgefüllt**.",
+            "Perfekt — ge- in der Mitte"
+          ],
+          [
+            "Vergiss nicht, den Herd **auszumachen**.",
+            "Infinitiv mit zu — zu in der Mitte"
+          ],
+          [
+            "**Steh** bitte früher **auf**!",
+            "Imperativ — Präfix trennt sich"
+          ]
+        ]
+      },
+      {
         "t": "regel",
         "h": "Der Hörtest",
         "punkte": [
@@ -637,6 +796,46 @@
         ],
         "a": "ich kaufe heute im supermarkt ein",
         "w": "Verb auf Position 2, Präfix ganz ans Ende."
+      },
+      {
+        "t": "luecke",
+        "f": "Ich habe gestern Abend lange ___ (fernsehen).",
+        "a": [
+          "ferngesehen"
+        ],
+        "w": "*fernsehen* ist trennbar: im Perfekt schiebt sich *ge-* in die Mitte: **ferngesehen**."
+      },
+      {
+        "t": "mc",
+        "f": "Er ist zufrieden, weil er heute früh ___.",
+        "o": [
+          "aufsteht",
+          "steht auf",
+          "auf steht"
+        ],
+        "a": 0,
+        "w": "Im Nebensatz bleibt das Verb zusammen: **aufsteht**."
+      },
+      {
+        "t": "luecke",
+        "f": "Ich habe keine Zeit, das Essen ___ (vorbereiten).",
+        "a": [
+          "vorzubereiten"
+        ],
+        "w": "Infinitiv mit *zu*: das *zu* rutscht in die Mitte: **vorzubereiten**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Hauptsatz:",
+        "chips": [
+          "sie",
+          "lädt",
+          "ihre",
+          "freunde",
+          "ein"
+        ],
+        "a": "sie lädt ihre freunde ein",
+        "w": "*einladen* ist trennbar — im Hauptsatz wandert *ein* ans Satzende."
       }
     ]
   },
@@ -751,6 +950,32 @@
         ]
       },
       {
+        "t": "bsp",
+        "h": "Possessivartikel in Aktion",
+        "paare": [
+          [
+            "Das ist **mein** Bruder und das ist **meine** Schwester.",
+            "Stamm gleich, Endung je nach Nomen"
+          ],
+          [
+            "Anna sucht **ihren** Schlüssel.",
+            "Anna = sie → ihr-, Schlüssel mask. Akk. → ihren"
+          ],
+          [
+            "Wir laden **unsere** Nachbarn ein.",
+            "wir → unser-, Plural Akkusativ → unsere"
+          ],
+          [
+            "Habt ihr **eure** Pässe dabei?",
+            "euer verliert das e vor einer Endung"
+          ],
+          [
+            "Sehr geehrter Herr Klein, ist das **Ihr** Schirm?",
+            "Höflichkeitsform — großgeschrieben"
+          ]
+        ]
+      },
+      {
         "t": "regel",
         "h": "ihr ist dreideutig",
         "punkte": [
@@ -830,6 +1055,48 @@
         ],
         "a": "ich habe meiner schwester geholfen",
         "w": "*helfen* + Dativ, *Schwester* feminin → **meiner**."
+      },
+      {
+        "t": "luecke",
+        "f": "Das Kind spielt mit ___ (sein) Ball.",
+        "a": [
+          "seinem"
+        ],
+        "w": "*Kind* = es → Stamm **sein-**. *mit* + Dativ, *Ball* maskulin → **seinem**."
+      },
+      {
+        "t": "mc",
+        "f": "Wir besuchen ___ Großeltern am Wochenende.",
+        "o": [
+          "unser",
+          "unsere",
+          "unseren"
+        ],
+        "a": 1,
+        "w": "*wir* → **unser-**. *Großeltern* Plural Akkusativ → **unsere**."
+      },
+      {
+        "t": "mc",
+        "f": "Sehr geehrte Frau Berger, wie geht es ___ Familie?",
+        "o": [
+          "ihrer",
+          "Ihrer",
+          "irher"
+        ],
+        "a": 1,
+        "w": "Formelle Anrede → **Ihrer** (großgeschrieben). *Familie* feminin Dativ → Endung **-er**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Satz:",
+        "chips": [
+          "das",
+          "ist",
+          "unser",
+          "auto"
+        ],
+        "a": "das ist unser auto",
+        "w": "*wir* → **unser-**. *Auto* neutral Nominativ → **keine Endung**."
       }
     ]
   },
@@ -939,6 +1206,32 @@
         ]
       },
       {
+        "t": "bsp",
+        "h": "Imperativ in Aktion",
+        "paare": [
+          [
+            "**Komm** bitte pünktlich!",
+            "du-Form — ohne Endung, ohne du"
+          ],
+          [
+            "**Nehmt** eure Jacken mit!",
+            "ihr-Form, trennbares Verb"
+          ],
+          [
+            "**Setzen Sie** sich bitte!",
+            "Sie-Form — Infinitiv + Sie"
+          ],
+          [
+            "**Sei** nicht so laut!",
+            "sein — Sonderform"
+          ],
+          [
+            "**Könnten Sie** mir bitte helfen?",
+            "höflicher als der Imperativ"
+          ]
+        ]
+      },
+      {
         "t": "regel",
         "h": "Höflicher klingen",
         "punkte": [
@@ -1014,6 +1307,48 @@
         ],
         "a": 1,
         "w": "Bei Fremden nimm **Konjunktiv II**, nicht den Imperativ. Genau das wird in Sprechen bewertet."
+      },
+      {
+        "t": "mc",
+        "f": "___ dir keine Sorgen! (du + machen)",
+        "o": [
+          "Mach",
+          "Machst",
+          "Machen"
+        ],
+        "a": 0,
+        "w": "du-Imperativ = Stamm ohne Endung: **Mach!**"
+      },
+      {
+        "t": "luecke",
+        "f": "___ bitte die Tür! (ihr + schließen)",
+        "a": [
+          "schließt"
+        ],
+        "w": "ihr-Form = Präsens ohne *ihr*: **schließt**."
+      },
+      {
+        "t": "mc",
+        "f": "Wie sagt man höflich zu einem Kollegen: „Hilf mir!“?",
+        "o": [
+          "Hilf mir!",
+          "Könntest du mir helfen?",
+          "Du hilfst mir!"
+        ],
+        "a": 1,
+        "w": "Höflicher: **Konjunktiv II** statt direktem Imperativ."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Imperativsatz (Sie-Form):",
+        "chips": [
+          "nehmen",
+          "Sie",
+          "bitte",
+          "Platz"
+        ],
+        "a": "nehmen sie bitte platz",
+        "w": "Sie-Form = Infinitiv **zuerst**, dann Sie: **Nehmen Sie bitte Platz.**"
       }
     ]
   },
@@ -1134,6 +1469,32 @@
         "hinweis": "Ausnahme: in der Nacht (nicht am). Und: nächste Woche steht ohne Präposition."
       },
       {
+        "t": "bsp",
+        "h": "Zeitangaben in Aktion",
+        "paare": [
+          [
+            "Der Termin ist **um** neun Uhr.",
+            "Uhrzeit → um"
+          ],
+          [
+            "Wir treffen uns **am** Freitagabend.",
+            "Tag/Tageszeit → am"
+          ],
+          [
+            "**Im** Winter fahre ich gern Ski.",
+            "Jahreszeit → im"
+          ],
+          [
+            "Ich wohne **seit drei Jahren** in Berlin.",
+            "Beginn in der Vergangenheit, dauert an"
+          ],
+          [
+            "Ihr Geburtstag ist **am** einundzwanzig**sten** Juni.",
+            "Datum mit Ordnungszahl"
+          ]
+        ]
+      },
+      {
         "t": "regel",
         "h": "Datum — Ordnungszahlen",
         "punkte": [
@@ -1208,6 +1569,44 @@
           "dritten"
         ],
         "w": "*am* + Dativ → **am dritten Mai** (unregelmäßig: nicht *dreiten*)."
+      },
+      {
+        "t": "mc",
+        "f": "Ich lerne Deutsch ___ zwei Jahren.",
+        "o": [
+          "seit",
+          "vor",
+          "in"
+        ],
+        "a": 0,
+        "w": "Beginn in der Vergangenheit, dauert an → **seit**."
+      },
+      {
+        "t": "luecke",
+        "f": "Wir sehen uns ___ zwei Wochen wieder.",
+        "a": [
+          "in"
+        ],
+        "w": "Zeitraum in der Zukunft → **in**."
+      },
+      {
+        "t": "mc",
+        "f": "„Der Bus kommt um Viertel vor drei.“ Wann kommt er?",
+        "o": [
+          "2:45",
+          "3:15",
+          "2:15"
+        ],
+        "a": 0,
+        "w": "**Viertel vor drei** = 2:45."
+      },
+      {
+        "t": "luecke",
+        "f": "Er hat am ___ (7.) Mai Geburtstag. (Wort ausschreiben)",
+        "a": [
+          "siebten"
+        ],
+        "w": "*am* + Dativ → **am siebten Mai** (unregelmäßig: nicht *siebenten*)."
       }
     ]
   },
@@ -1328,6 +1727,32 @@
         ]
       },
       {
+        "t": "bsp",
+        "h": "Fragen in Aktion",
+        "paare": [
+          [
+            "**Wem** hast du das Geschenk gegeben?",
+            "Dativ-Frage"
+          ],
+          [
+            "**Wohin** fahrt ihr im Sommer?",
+            "Richtung"
+          ],
+          [
+            "Ich weiß nicht, **ob** der Laden heute offen ist.",
+            "indirekte Ja/Nein-Frage"
+          ],
+          [
+            "**Was für ein** Auto fährst du?",
+            "Frage nach Art/Eigenschaft"
+          ],
+          [
+            "„Hast du keinen Hunger?“ — „**Doch**, ich habe großen Hunger.“",
+            "Widerspruch auf verneinte Frage"
+          ]
+        ]
+      },
+      {
         "t": "regel",
         "h": "doch — die vierte Antwort",
         "punkte": [
@@ -1404,6 +1829,51 @@
         ],
         "a": 1,
         "w": "Gefragt ist nach der **Art**, nicht nach einer Auswahl → **Was für eine**."
+      },
+      {
+        "t": "mc",
+        "f": "___ kommt heute Abend zu der Party?",
+        "o": [
+          "Wen",
+          "Wer",
+          "Wem"
+        ],
+        "a": 1,
+        "w": "Subjekt/Nominativ → **Wer**."
+      },
+      {
+        "t": "luecke",
+        "f": "___ (Frage nach Auswahl) von den beiden Jacken gefällt dir besser?",
+        "a": [
+          "welche"
+        ],
+        "w": "Auswahl aus bekannten Optionen → **welche**."
+      },
+      {
+        "t": "mc",
+        "f": "Ich weiß nicht, ___ Zug nach Berlin fährt.",
+        "o": [
+          "welcher",
+          "was für ein",
+          "wer"
+        ],
+        "a": 0,
+        "w": "Auswahl unter bekannten Optionen → **welcher**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau die indirekte Frage:",
+        "chips": [
+          "ich",
+          "weiß",
+          "nicht",
+          "wo",
+          "der",
+          "bahnhof",
+          "ist"
+        ],
+        "a": "ich weiß nicht wo der bahnhof ist",
+        "w": "Indirekte Frage = Nebensatz, Verb **ans Ende**."
       }
     ]
   },
@@ -1489,6 +1959,32 @@
         ]
       },
       {
+        "t": "bsp",
+        "h": "Satzklammer in Aktion",
+        "paare": [
+          [
+            "**Ich** habe gestern einen langen Brief **geschrieben**.",
+            "Perfekt-Klammer"
+          ],
+          [
+            "**Morgen** muss ich sehr früh **aufstehen**.",
+            "Modalverb + trennbares Verb"
+          ],
+          [
+            "**Der Vertrag** wird morgen **unterschrieben**.",
+            "Passiv-Klammer"
+          ],
+          [
+            "Ich gebe **ihm** das Buch.",
+            "Pronomen kommt vor dem Nomen"
+          ],
+          [
+            "**Wann** fängt der Kurs **an**?",
+            "W-Frage mit Satzklammer"
+          ]
+        ]
+      },
+      {
         "t": "regel",
         "h": "Objekte und Pronomen",
         "punkte": [
@@ -1569,6 +2065,49 @@
         ],
         "a": "gestern habe ich meine hausaufgaben gemacht",
         "w": "*habe* auf Position 2, Partizip II schließt die Klammer am Ende."
+      },
+      {
+        "t": "mc",
+        "f": "Welcher Satz hat die richtige Wortstellung?",
+        "o": [
+          "Ich habe meinen Schlüssel gestern verloren.",
+          "Ich gestern habe meinen Schlüssel verloren.",
+          "Gestern ich habe meinen Schlüssel verloren."
+        ],
+        "a": 0,
+        "w": "Verb auf Position 2 — **Ich habe** … **verloren**."
+      },
+      {
+        "t": "luecke",
+        "f": "Ordne richtig: Ich schenke ___ (meiner Mutter / einen Blumenstrauß). Zwei Nomen, richtige Reihenfolge.",
+        "a": [
+          "meiner mutter einen blumenstrauß"
+        ],
+        "w": "Zwei Nomen → **Dativ vor Akkusativ**."
+      },
+      {
+        "t": "mc",
+        "f": "Wo steht das Subjekt? „Am Wochenende ___ meistens im Garten.“",
+        "o": [
+          "wir arbeiten",
+          "arbeiten wir",
+          "arbeitet wir"
+        ],
+        "a": 1,
+        "w": "Position 1 ist besetzt (*Am Wochenende*) → Verb, dann Subjekt: **arbeiten wir**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Satz nach TeKaMoLo:",
+        "chips": [
+          "er",
+          "fährt",
+          "heute",
+          "mit dem Auto",
+          "zur Arbeit"
+        ],
+        "a": "er fährt heute mit dem auto zur arbeit",
+        "w": "Temporal (*heute*) → Modal (*mit dem Auto*) → Lokal (*zur Arbeit*)."
       }
     ]
   },
@@ -1785,6 +2324,25 @@
         ],
         "a": "ich möchte heute nicht ins kino gehen",
         "w": "*nicht* steht vor der Präpositionalangabe und dem Infinitiv."
+      },
+      {
+        "t": "mc",
+        "f": "Ich habe leider ___ Idee, wo er sein könnte.",
+        "o": [
+          "nicht",
+          "keine",
+          "kein"
+        ],
+        "a": 1,
+        "w": "*Idee* ist ein Nomen ohne Artikel, feminin → **keine**."
+      },
+      {
+        "t": "luecke",
+        "f": "Er ist ___ Arzt, ___ Krankenpfleger. (kein + sondern)",
+        "a": [
+          "kein arzt sondern krankenpfleger"
+        ],
+        "w": "*Arzt* ohne Artikel → **kein**; die Korrektur danach verlangt **sondern**."
       }
     ]
   },
@@ -1903,6 +2461,32 @@
         ]
       },
       {
+        "t": "bsp",
+        "h": "Nebensätze in Aktion",
+        "paare": [
+          [
+            "Ich bleibe zu Hause, **weil** ich krank **bin**.",
+            "einfaches Verb ans Ende"
+          ],
+          [
+            "Sie sagt, **dass** sie morgen **kommt**.",
+            "dass-Satz"
+          ],
+          [
+            "**Als** ich achtzehn wurde, zog ich aus.",
+            "einmalig, Vergangenheit"
+          ],
+          [
+            "Ich weiß nicht, **ob** der Laden heute **offen ist**.",
+            "indirekte Ja/Nein-Frage"
+          ],
+          [
+            "**Bevor** ich schlafen gehe, lese ich noch ein bisschen.",
+            "davor"
+          ]
+        ]
+      },
+      {
         "t": "regel",
         "h": "Nebensatz zuerst",
         "punkte": [
@@ -1996,6 +2580,38 @@
         ],
         "a": "wenn ich zeit habe, rufe ich dich an",
         "w": "Der Nebensatz ist Position 1 → danach sofort das Verb *rufe*, dann das Subjekt."
+      },
+      {
+        "t": "mc",
+        "f": "Ich rufe dich an, ___ ich zu Hause ankomme.",
+        "o": [
+          "sobald",
+          "obwohl",
+          "damit"
+        ],
+        "a": 0,
+        "w": "Sofort danach → **sobald**."
+      },
+      {
+        "t": "luecke",
+        "f": "Sie hat mir erzählt, dass sie eine neue Stelle ___ (finden, Perfekt).",
+        "a": [
+          "gefunden hat"
+        ],
+        "w": "Perfekt im Nebensatz: Partizip, dann *haben* ganz ans Ende: **gefunden hat**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Nebensatz: „Ich bin froh, …“",
+        "chips": [
+          "dass",
+          "du",
+          "mir",
+          "geholfen",
+          "hast"
+        ],
+        "a": "dass du mir geholfen hast",
+        "w": "*dass*-Satz, Perfekt: Partizip II, dann *hast* ganz am Ende."
       }
     ]
   },
@@ -2181,6 +2797,39 @@
         ],
         "a": "deshalb fahre ich lieber mit dem zug",
         "w": "Adverb auf Position 1 → Verb auf Position 2 → Subjekt."
+      },
+      {
+        "t": "mc",
+        "f": "Ich habe wenig Zeit, ___ helfe ich dir trotzdem kurz.",
+        "o": [
+          "aber",
+          "sondern",
+          "weil"
+        ],
+        "a": 0,
+        "w": "Echter Gegensatz, keine vorherige Verneinung → **aber**."
+      },
+      {
+        "t": "luecke",
+        "f": "Sie hat ___ (weder / entweder) Zeit ___ (noch / oder) Lust mitzukommen.",
+        "a": [
+          "weder zeit noch lust"
+        ],
+        "w": "Zweiteiliger Konnektor: **weder … noch**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Satz mit „obwohl“:",
+        "chips": [
+          "obwohl",
+          "es",
+          "regnet",
+          "gehen",
+          "wir",
+          "spazieren"
+        ],
+        "a": "obwohl es regnet gehen wir spazieren",
+        "w": "*obwohl* leitet einen Nebensatz ein: Verb ans Ende, danach folgt der Hauptsatz mit Inversion."
       }
     ]
   },
@@ -2390,6 +3039,32 @@
         ]
       },
       {
+        "t": "bsp",
+        "h": "Kasus in Aktion",
+        "paare": [
+          [
+            "Ich helfe **meinem Nachbarn** beim Umzug.",
+            "Dativ nach helfen, n-Deklination"
+          ],
+          [
+            "Das Geschenk gehört **meiner Schwester**.",
+            "Dativ nach gehören"
+          ],
+          [
+            "Ich habe **einen neuen Job** gefunden.",
+            "Akkusativ, maskulin"
+          ],
+          [
+            "Er hat mit **seinem Kollegen** gesprochen.",
+            "Dativ + n-Deklination"
+          ],
+          [
+            "Kennst du **diesen Herrn** dort drüben?",
+            "n-Deklination, Akkusativ"
+          ]
+        ]
+      },
+      {
         "t": "regel",
         "h": "n-Deklination (die „schwachen“ Nomen)",
         "punkte": [
@@ -2477,6 +3152,36 @@
         ],
         "a": "ich zeige dem kunden die wohnung",
         "w": "Zwei Nomen → **Dativ vor Akkusativ**."
+      },
+      {
+        "t": "mc",
+        "f": "Ich danke ___ für die Hilfe.",
+        "o": [
+          "dich",
+          "dir",
+          "du"
+        ],
+        "a": 1,
+        "w": "*danken* + **Dativ** → *dir*."
+      },
+      {
+        "t": "luecke",
+        "f": "Ich habe mit ___ (mein Nachbar) gesprochen. (Dativ, n-Deklination)",
+        "a": [
+          "meinem nachbarn"
+        ],
+        "w": "Dativ + n-Deklination: **meinem Nachbarn**."
+      },
+      {
+        "t": "mc",
+        "f": "Das Auto gehört ___.",
+        "o": [
+          "mein Bruder",
+          "meinen Bruder",
+          "meinem Bruder"
+        ],
+        "a": 2,
+        "w": "*gehören* + Dativ → **meinem Bruder**."
       }
     ]
   },
@@ -2624,6 +3329,32 @@
         ]
       },
       {
+        "t": "bsp",
+        "h": "Adjektivdeklination in Aktion",
+        "paare": [
+          [
+            "**Der neue** Kollege ist sehr freundlich.",
+            "bestimmter Artikel → -e"
+          ],
+          [
+            "Ich trinke gern **einen starken** Kaffee.",
+            "unbestimmter Artikel, Akkusativ → -en"
+          ],
+          [
+            "Wir haben **frisches** Obst gekauft.",
+            "Nullartikel, neutral Akkusativ → -es"
+          ],
+          [
+            "Sie wohnt in **einer kleinen** Wohnung.",
+            "unbestimmter Artikel, Dativ feminin → -en"
+          ],
+          [
+            "Er hat **nichts Besonderes** erzählt.",
+            "nichts + Adjektiv → großgeschrieben, -es"
+          ]
+        ]
+      },
+      {
         "t": "liste",
         "h": "Partizipien als Adjektive",
         "items": [
@@ -2728,6 +3459,25 @@
         ],
         "a": "ich habe einen interessanten artikel gelesen",
         "w": "Akkusativ maskulin nach *einen* → **-en**."
+      },
+      {
+        "t": "luecke",
+        "f": "Wir haben ein Zimmer mit ___ (schön) Aussicht gemietet.",
+        "a": [
+          "schöner"
+        ],
+        "w": "Nullartikel, Dativ feminin → Endung **-er** (wie *guter Milch*)."
+      },
+      {
+        "t": "mc",
+        "f": "___ Milch ist im Kühlschrank.",
+        "o": [
+          "Frische",
+          "Frischer",
+          "Frisches"
+        ],
+        "a": 0,
+        "w": "Nullartikel, feminin Nominativ → **-e**."
       }
     ]
   },
@@ -2879,6 +3629,32 @@
         ]
       },
       {
+        "t": "bsp",
+        "h": "Präpositionen in Aktion",
+        "paare": [
+          [
+            "Ich fahre **für zwei Wochen** nach Italien.",
+            "Akkusativ"
+          ],
+          [
+            "Ich wohne **seit einem Jahr bei meiner Tante**.",
+            "Dativ"
+          ],
+          [
+            "**Trotz des Regens** gingen wir spazieren.",
+            "Genitiv"
+          ],
+          [
+            "Er hängt das Poster **an die Wand**.",
+            "Wechselpräposition, Bewegung → Akkusativ"
+          ],
+          [
+            "Das Poster hängt **an der Wand**.",
+            "Wechselpräposition, Position → Dativ"
+          ]
+        ]
+      },
+      {
         "t": "regel",
         "h": "nach / zu / in — wohin genau?",
         "punkte": [
@@ -2979,6 +3755,25 @@
         ],
         "a": "das buch liegt auf dem tisch",
         "w": "*liegen* = Position → Dativ: *auf dem Tisch*."
+      },
+      {
+        "t": "mc",
+        "f": "Ich gehe heute Abend ___ Kino.",
+        "o": [
+          "ins",
+          "im",
+          "in dem"
+        ],
+        "a": 0,
+        "w": "*in* + *das* verschmilzt zu **ins** (Bewegung, Verschmelzung)."
+      },
+      {
+        "t": "luecke",
+        "f": "Ich habe das Geschenk ___ (mein Bruder) gekauft. (für)",
+        "a": [
+          "meinen bruder"
+        ],
+        "w": "*für* + Akkusativ, maskulin → **meinen Bruder**."
       }
     ]
   },
@@ -3102,6 +3897,32 @@
         ]
       },
       {
+        "t": "bsp",
+        "h": "Konjunktiv II in Aktion",
+        "paare": [
+          [
+            "**Könnten** Sie mir bitte helfen?",
+            "höfliche Bitte"
+          ],
+          [
+            "Ich **hätte** gern einen Tee, bitte.",
+            "höflicher Wunsch"
+          ],
+          [
+            "Wenn ich mehr Zeit **hätte**, **würde** ich öfter joggen.",
+            "irreale Bedingung, Gegenwart"
+          ],
+          [
+            "Wenn ich früher **losgefahren wäre**, **wäre** ich pünktlich **angekommen**.",
+            "irreale Bedingung, Vergangenheit"
+          ],
+          [
+            "An deiner Stelle **würde** ich das Angebot annehmen.",
+            "Ratschlag"
+          ]
+        ]
+      },
+      {
         "t": "liste",
         "h": "Redemittel für Sprechen Teil 1 (gemeinsam planen)",
         "items": [
@@ -3209,6 +4030,49 @@
         ],
         "a": 1,
         "w": "Irreales in der Vergangenheit mit Modalverb: **hätte** + doppelter Infinitiv."
+      },
+      {
+        "t": "mc",
+        "f": "Wenn ich du ___, würde ich die Stelle nehmen.",
+        "o": [
+          "bin",
+          "war",
+          "wäre"
+        ],
+        "a": 2,
+        "w": "Irreale Bedingung: *sein* → **wäre**."
+      },
+      {
+        "t": "luecke",
+        "f": "___ (dürfen) ich kurz etwas fragen?",
+        "a": [
+          "dürfte"
+        ],
+        "w": "Höfliche Bitte → **dürfte**."
+      },
+      {
+        "t": "mc",
+        "f": "Wenn er das gewusst ___, hätte er anders reagiert.",
+        "o": [
+          "hat",
+          "hätte",
+          "würde"
+        ],
+        "a": 1,
+        "w": "Konjunktiv II Vergangenheit: **hätte** + Partizip II."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den höflichen Vorschlag:",
+        "chips": [
+          "wir",
+          "könnten",
+          "uns",
+          "am Freitag",
+          "treffen"
+        ],
+        "a": "wir könnten uns am freitag treffen",
+        "w": "*könnten* für einen höflichen Vorschlag."
       }
     ]
   },
@@ -3401,6 +4265,50 @@
         ],
         "a": "das projekt, an dem wir gerade arbeiten",
         "w": "*arbeiten an* + Dativ → *an dem*; Verb ans Ende."
+      },
+      {
+        "t": "mc",
+        "f": "Das ist das Haus, ___ meine Großeltern früher gewohnt haben.",
+        "o": [
+          "das",
+          "in dem",
+          "dessen"
+        ],
+        "a": 1,
+        "w": "*wohnen in* + Dativ → **in dem**."
+      },
+      {
+        "t": "luecke",
+        "f": "Die Frau, ___ Auto hier parkt, ist meine Chefin. (Besitz)",
+        "a": [
+          "deren"
+        ],
+        "w": "Besitz, feminin → **deren**."
+      },
+      {
+        "t": "mc",
+        "f": "Der Ort, ___ ich geboren bin, liegt in Bayern.",
+        "o": [
+          "wo",
+          "was",
+          "der"
+        ],
+        "a": 0,
+        "w": "Ort → **wo**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Verbinde: „Ich habe ein Buch gelesen. Es hat mir sehr gefallen.“",
+        "chips": [
+          "ich habe",
+          "ein Buch",
+          "gelesen,",
+          "das",
+          "mir sehr",
+          "gefallen hat"
+        ],
+        "a": "ich habe ein buch gelesen, das mir sehr gefallen hat",
+        "w": "*Buch* = Subjekt von *gefallen* → Nominativ neutral: **das**."
       }
     ]
   },
@@ -3484,6 +4392,32 @@
         "punkte": [
           "**werden** = der **Vorgang**. _Das Geschäft **wird** um 20 Uhr **geschlossen**._ (jetzt passiert es)",
           "**sein** = das **Ergebnis**. _Das Geschäft **ist** seit 20 Uhr **geschlossen**._ (jetzt ist es zu)"
+        ]
+      },
+      {
+        "t": "bsp",
+        "h": "Passiv in Aktion",
+        "paare": [
+          [
+            "Die Rechnung **wird** automatisch **abgebucht**.",
+            "Präsens"
+          ],
+          [
+            "Das Museum **wurde** 1990 **gegründet**.",
+            "Präteritum"
+          ],
+          [
+            "Der Brief **ist** schon **verschickt worden**.",
+            "Perfekt"
+          ],
+          [
+            "Die Fenster **müssen** noch **geputzt werden**.",
+            "mit Modalverb"
+          ],
+          [
+            "**Man** repariert die Straße nächste Woche.",
+            "Passiv-Alternative mit man"
+          ]
         ]
       },
       {
@@ -3587,6 +4521,49 @@
         ],
         "a": "das formular muss bis montag abgegeben werden",
         "w": "Reihenfolge am Ende: Partizip II + *werden*."
+      },
+      {
+        "t": "mc",
+        "f": "Die Tür ___ automatisch geöffnet.",
+        "o": [
+          "wird",
+          "wurde",
+          "ist geworden"
+        ],
+        "a": 0,
+        "w": "Präsens Passiv: **wird** + Partizip II."
+      },
+      {
+        "t": "luecke",
+        "f": "Die Fenster müssen noch geputzt ___.",
+        "a": [
+          "werden"
+        ],
+        "w": "Passiv mit Modalverb: Partizip II + **werden** am Ende."
+      },
+      {
+        "t": "mc",
+        "f": "Wie sagt man das im Passiv? „Man repariert die Straße.“",
+        "o": [
+          "Die Straße wird repariert.",
+          "Die Straße repariert wird.",
+          "Die Straße ist repariert."
+        ],
+        "a": 0,
+        "w": "man + Aktiv → Passiv Präsens: **wird repariert**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Passivsatz (Perfekt):",
+        "chips": [
+          "der Brief",
+          "ist",
+          "schon",
+          "verschickt",
+          "worden"
+        ],
+        "a": "der brief ist schon verschickt worden",
+        "w": "Perfekt Passiv: **worden**, nicht *geworden*."
       }
     ]
   },
@@ -3727,6 +4704,32 @@
           ]
         ],
         "hinweis": "Modalverben verlieren im Präteritum den Umlaut: müssen → musste, können → konnte."
+      },
+      {
+        "t": "bsp",
+        "h": "Perfekt & Präteritum in Aktion",
+        "paare": [
+          [
+            "Ich **habe** gestern lange **gearbeitet**.",
+            "Perfekt, Alltag"
+          ],
+          [
+            "Als Kind **hatte** ich einen Hund.",
+            "Präteritum von haben"
+          ],
+          [
+            "Sie **ist** letztes Jahr nach Berlin **gezogen**.",
+            "Perfekt mit sein, Bewegung"
+          ],
+          [
+            "Er **musste** die ganze Nacht arbeiten.",
+            "Modalverb im Präteritum"
+          ],
+          [
+            "Der Zug **kam** pünktlich **an**.",
+            "Präteritum, literarischer Stil"
+          ]
+        ]
       },
       {
         "t": "liste",
@@ -3894,6 +4897,49 @@
         ],
         "a": "wir sind im sommer nach italien gefahren",
         "w": "*fahren* = Bewegung → **sein**; Partizip II ans Ende."
+      },
+      {
+        "t": "mc",
+        "f": "Letztes Wochenende ___ wir viel Spaß.",
+        "o": [
+          "haben gehabt",
+          "hatten",
+          "haben"
+        ],
+        "a": 1,
+        "w": "*haben* steht im Alltag auch gesprochen im Präteritum: **hatten**."
+      },
+      {
+        "t": "luecke",
+        "f": "Ich ___ (aufwachen, Perfekt) heute sehr früh.",
+        "a": [
+          "bin aufgewacht"
+        ],
+        "w": "*aufwachen* = Zustandswechsel → **sein**: bin aufgewacht."
+      },
+      {
+        "t": "mc",
+        "f": "Er hat den Termin ___.",
+        "o": [
+          "vergessen",
+          "vergesst",
+          "vergesst worden"
+        ],
+        "a": 0,
+        "w": "*vergessen* ist untrennbar (ver-) → **kein ge-**, Partizip II bleibt **vergessen**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Perfektsatz:",
+        "chips": [
+          "wir",
+          "haben",
+          "im Restaurant",
+          "lecker",
+          "gegessen"
+        ],
+        "a": "wir haben im restaurant lecker gegessen",
+        "w": "*essen* ist unregelmäßig: **gegessen**; keine Bewegung → **haben**."
       }
     ]
   },
@@ -4022,6 +5068,50 @@
         ],
         "a": "nachdem sie den vertrag unterschrieben hatte",
         "w": "Partizip II + *hatte* am Ende."
+      },
+      {
+        "t": "mc",
+        "f": "Nachdem sie gefrühstückt ___, ging sie zur Arbeit.",
+        "o": [
+          "hat",
+          "hatte",
+          "habe"
+        ],
+        "a": 1,
+        "w": "Plusquamperfekt → **hatte**."
+      },
+      {
+        "t": "luecke",
+        "f": "Bevor ich schlafen ging, ___ (lesen, Präteritum) ich noch ein bisschen.",
+        "a": [
+          "las"
+        ],
+        "w": "*bevor*: beide Teile in derselber Zeit, Präteritum von *lesen* → **las**."
+      },
+      {
+        "t": "mc",
+        "f": "Welcher Satz drückt die Vorvergangenheit korrekt aus?",
+        "o": [
+          "Nachdem ich gegessen habe, ging ich spazieren.",
+          "Nachdem ich gegessen hatte, ging ich spazieren."
+        ],
+        "a": 1,
+        "w": "Das frühere Ereignis braucht **Plusquamperfekt**: *hatte gegessen*."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Satz:",
+        "chips": [
+          "nachdem",
+          "der Zug",
+          "abgefahren",
+          "war,",
+          "kam",
+          "ich",
+          "an"
+        ],
+        "a": "nachdem der zug abgefahren war, kam ich an",
+        "w": "*abfahren* = Bewegung → **war**; Plusquamperfekt im Nebensatz."
       }
     ]
   },
@@ -4193,6 +5283,32 @@
         ]
       },
       {
+        "t": "bsp",
+        "h": "Modalverben in Aktion",
+        "paare": [
+          [
+            "Ich **kann** sehr gut schwimmen.",
+            "Fähigkeit"
+          ],
+          [
+            "Du **musst** das Formular bis Freitag abgeben.",
+            "Notwendigkeit"
+          ],
+          [
+            "Hier **darf** man nicht parken.",
+            "Verbot"
+          ],
+          [
+            "Der Arzt sagt, ich **soll** mehr Wasser trinken.",
+            "Auftrag von außen"
+          ],
+          [
+            "Ich **möchte** gern einen Tisch für zwei reservieren.",
+            "höflicher Wunsch"
+          ]
+        ]
+      },
+      {
         "t": "regel",
         "h": "Perfekt mit Modalverb",
         "punkte": [
@@ -4283,6 +5399,49 @@
         ],
         "a": "ich kann leider nicht zur party kommen",
         "w": "Modalverb auf Position 2, Infinitiv ganz ans Ende."
+      },
+      {
+        "t": "mc",
+        "f": "Ich ___ heute leider nicht kommen. Ich bin krank.",
+        "o": [
+          "kann",
+          "darf",
+          "soll"
+        ],
+        "a": 0,
+        "w": "Nicht in der Lage zu → **kann nicht**."
+      },
+      {
+        "t": "luecke",
+        "f": "In der Bibliothek ___ (dürfen) man nicht laut sprechen.",
+        "a": [
+          "darf"
+        ],
+        "w": "Regel/Verbot → **darf** (nicht)."
+      },
+      {
+        "t": "mc",
+        "f": "Was bedeutet: „Du sollst mehr Sport machen“?",
+        "o": [
+          "Es ist verboten.",
+          "Jemand rät es dir / trägt es dir auf.",
+          "Es ist deine eigene Idee."
+        ],
+        "a": 1,
+        "w": "*sollen* = Auftrag oder Rat von außen."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Satz:",
+        "chips": [
+          "ich",
+          "möchte",
+          "gern",
+          "einen Tisch",
+          "reservieren"
+        ],
+        "a": "ich möchte gern einen tisch reservieren",
+        "w": "*möchten* für einen höflichen Wunsch, Infinitiv ganz am Ende."
       }
     ]
   },
@@ -4440,6 +5599,32 @@
         "hinweis": "Bei Vokalanfang schiebt sich ein r ein: da**r**auf, da**r**an, da**r**über, wo**r**auf, wo**r**über."
       },
       {
+        "t": "bsp",
+        "h": "Verben mit Präposition in Aktion",
+        "paare": [
+          [
+            "Ich freue mich schon **auf** die Ferien.",
+            "Zukunft"
+          ],
+          [
+            "Er hat sich sehr **über** das Geschenk gefreut.",
+            "Vergangenheit / schon eingetreten"
+          ],
+          [
+            "Wir haben uns **für** die kleinere Wohnung entschieden.",
+            "feste Verbindung"
+          ],
+          [
+            "Sie kümmert sich **um** ihre kranke Mutter.",
+            "feste Verbindung"
+          ],
+          [
+            "**Worüber** habt ihr gesprochen?",
+            "Frage nach einer Sache"
+          ]
+        ]
+      },
+      {
         "t": "regel",
         "h": "Das Präpositionaladverb als Brücke",
         "punkte": [
@@ -4538,6 +5723,49 @@
         ],
         "a": "ich freue mich darauf, dich zu sehen",
         "w": "*darauf* kündigt den Infinitivsatz an."
+      },
+      {
+        "t": "mc",
+        "f": "Ich habe mich sehr ___ deine Hilfe gefreut.",
+        "o": [
+          "auf",
+          "über",
+          "für"
+        ],
+        "a": 1,
+        "w": "Schon geschehen → **über**."
+      },
+      {
+        "t": "luecke",
+        "f": "Er ärgert sich ___ (über) den Lärm von der Baustelle.",
+        "a": [
+          "über"
+        ],
+        "w": "*sich ärgern* **über** + Akkusativ."
+      },
+      {
+        "t": "mc",
+        "f": "___ interessierst du dich? — Für Musik.",
+        "o": [
+          "Wofür",
+          "Worüber",
+          "Woran"
+        ],
+        "a": 0,
+        "w": "*sich interessieren für* → **Wofür**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Satz:",
+        "chips": [
+          "ich",
+          "bedanke mich",
+          "für",
+          "ihre",
+          "Hilfe"
+        ],
+        "a": "ich bedanke mich für ihre hilfe",
+        "w": "*sich bedanken* **für** + Akkusativ."
       }
     ]
   },
@@ -4663,6 +5891,32 @@
         ]
       },
       {
+        "t": "bsp",
+        "h": "Reflexive Verben in Aktion",
+        "paare": [
+          [
+            "Ich freue **mich** auf das Wochenende.",
+            "Akkusativ, kein weiteres Objekt"
+          ],
+          [
+            "Ich kann **mir** das gut vorstellen.",
+            "Dativ, feste Verbindung"
+          ],
+          [
+            "Wir treffen **uns** um acht Uhr.",
+            "Akkusativ"
+          ],
+          [
+            "Kannst du **dir** die Namen merken?",
+            "Dativ"
+          ],
+          [
+            "Darf ich **mich** kurz vorstellen?",
+            "Akkusativ — introduce oneself"
+          ]
+        ]
+      },
+      {
         "t": "liste",
         "h": "Immer Dativ",
         "items": [
@@ -4778,6 +6032,50 @@
         ],
         "a": "ich habe mich bei einer firma in münchen beworben",
         "w": "*sich bewerben bei* + Dativ; das Reflexivpronomen steht im Akkusativ."
+      },
+      {
+        "t": "mc",
+        "f": "Ich interessiere ___ sehr für Kunst.",
+        "o": [
+          "mich",
+          "mir",
+          "mich mir"
+        ],
+        "a": 0,
+        "w": "*sich interessieren für* — kein weiteres Objekt → Akkusativ: **mich**."
+      },
+      {
+        "t": "luecke",
+        "f": "Ich habe ___ (sich, Dativ) beim Sport wehgetan.",
+        "a": [
+          "mir"
+        ],
+        "w": "*sich wehtun* ist immer Dativ: **mir**."
+      },
+      {
+        "t": "mc",
+        "f": "Was wünschst du ___ zum Geburtstag?",
+        "o": [
+          "dich",
+          "dir",
+          "du"
+        ],
+        "a": 1,
+        "w": "*sich etwas wünschen* → Dativ: **dir**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Satz:",
+        "chips": [
+          "ich",
+          "kann",
+          "mir",
+          "das",
+          "nicht",
+          "vorstellen"
+        ],
+        "a": "ich kann mir das nicht vorstellen",
+        "w": "*sich etwas vorstellen* (= imagine) → Dativ: **mir**."
       }
     ]
   },
@@ -4823,6 +6121,32 @@
           "**um … zu:** *um* am Anfang, *zu* + Infinitiv **ganz am Ende**. _Ich spare Geld, **um** ein Auto **zu kaufen**._",
           "Trennbare Verben: *zu* rutscht **in die Mitte**. _..., um früher **anzufangen**._",
           "**damit:** ganz normaler Nebensatz, konjugiertes Verb ans Ende."
+        ]
+      },
+      {
+        "t": "bsp",
+        "h": "um … zu / damit in Aktion",
+        "paare": [
+          [
+            "Ich lerne jeden Tag, **um** die Prüfung **zu bestehen**.",
+            "gleiches Subjekt"
+          ],
+          [
+            "Ich schreibe eine Notiz, **damit** ich es **nicht vergesse**.",
+            "gleiches Subjekt, damit geht auch"
+          ],
+          [
+            "Sie spricht langsam, **damit** wir sie **verstehen**.",
+            "verschiedene Subjekte"
+          ],
+          [
+            "Er ging weg, **ohne** sich **zu verabschieden**.",
+            "ohne … zu"
+          ],
+          [
+            "**Anstatt zu arbeiten**, hat er den ganzen Tag ferngesehen.",
+            "anstatt … zu"
+          ]
         ]
       },
       {
@@ -4911,6 +6235,51 @@
         ],
         "a": "um gesünder zu leben",
         "w": "*zu* direkt vor dem Infinitiv am Ende."
+      },
+      {
+        "t": "mc",
+        "f": "Ich schicke dir die Adresse, ___ du mich leicht findest.",
+        "o": [
+          "um",
+          "damit",
+          "dass"
+        ],
+        "a": 1,
+        "w": "Verschiedene Subjekte (ich / du) → **damit**."
+      },
+      {
+        "t": "luecke",
+        "f": "Er spart Geld, um sich ein Auto ___ (kaufen).",
+        "a": [
+          "zu kaufen"
+        ],
+        "w": "Gleiches Subjekt → **um … zu**, Infinitiv am Ende."
+      },
+      {
+        "t": "mc",
+        "f": "Welcher Satz ist korrekt?",
+        "o": [
+          "Ich mache das Fenster zu, um es nicht kalt wird.",
+          "Ich mache das Fenster zu, damit es nicht kalt wird.",
+          "Ich mache das Fenster zu, um es nicht kalt zu werden."
+        ],
+        "a": 1,
+        "w": "Verschiedene Subjekte (ich / es) → nur **damit** ist möglich."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Satz mit „anstatt zu“:",
+        "chips": [
+          "anstatt",
+          "zu",
+          "schlafen,",
+          "hat",
+          "er",
+          "die ganze Nacht",
+          "gelesen"
+        ],
+        "a": "anstatt zu schlafen, hat er die ganze nacht gelesen",
+        "w": "*anstatt zu* + Infinitiv am Satzanfang, danach Hauptsatz mit Inversion."
       }
     ]
   },
@@ -5012,6 +6381,32 @@
         ]
       },
       {
+        "t": "bsp",
+        "h": "Infinitiv mit zu in Aktion",
+        "paare": [
+          [
+            "Ich versuche, jeden Tag Sport **zu machen**.",
+            "versuchen + zu"
+          ],
+          [
+            "Sie hat vor, im Sommer **umzuziehen**.",
+            "trennbares Verb, zu in der Mitte"
+          ],
+          [
+            "Ich muss jetzt **gehen**.",
+            "Modalverb, kein zu"
+          ],
+          [
+            "Ich höre die Vögel **singen**.",
+            "hören, kein zu"
+          ],
+          [
+            "Es macht Spaß, mit dir **zu reden**.",
+            "Ausdruck + zu"
+          ]
+        ]
+      },
+      {
         "t": "regel",
         "h": "Trennbare Verben",
         "punkte": [
@@ -5094,6 +6489,37 @@
         ],
         "a": "ich versuche, früher einzuschlafen",
         "w": "*versuchen* + Infinitiv mit *zu*; trennbares Verb → *zu* in der Mitte."
+      },
+      {
+        "t": "mc",
+        "f": "Ich habe keine Zeit, das Buch ___.",
+        "o": [
+          "lesen",
+          "zu lesen",
+          "gelesen"
+        ],
+        "a": 1,
+        "w": "*Zeit haben* + **zu** + Infinitiv."
+      },
+      {
+        "t": "luecke",
+        "f": "Sie hat aufgehört, ___ (rauchen).",
+        "a": [
+          "zu rauchen"
+        ],
+        "w": "*aufhören* + **zu** + Infinitiv."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Satz:",
+        "chips": [
+          "ich",
+          "freue mich,",
+          "dich",
+          "kennenzulernen"
+        ],
+        "a": "ich freue mich, dich kennenzulernen",
+        "w": "*sich freuen* + zu-Infinitiv; trennbares Verb → *zu* in der Mitte: **kennenzulernen**."
       }
     ]
   },
@@ -5201,6 +6627,32 @@
         ]
       },
       {
+        "t": "bsp",
+        "h": "Komparativ & Superlativ in Aktion",
+        "paare": [
+          [
+            "Berlin ist **größer als** München.",
+            "Ungleichheit"
+          ],
+          [
+            "München ist **so teuer wie** Hamburg.",
+            "Gleichheit"
+          ],
+          [
+            "Das ist die **beste** Lösung für uns.",
+            "Superlativ vor dem Nomen"
+          ],
+          [
+            "Sie läuft **am schnellsten** von allen.",
+            "Superlativ nach dem Verb"
+          ],
+          [
+            "**Je** früher du buchst, **desto** billiger wird es.",
+            "je … desto"
+          ]
+        ]
+      },
+      {
         "t": "regel",
         "h": "je … desto",
         "punkte": [
@@ -5294,6 +6746,41 @@
         ],
         "a": "je mehr man übt, desto leichter wird es",
         "w": "*je* + Nebensatz (Verb am Ende), *desto* + Komparativ + Verb + Subjekt."
+      },
+      {
+        "t": "mc",
+        "f": "Mein neues Auto ist ___ mein altes.",
+        "o": [
+          "teurer wie",
+          "teurer als",
+          "so teuer als"
+        ],
+        "a": 1,
+        "w": "Ungleichheit → **als**."
+      },
+      {
+        "t": "luecke",
+        "f": "Das ist das ___ (interessant, Superlativ) Buch, das ich je gelesen habe.",
+        "a": [
+          "interessanteste"
+        ],
+        "w": "Superlativ vor dem Nomen, mit Adjektivendung: **interessanteste**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den je-desto-Satz:",
+        "chips": [
+          "je",
+          "länger",
+          "ich",
+          "warte,",
+          "desto",
+          "ungeduldiger",
+          "werde",
+          "ich"
+        ],
+        "a": "je länger ich warte, desto ungeduldiger werde ich",
+        "w": "*je* + Nebensatz (Verb am Ende), *desto* + Komparativ + Verb + Subjekt."
       }
     ]
   },
@@ -5371,6 +6858,32 @@
         ]
       },
       {
+        "t": "bsp",
+        "h": "Indirekte Rede in Aktion",
+        "paare": [
+          [
+            "Er sagte, er **sei** krank.",
+            "Konjunktiv I von sein"
+          ],
+          [
+            "Sie meinte, sie **könne** heute nicht kommen.",
+            "Konjunktiv I können"
+          ],
+          [
+            "Die Firma erklärte, sie **habe** keine Fehler gemacht.",
+            "Konjunktiv I haben, Vergangenheit"
+          ],
+          [
+            "Er sagte, dass er später **kommt**.",
+            "dass + Indikativ — die sichere B1-Variante"
+          ],
+          [
+            "Er meinte, er **habe** die E-Mail nicht **bekommen**.",
+            "Konjunktiv I, Vergangenheit"
+          ]
+        ]
+      },
+      {
         "t": "regel",
         "h": "Vergangenheit in der indirekten Rede",
         "punkte": [
@@ -5441,6 +6954,44 @@
           "habe"
         ],
         "w": "Vergangenheit in der indirekten Rede: **habe** + Partizip II."
+      },
+      {
+        "t": "mc",
+        "f": "Direkt: „Wir können nicht kommen.“ → Sie sagten, sie ___ nicht kommen.",
+        "o": [
+          "können",
+          "könnten",
+          "könne"
+        ],
+        "a": 1,
+        "w": "Plural-Konjunktiv-I (*können*) sieht aus wie der Indikativ → Ausweichform Konjunktiv II: **könnten**."
+      },
+      {
+        "t": "luecke",
+        "f": "Direkt: „Ich werde pünktlich sein.“ → Er sagte, er ___ pünktlich sein. (Konjunktiv I)",
+        "a": [
+          "werde"
+        ],
+        "w": "*wird* → **werde**."
+      },
+      {
+        "t": "mc",
+        "f": "Was zeigt „er komme“ im Gegensatz zu „er kommt“?",
+        "o": [
+          "Eine Tatsache, die der Autor bestätigt.",
+          "Eine wiedergegebene Aussage, ohne Bestätigung durch den Autor.",
+          "Einen Befehl."
+        ],
+        "a": 1,
+        "w": "Konjunktiv I markiert eine **Behauptung**, keinen bestätigten Fakt."
+      },
+      {
+        "t": "luecke",
+        "f": "Direkt: „Ich bin nie dort gewesen.“ → Sie behauptete, sie ___ nie dort gewesen. (Konjunktiv I)",
+        "a": [
+          "sei"
+        ],
+        "w": "*ist* → **sei**; Vergangenheit: **sei** + Partizip II."
       }
     ]
   },
@@ -5492,6 +7043,32 @@
           ]
         ],
         "hinweis": "Im Alltag benutzen Deutsche für die Zukunft fast immer das Präsens. Futur I klingt formeller oder betont."
+      },
+      {
+        "t": "bsp",
+        "h": "Futur I in Aktion",
+        "paare": [
+          [
+            "**Morgen** fahre ich nach Hamburg.",
+            "Präsens für Zukunft — der Standard"
+          ],
+          [
+            "Es **wird** morgen wahrscheinlich **regnen**.",
+            "Vorhersage, Futur I"
+          ],
+          [
+            "Ich **werde** dich nicht **enttäuschen**.",
+            "Versprechen"
+          ],
+          [
+            "Er **wird** wohl im Stau **stehen**.",
+            "Vermutung über die Gegenwart"
+          ],
+          [
+            "Ich **werde** nächstes Jahr mehr Sport **machen**.",
+            "feste Absicht"
+          ]
+        ]
       },
       {
         "t": "regel",
@@ -5571,6 +7148,49 @@
         ],
         "a": "ich werde dich morgen anrufen",
         "w": "*werde* auf Position 2, Infinitiv ganz ans Ende."
+      },
+      {
+        "t": "mc",
+        "f": "Welcher Satz drückt eine Vermutung aus?",
+        "o": [
+          "Ich werde morgen ankommen.",
+          "Er wird wohl noch schlafen.",
+          "Es wird gebaut."
+        ],
+        "a": 1,
+        "w": "*werden* + *wohl* → Vermutung über die Gegenwart."
+      },
+      {
+        "t": "luecke",
+        "f": "Ich ___ (werden) dir bei den Hausaufgaben helfen. (Versprechen)",
+        "a": [
+          "werde"
+        ],
+        "w": "Festes Versprechen → **werde** + Infinitiv."
+      },
+      {
+        "t": "mc",
+        "f": "„Es wird kalt.“ Welcher Job von werden ist das?",
+        "o": [
+          "Futur",
+          "Passiv",
+          "Vollverb (= to become)"
+        ],
+        "a": 2,
+        "w": "Kein Infinitiv, kein Partizip am Ende → **Vollverb**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Futursatz:",
+        "chips": [
+          "es",
+          "wird",
+          "morgen",
+          "wahrscheinlich",
+          "schneien"
+        ],
+        "a": "es wird morgen wahrscheinlich schneien",
+        "w": "*wird* als Vorhersage, Infinitiv ganz am Ende."
       }
     ]
   }

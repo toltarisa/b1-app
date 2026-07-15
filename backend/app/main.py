@@ -8,7 +8,7 @@ from sqlalchemy.dialects.postgresql import insert as pg_upsert
 from sqlalchemy.dialects.sqlite import insert as sqlite_upsert
 from sqlalchemy.orm import Session, selectinload
 
-from app.db import SessionLocal, engine, get_db, init_db
+from app.db import engine, get_db, init_db
 from app.models import Progress, Topic, Translation, Word
 
 app = FastAPI(title="B1 Trainer API")
@@ -31,14 +31,9 @@ def upsert(table):
 @app.on_event("startup")
 def on_startup():
     init_db()
-    db = SessionLocal()
-    try:
-        if db.query(Topic).count() == 0:
-            from app.seed import seed
+    from app.seed import seed
 
-            seed()
-    finally:
-        db.close()
+    seed()
 
 
 @app.get("/api/topics")
