@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo } from "react";
+import React, { useState, useEffect, useMemo, useRef } from "react";
 import { getTopics, getWords, getProgress, putProgress, deleteProgress } from "./api";
 
 /* ============================================================
@@ -321,20 +321,12 @@ const ART_FARBE = { der: "art-der", die: "art-die", das: "art-das" };
 
 /* ---------- Wortschatz: Bildschirm ---------- */
 
-function Wortschatz() {
+function Wortschatz({ woerter, fehler }) {
   const [level, setLevel] = useState("A1");
   const [gruppe, setGruppe] = useState("Alle");
   const [suche, setSuche] = useState("");
   const [limit, setLimit] = useState(80);
   const [offen, setOffen] = useState(null);
-  const [woerter, setWoerter] = useState(null);
-  const [fehler, setFehler] = useState(null);
-
-  useEffect(() => {
-    getWords()
-      .then(setWoerter)
-      .catch((e) => setFehler(e.message));
-  }, []);
 
   const zaehler = useMemo(() => {
     const c = { A1: 0, A2: 0, B1: 0 };
@@ -507,6 +499,9 @@ export default function B1Trainer() {
   const [topics, setTopics] = useState([]);
   const [topicsLoading, setTopicsLoading] = useState(true);
   const [loadError, setLoadError] = useState(null);
+  const [woerter, setWoerter] = useState(null);
+  const [wortFehler, setWortFehler] = useState(null);
+  const woerterAbgerufen = useRef(false);
 
   const topic = topics.find((t) => t.id === topicId) || null;
 
@@ -519,6 +514,16 @@ export default function B1Trainer() {
       .catch((e) => setLoadError(e.message))
       .finally(() => setTopicsLoading(false));
   }, []);
+
+  // Fetch the word list once, on first visit to the Wortschatz tab, and
+  // keep it here (not inside Wortschatz) so switching tabs doesn't refetch it.
+  useEffect(() => {
+    if (seite !== "wortschatz" || woerterAbgerufen.current) return;
+    woerterAbgerufen.current = true;
+    getWords()
+      .then(setWoerter)
+      .catch((e) => setWortFehler(e.message));
+  }, [seite]);
 
   // Paint the host page behind the app, or short screens show a white gap below.
   useEffect(() => {
@@ -1169,7 +1174,7 @@ export default function B1Trainer() {
 
       {seite === "wortschatz" && (
         <div className="wrap">
-          <Wortschatz />
+          <Wortschatz woerter={woerter} fehler={wortFehler} />
         </div>
       )}
 
