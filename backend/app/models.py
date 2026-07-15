@@ -86,6 +86,7 @@ class Translation(Base):
 class Progress(Base):
     __tablename__ = "progress"
 
+    user_id: Mapped[str] = mapped_column(String, primary_key=True)
     topic_id: Mapped[str] = mapped_column(String, primary_key=True)
     exercise_index: Mapped[int] = mapped_column(Integer, primary_key=True)
     correct: Mapped[bool] = mapped_column(Boolean, nullable=False)

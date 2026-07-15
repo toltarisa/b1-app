@@ -1,5 +1,14 @@
 import React, { useState, useEffect, useMemo, useRef } from "react";
-import { getTopics, getWords, getProgress, putProgress, deleteProgress } from "./api";
+import {
+  getTopics,
+  getTopicsStats,
+  getTopic,
+  getWords,
+  getWordsStats,
+  getProgress,
+  putProgress,
+  deleteProgress,
+} from "./api";
 
 /* ============================================================
    B1 GRAMMATIK — Prüfungstrainer
@@ -42,6 +51,7 @@ function Rich({ text }) {
 
 const MARKS = { mc: "circle", luecke: "square", satzbau: "triangle" };
 const MARK_LABEL = { mc: "Wahl", luecke: "Lücke", satzbau: "Satzbau" };
+const TIER_KEYS = [0, 1, 2, 3];
 const TIERS = {
   0: {
     name: "Auffrischung A1–A2",
@@ -321,44 +331,84 @@ const ART_FARBE = { der: "art-der", die: "art-die", das: "art-das" };
 
 /* ---------- Wortschatz: Bildschirm ---------- */
 
-function Wortschatz({ woerter, fehler }) {
+function useDebounced(value, delay) {
+  const [debounced, setDebounced] = useState(value);
+  useEffect(() => {
+    const id = setTimeout(() => setDebounced(value), delay);
+    return () => clearTimeout(id);
+  }, [value, delay]);
+  return debounced;
+}
+
+function Wortschatz() {
   const [level, setLevel] = useState("A1");
   const [gruppe, setGruppe] = useState("Alle");
   const [suche, setSuche] = useState("");
-  const [limit, setLimit] = useState(80);
+  const sucheDebounced = useDebounced(suche, 300);
   const [offen, setOffen] = useState(null);
 
-  const zaehler = useMemo(() => {
-    const c = { A1: 0, A2: 0, B1: 0 };
-    (woerter || []).forEach((w) => c[w.level]++);
-    return c;
-  }, [woerter]);
+  const [items, setItems] = useState([]);
+  const [page, setPage] = useState(1);
+  const [totalPages, setTotalPages] = useState(1);
+  const [total, setTotal] = useState(0);
+  const [laden, setLaden] = useState(true);
+  const [mehrLaden, setMehrLaden] = useState(false);
+  const [fehler, setFehler] = useState(null);
 
-  const uebSchon = useMemo(() => {
-    const c = { A1: 0, A2: 0, B1: 0 };
-    (woerter || []).forEach((w) => {
-      if (w.en) c[w.level]++;
-    });
-    return c;
-  }, [woerter]);
+  const [stats, setStats] = useState(null);
 
-  const gefiltert = useMemo(() => {
-    const q = suche.trim().toLowerCase();
-    const waSet = WA_GRUPPEN[gruppe];
-    return (woerter || []).filter((w) => {
-      if (level !== "Alle" && w.level !== level) return false;
-      if (waSet && !waSet.includes(w.wortart)) return false;
-      if (q && !w.lemma.toLowerCase().includes(q)) return false;
-      return true;
-    });
-  }, [woerter, level, gruppe, suche]);
+  useEffect(() => {
+    getWordsStats()
+      .then(setStats)
+      .catch(() => {});
+  }, []);
 
-  useEffect(() => setLimit(80), [level, gruppe, suche]);
+  const filter = useMemo(
+    () => ({
+      level: level === "Alle" ? undefined : level,
+      wortart: WA_GRUPPEN[gruppe] ? WA_GRUPPEN[gruppe].join(",") : undefined,
+      q: sucheDebounced.trim() || undefined,
+    }),
+    [level, gruppe, sucheDebounced]
+  );
 
-  const sichtbar = gefiltert.slice(0, limit);
+  useEffect(() => {
+    let abgebrochen = false;
+    setLaden(true);
+    setOffen(null);
+    setItems([]);
+    getWords({ ...filter, page: 1 })
+      .then((res) => {
+        if (abgebrochen) return;
+        setItems(res.items);
+        setPage(res.page);
+        setTotalPages(res.totalPages);
+        setTotal(res.total);
+        setFehler(null);
+      })
+      .catch((e) => !abgebrochen && setFehler(e.message))
+      .finally(() => !abgebrochen && setLaden(false));
+    return () => {
+      abgebrochen = true;
+    };
+  }, [filter]);
+
+  const mehr = () => {
+    setMehrLaden(true);
+    getWords({ ...filter, page: page + 1 })
+      .then((res) => {
+        setItems((prev) => [...prev, ...res.items]);
+        setPage(res.page);
+        setTotalPages(res.totalPages);
+      })
+      .catch((e) => setFehler(e.message))
+      .finally(() => setMehrLaden(false));
+  };
+
+  const zaehler = stats?.byLevel || { A1: 0, A2: 0, B1: 0 };
+  const uebSchon = stats?.translatedByLevel || { A1: 0, A2: 0, B1: 0 };
 
   if (fehler) return <div className="wl-info">Wortschatz konnte nicht geladen werden: {fehler}</div>;
-  if (!woerter) return <div className="wl-info">Lädt …</div>;
 
   return (
     <>
@@ -373,7 +423,7 @@ function Wortschatz({ woerter, fehler }) {
               onClick={() => setLevel(l)}
             >
               {l}
-              <small>{l === "Alle" ? woerter.length : zaehler[l]}</small>
+              <small>{l === "Alle" ? (stats?.total ?? "…") : zaehler[l]}</small>
             </button>
           ))}
         </div>
@@ -400,7 +450,7 @@ function Wortschatz({ woerter, fehler }) {
 
       <div className="wl-meta">
         <span className="mono">
-          {gefiltert.length} {gefiltert.length === 1 ? "Wort" : "Wörter"}
+          {total} {total === 1 ? "Wort" : "Wörter"}
           {level !== "Alle" && uebSchon[level] > 0 && (
             <> · {uebSchon[level]} mit Übersetzung</>
           )}
@@ -408,7 +458,7 @@ function Wortschatz({ woerter, fehler }) {
       </div>
 
       <div className="wl-list">
-        {sichtbar.map((w) => {
+        {items.map((w) => {
           const d = w.en ? { en: w.en, tr: w.tr, bsp: w.bsp, bsp_en: w.bsp_en } : null;
           const auf = offen === (w.level + w.lemma);
           return (
@@ -468,18 +518,23 @@ function Wortschatz({ woerter, fehler }) {
         })}
       </div>
 
-      {limit < gefiltert.length && (
-        <button className="wl-mehr" onClick={() => setLimit(limit + 80)}>
-          Weitere {Math.min(80, gefiltert.length - limit)} von{" "}
-          {gefiltert.length - limit} anzeigen
+      {laden && <div className="wl-info">Lädt …</div>}
+
+      {!laden && page < totalPages && (
+        <button className="wl-mehr" onClick={mehr} disabled={mehrLaden}>
+          {mehrLaden
+            ? "Lädt …"
+            : `Weitere ${Math.min(80, total - items.length)} von ${
+                total - items.length
+              } anzeigen`}
         </button>
       )}
 
-      {gefiltert.length === 0 && <div className="wl-info">Kein Wort gefunden.</div>}
+      {!laden && total === 0 && <div className="wl-info">Kein Wort gefunden.</div>}
 
       <div className="wl-quelle">
         Wortlisten: Goethe-Zertifikat A1 · A2 · B1, Quelle: DWDS (dwds.de).{" "}
-        {woerter.length} Wörter, dedupliziert nach niedrigstem Niveau.
+        {stats?.total ?? "…"} Wörter, dedupliziert nach niedrigstem Niveau.
         Übersetzungen und Beispielsätze werden Wort für Wort ergänzt — aktuell
         vollständig für A1.
       </div>
@@ -496,34 +551,59 @@ export default function B1Trainer() {
   const [progress, setProgress] = useState({});
   const [dark, setDark] = useState(true);
   const [saving, setSaving] = useState(false);
-  const [topics, setTopics] = useState([]);
+  const [tierData, setTierData] = useState(() =>
+    Object.fromEntries(TIER_KEYS.map((t) => [t, { items: [], page: 0, totalPages: 1 }]))
+  );
+  const [topicsStats, setTopicsStats] = useState({ totalTopics: 0, totalExercises: 0 });
   const [topicsLoading, setTopicsLoading] = useState(true);
   const [loadError, setLoadError] = useState(null);
-  const [woerter, setWoerter] = useState(null);
-  const [wortFehler, setWortFehler] = useState(null);
-  const woerterAbgerufen = useRef(false);
+  const [topic, setTopic] = useState(null); // full detail of the open topic
+  const [topicLoading, setTopicLoading] = useState(false);
+  const topicCache = useRef({});
 
-  const topic = topics.find((t) => t.id === topicId) || null;
+  const loadTierPage = (tier, page) => {
+    setTierData((d) => ({ ...d, [tier]: { ...d[tier], loading: true } }));
+    return getTopics({ tier, page }).then((res) => {
+      setTierData((d) => ({
+        ...d,
+        [tier]: {
+          items: page === 1 ? res.items : [...d[tier].items, ...res.items],
+          page: res.page,
+          totalPages: res.totalPages,
+          loading: false,
+        },
+      }));
+    });
+  };
 
   useEffect(() => {
-    Promise.all([getTopics(), getProgress()])
-      .then(([t, p]) => {
-        setTopics(t);
-        setProgress(p);
-      })
+    Promise.all([
+      ...TIER_KEYS.map((t) => loadTierPage(t, 1)),
+      getProgress().then(setProgress),
+      getTopicsStats().then(setTopicsStats),
+    ])
       .catch((e) => setLoadError(e.message))
       .finally(() => setTopicsLoading(false));
   }, []);
 
-  // Fetch the word list once, on first visit to the Wortschatz tab, and
-  // keep it here (not inside Wortschatz) so switching tabs doesn't refetch it.
+  // Fetch the open topic's full content (study blocks, traps, exercises) on
+  // demand, since the home screen only ever loads lightweight summaries.
   useEffect(() => {
-    if (seite !== "wortschatz" || woerterAbgerufen.current) return;
-    woerterAbgerufen.current = true;
-    getWords()
-      .then(setWoerter)
-      .catch((e) => setWortFehler(e.message));
-  }, [seite]);
+    if (!topicId) return;
+    if (topicCache.current[topicId]) {
+      setTopic(topicCache.current[topicId]);
+      return;
+    }
+    setTopic(null);
+    setTopicLoading(true);
+    getTopic(topicId)
+      .then((t) => {
+        topicCache.current[topicId] = t;
+        setTopic(t);
+      })
+      .catch((e) => setLoadError(e.message))
+      .finally(() => setTopicLoading(false));
+  }, [topicId]);
 
   // Paint the host page behind the app, or short screens show a white gap below.
   useEffect(() => {
@@ -542,19 +622,17 @@ export default function B1Trainer() {
   const scoreOf = (t) => {
     const p = progress[t.id] || {};
     const right = Object.values(p).filter(Boolean).length;
-    return { right, total: t.ue.length, pct: right / t.ue.length };
+    const total = t.ueCount;
+    return { right, total, pct: total ? right / total : 0 };
   };
 
   const totals = useMemo(() => {
-    let right = 0,
-      total = 0;
-    topics.forEach((t) => {
-      const s = scoreOf(t);
-      right += s.right;
-      total += s.total;
+    let right = 0;
+    Object.values(progress).forEach((exMap) => {
+      right += Object.values(exMap).filter(Boolean).length;
     });
-    return { right, total };
-  }, [progress, topics]);
+    return { right, total: topicsStats.totalExercises };
+  }, [progress, topicsStats]);
 
   const openTopic = (id) => {
     setTopicId(id);
@@ -1174,7 +1252,7 @@ export default function B1Trainer() {
 
       {seite === "wortschatz" && (
         <div className="wrap">
-          <Wortschatz woerter={woerter} fehler={wortFehler} />
+          <Wortschatz />
         </div>
       )}
 
@@ -1182,13 +1260,13 @@ export default function B1Trainer() {
       <div className="wrap">
         {view === "home" && (
           <>
-            {[0, 1, 2, 3].map((tier) => (
+            {TIER_KEYS.map((tier) => (
               <div key={tier}>
                 <div className="stufe">
                   <span className="mono">{TIERS[tier].name}</span>
                 </div>
                 <p className="stufe-note">{TIERS[tier].note}</p>
-                {topics.filter((t) => t.tier === tier).map((t) => {
+                {tierData[tier].items.map((t) => {
                   const s = scoreOf(t);
                   return (
                     <button
@@ -1212,10 +1290,23 @@ export default function B1Trainer() {
                     </button>
                   );
                 })}
+                {tierData[tier].page < tierData[tier].totalPages && (
+                  <button
+                    className="wl-mehr"
+                    onClick={() => loadTierPage(tier, tierData[tier].page + 1)}
+                    disabled={tierData[tier].loading}
+                  >
+                    {tierData[tier].loading ? "Lädt …" : "Weitere Themen anzeigen"}
+                  </button>
+                )}
               </div>
             ))}
             <Fuss />
           </>
+        )}
+
+        {view === "lernen" && !topic && (
+          <div style={{ padding: 24 }}>{topicLoading ? "Lädt …" : null}</div>
         )}
 
         {view === "lernen" && topic && (
