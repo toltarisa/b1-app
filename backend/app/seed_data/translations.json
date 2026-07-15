@@ -1,0 +1,4892 @@
+{
+  "ab": {
+    "en": "from / off",
+    "tr": "itibaren / -den",
+    "bsp": "Ab Montag arbeite ich in Berlin.",
+    "bsp_en": "From Monday I'll work in Berlin."
+  },
+  "Abend": {
+    "en": "evening",
+    "tr": "akşam",
+    "bsp": "Am Abend lese ich gern ein Buch.",
+    "bsp_en": "In the evening I like to read a book."
+  },
+  "aber": {
+    "en": "but",
+    "tr": "ama / fakat",
+    "bsp": "Ich komme, aber ich habe wenig Zeit.",
+    "bsp_en": "I'll come, but I have little time."
+  },
+  "abfahren": {
+    "en": "to depart",
+    "tr": "kalkmak / hareket etmek",
+    "bsp": "Der Bus fährt um acht Uhr ab.",
+    "bsp_en": "The bus departs at eight o'clock."
+  },
+  "Abfahrt": {
+    "en": "departure",
+    "tr": "kalkış / hareket",
+    "bsp": "Die Abfahrt ist auf Gleis drei.",
+    "bsp_en": "The departure is on platform three."
+  },
+  "abfliegen": {
+    "en": "to depart (by plane)",
+    "tr": "uçakla kalkmak",
+    "bsp": "Das Flugzeug fliegt um zehn Uhr ab.",
+    "bsp_en": "The plane takes off at ten o'clock."
+  },
+  "Abflug": {
+    "en": "departure (flight)",
+    "tr": "kalkış (uçak)",
+    "bsp": "Der Abflug verspätet sich um eine Stunde.",
+    "bsp_en": "The departure is delayed by one hour."
+  },
+  "abgeben": {
+    "en": "to hand in",
+    "tr": "teslim etmek",
+    "bsp": "Ich muss das Formular morgen abgeben.",
+    "bsp_en": "I have to hand in the form tomorrow."
+  },
+  "abholen": {
+    "en": "to pick up",
+    "tr": "almak / karşılamak",
+    "bsp": "Kannst du mich vom Bahnhof abholen?",
+    "bsp_en": "Can you pick me up from the station?"
+  },
+  "Absender": {
+    "en": "sender",
+    "tr": "gönderen",
+    "bsp": "Der Absender des Briefes ist unbekannt.",
+    "bsp_en": "The sender of the letter is unknown."
+  },
+  "acht": {
+    "en": "eight",
+    "tr": "sekiz",
+    "bsp": "Es ist acht Uhr am Morgen.",
+    "bsp_en": "It is eight o'clock in the morning."
+  },
+  "Achtung": {
+    "en": "attention / caution",
+    "tr": "dikkat",
+    "bsp": "Achtung, die Tür schließt automatisch!",
+    "bsp_en": "Attention, the door closes automatically!"
+  },
+  "achtzehn": {
+    "en": "eighteen",
+    "tr": "on sekiz",
+    "bsp": "Mein Bruder ist achtzehn Jahre alt.",
+    "bsp_en": "My brother is eighteen years old."
+  },
+  "achtzig": {
+    "en": "eighty",
+    "tr": "seksen",
+    "bsp": "Meine Oma ist achtzig Jahre alt.",
+    "bsp_en": "My grandma is eighty years old."
+  },
+  "Adresse": {
+    "en": "address",
+    "tr": "adres",
+    "bsp": "Wie lautet deine neue Adresse?",
+    "bsp_en": "What is your new address?"
+  },
+  "all": {
+    "en": "all",
+    "tr": "bütün / hep",
+    "bsp": "All das habe ich schon erledigt.",
+    "bsp_en": "I've already taken care of all that."
+  },
+  "alle": {
+    "en": "all / everyone",
+    "tr": "herkes / hepsi",
+    "bsp": "Alle Freunde kommen zur Party.",
+    "bsp_en": "All the friends are coming to the party."
+  },
+  "allein": {
+    "en": "alone",
+    "tr": "yalnız",
+    "bsp": "Ich wohne allein in einer kleinen Wohnung.",
+    "bsp_en": "I live alone in a small apartment."
+  },
+  "alleine": {
+    "en": "alone",
+    "tr": "yalnız başına",
+    "bsp": "Sie reist gern alleine.",
+    "bsp_en": "She likes to travel alone."
+  },
+  "alles": {
+    "en": "everything",
+    "tr": "her şey",
+    "bsp": "Alles ist heute sehr teuer.",
+    "bsp_en": "Everything is very expensive today."
+  },
+  "also": {
+    "en": "so / therefore",
+    "tr": "yani / öyleyse",
+    "bsp": "Es regnet, also bleibe ich zu Hause.",
+    "bsp_en": "It's raining, so I'll stay home."
+  },
+  "alt": {
+    "en": "old",
+    "tr": "yaşlı / eski",
+    "bsp": "Mein Vater ist fünfzig Jahre alt.",
+    "bsp_en": "My father is fifty years old."
+  },
+  "Alter": {
+    "en": "age",
+    "tr": "yaş",
+    "bsp": "Das Alter spielt bei uns keine Rolle.",
+    "bsp_en": "Age doesn't matter to us."
+  },
+  "am": {
+    "en": "at the / on the",
+    "tr": "-de / -da (belirli zaman)",
+    "bsp": "Am Montag habe ich frei.",
+    "bsp_en": "On Monday I have the day off."
+  },
+  "an": {
+    "en": "at / on",
+    "tr": "-de / -a",
+    "bsp": "Das Bild hängt an der Wand.",
+    "bsp_en": "The picture hangs on the wall."
+  },
+  "anbieten": {
+    "en": "to offer",
+    "tr": "sunmak / teklif etmek",
+    "bsp": "Das Hotel bietet kostenloses WLAN an.",
+    "bsp_en": "The hotel offers free WiFi."
+  },
+  "ander": {
+    "en": "other",
+    "tr": "diğer",
+    "bsp": "Ich nehme das andere Zimmer.",
+    "bsp_en": "I'll take the other room."
+  },
+  "Anfang": {
+    "en": "beginning",
+    "tr": "başlangıç",
+    "bsp": "Der Anfang des Films war spannend.",
+    "bsp_en": "The beginning of the film was exciting."
+  },
+  "anfangen": {
+    "en": "to begin",
+    "tr": "başlamak",
+    "bsp": "Der Kurs fängt um neun Uhr an.",
+    "bsp_en": "The course begins at nine o'clock."
+  },
+  "Angebot": {
+    "en": "offer",
+    "tr": "teklif / kampanya",
+    "bsp": "Der Supermarkt hat ein gutes Angebot.",
+    "bsp_en": "The supermarket has a good offer."
+  },
+  "anklicken": {
+    "en": "to click (on)",
+    "tr": "tıklamak",
+    "bsp": "Bitte klicken Sie auf den blauen Button.",
+    "bsp_en": "Please click on the blue button."
+  },
+  "ankommen": {
+    "en": "to arrive",
+    "tr": "varmak",
+    "bsp": "Der Zug kommt um sieben Uhr an.",
+    "bsp_en": "The train arrives at seven o'clock."
+  },
+  "ankreuzen": {
+    "en": "to tick / check off",
+    "tr": "işaretlemek",
+    "bsp": "Bitte kreuzen Sie die richtige Antwort an.",
+    "bsp_en": "Please tick the correct answer."
+  },
+  "Ankunft": {
+    "en": "arrival",
+    "tr": "varış",
+    "bsp": "Die Ankunft ist um zwölf Uhr.",
+    "bsp_en": "The arrival is at twelve o'clock."
+  },
+  "anmachen": {
+    "en": "to switch on",
+    "tr": "açmak (cihaz)",
+    "bsp": "Kannst du bitte das Licht anmachen?",
+    "bsp_en": "Can you please switch on the light?"
+  },
+  "anmelden": {
+    "en": "to register",
+    "tr": "kaydolmak",
+    "bsp": "Ich muss mich für den Kurs anmelden.",
+    "bsp_en": "I have to register for the course."
+  },
+  "Anmeldung": {
+    "en": "registration",
+    "tr": "kayıt",
+    "bsp": "Die Anmeldung ist ab morgen möglich.",
+    "bsp_en": "Registration is possible from tomorrow."
+  },
+  "Anrede": {
+    "en": "salutation",
+    "tr": "hitap / selamlama",
+    "bsp": "Die Anrede in der E-Mail war sehr höflich.",
+    "bsp_en": "The salutation in the email was very polite."
+  },
+  "Anruf": {
+    "en": "phone call",
+    "tr": "telefon araması",
+    "bsp": "Ich habe einen wichtigen Anruf bekommen.",
+    "bsp_en": "I received an important phone call."
+  },
+  "Anrufbeantworter": {
+    "en": "answering machine",
+    "tr": "telesekreter",
+    "bsp": "Sprich bitte auf den Anrufbeantworter.",
+    "bsp_en": "Please speak on the answering machine."
+  },
+  "anrufen": {
+    "en": "to call (phone)",
+    "tr": "telefonla aramak",
+    "bsp": "Ich rufe dich heute Abend an.",
+    "bsp_en": "I'll call you this evening."
+  },
+  "Ansage": {
+    "en": "announcement",
+    "tr": "anons / duyuru",
+    "bsp": "Die Ansage im Bahnhof war leise.",
+    "bsp_en": "The announcement at the station was quiet."
+  },
+  "Anschluss": {
+    "en": "connection",
+    "tr": "bağlantı",
+    "bsp": "Ich habe den Anschluss nach Köln verpasst.",
+    "bsp_en": "I missed the connection to Cologne."
+  },
+  "Antwort": {
+    "en": "answer",
+    "tr": "cevap",
+    "bsp": "Ich warte noch auf deine Antwort.",
+    "bsp_en": "I'm still waiting for your answer."
+  },
+  "antworten": {
+    "en": "to answer",
+    "tr": "cevap vermek",
+    "bsp": "Kannst du mir bitte schnell antworten?",
+    "bsp_en": "Can you answer me quickly, please?"
+  },
+  "Anzeige": {
+    "en": "advertisement / ad",
+    "tr": "ilan",
+    "bsp": "Ich habe eine Anzeige für die Wohnung aufgegeben.",
+    "bsp_en": "I placed an ad for the apartment."
+  },
+  "anziehen": {
+    "en": "to put on / dress",
+    "tr": "giymek",
+    "bsp": "Zieh bitte eine warme Jacke an.",
+    "bsp_en": "Please put on a warm jacket."
+  },
+  "Apartment": {
+    "en": "apartment",
+    "tr": "apartman dairesi",
+    "bsp": "Das Apartment hat einen kleinen Balkon.",
+    "bsp_en": "The apartment has a small balcony."
+  },
+  "Apfel": {
+    "en": "apple",
+    "tr": "elma",
+    "bsp": "Ich esse jeden Tag einen Apfel.",
+    "bsp_en": "I eat an apple every day."
+  },
+  "Appartement": {
+    "en": "apartment",
+    "tr": "apartman dairesi",
+    "bsp": "Wir mieten ein Appartement am Meer.",
+    "bsp_en": "We're renting an apartment by the sea."
+  },
+  "Appetit": {
+    "en": "appetite",
+    "tr": "iştah",
+    "bsp": "Guten Appetit beim Essen!",
+    "bsp_en": "Enjoy your meal!"
+  },
+  "April": {
+    "en": "April",
+    "tr": "Nisan",
+    "bsp": "Im April wird es langsam warm.",
+    "bsp_en": "In April it slowly gets warm."
+  },
+  "Arbeit": {
+    "en": "work",
+    "tr": "iş",
+    "bsp": "Meine Arbeit macht mir viel Spaß.",
+    "bsp_en": "My work is a lot of fun for me."
+  },
+  "arbeiten": {
+    "en": "to work",
+    "tr": "çalışmak",
+    "bsp": "Ich arbeite von Montag bis Freitag.",
+    "bsp_en": "I work from Monday to Friday."
+  },
+  "arbeitslos": {
+    "en": "unemployed",
+    "tr": "işsiz",
+    "bsp": "Er ist seit zwei Monaten arbeitslos.",
+    "bsp_en": "He has been unemployed for two months."
+  },
+  "Arbeitsplatz": {
+    "en": "workplace / job",
+    "tr": "işyeri",
+    "bsp": "Mein Arbeitsplatz ist im Zentrum.",
+    "bsp_en": "My workplace is in the city center."
+  },
+  "Arm": {
+    "en": "arm",
+    "tr": "kol",
+    "bsp": "Ich habe mir den Arm gebrochen.",
+    "bsp_en": "I broke my arm."
+  },
+  "Arzt": {
+    "en": "doctor",
+    "tr": "doktor",
+    "bsp": "Ich muss morgen zum Arzt gehen.",
+    "bsp_en": "I have to go to the doctor tomorrow."
+  },
+  "auch": {
+    "en": "also / too",
+    "tr": "de / da",
+    "bsp": "Ich komme auch zur Party.",
+    "bsp_en": "I'm coming to the party too."
+  },
+  "auf": {
+    "en": "on / open",
+    "tr": "üzerinde / açık",
+    "bsp": "Das Buch liegt auf dem Tisch.",
+    "bsp_en": "The book is on the table."
+  },
+  "auf sein": {
+    "en": "to be open / awake",
+    "tr": "açık olmak / uyanık olmak",
+    "bsp": "Ist der Laden noch auf?",
+    "bsp_en": "Is the shop still open?"
+  },
+  "Aufgabe": {
+    "en": "task / exercise",
+    "tr": "görev / ödev",
+    "bsp": "Die Aufgabe war nicht schwer.",
+    "bsp_en": "The task wasn't difficult."
+  },
+  "aufhören": {
+    "en": "to stop",
+    "tr": "durdurmak / bırakmak",
+    "bsp": "Bitte hör auf zu rauchen.",
+    "bsp_en": "Please stop smoking."
+  },
+  "aufstehen": {
+    "en": "to get up",
+    "tr": "kalkmak (yataktan)",
+    "bsp": "Ich stehe jeden Tag um sechs Uhr auf.",
+    "bsp_en": "I get up at six o'clock every day."
+  },
+  "Aufzug": {
+    "en": "elevator",
+    "tr": "asansör",
+    "bsp": "Der Aufzug ist leider kaputt.",
+    "bsp_en": "The elevator is unfortunately broken."
+  },
+  "Auge": {
+    "en": "eye",
+    "tr": "göz",
+    "bsp": "Sie hat wunderschöne blaue Augen.",
+    "bsp_en": "She has beautiful blue eyes."
+  },
+  "August": {
+    "en": "August",
+    "tr": "Ağustos",
+    "bsp": "Im August fahren wir in den Urlaub.",
+    "bsp_en": "In August we go on vacation."
+  },
+  "aus": {
+    "en": "from / out of",
+    "tr": "-den / dışına",
+    "bsp": "Ich komme aus der Türkei.",
+    "bsp_en": "I come from Turkey."
+  },
+  "aus sein": {
+    "en": "to be over / off",
+    "tr": "bitmiş olmak / kapalı olmak",
+    "bsp": "Der Film ist schon aus.",
+    "bsp_en": "The movie is already over."
+  },
+  "Ausflug": {
+    "en": "excursion / trip",
+    "tr": "gezi",
+    "bsp": "Am Wochenende machen wir einen Ausflug.",
+    "bsp_en": "On the weekend we're going on an excursion."
+  },
+  "ausfüllen": {
+    "en": "to fill out",
+    "tr": "doldurmak (form)",
+    "bsp": "Bitte füllen Sie das Formular aus.",
+    "bsp_en": "Please fill out the form."
+  },
+  "Ausgang": {
+    "en": "exit",
+    "tr": "çıkış",
+    "bsp": "Der Ausgang ist links neben der Kasse.",
+    "bsp_en": "The exit is on the left next to the checkout."
+  },
+  "Auskunft": {
+    "en": "information",
+    "tr": "bilgi / danışma",
+    "bsp": "Ich brauche eine Auskunft über die Abfahrtszeiten.",
+    "bsp_en": "I need information about the departure times."
+  },
+  "Ausland": {
+    "en": "abroad",
+    "tr": "yurt dışı",
+    "bsp": "Sie studiert ein Jahr im Ausland.",
+    "bsp_en": "She's studying abroad for a year."
+  },
+  "Ausländer": {
+    "en": "foreigner",
+    "tr": "yabancı",
+    "bsp": "Viele Ausländer leben in dieser Stadt.",
+    "bsp_en": "Many foreigners live in this city."
+  },
+  "ausländisch": {
+    "en": "foreign",
+    "tr": "yabancı (sıfat)",
+    "bsp": "Er spricht drei ausländische Sprachen.",
+    "bsp_en": "He speaks three foreign languages."
+  },
+  "ausmachen": {
+    "en": "to switch off",
+    "tr": "kapatmak (cihaz)",
+    "bsp": "Mach bitte das Licht aus.",
+    "bsp_en": "Please switch off the light."
+  },
+  "Aussage": {
+    "en": "statement",
+    "tr": "ifade / beyan",
+    "bsp": "Seine Aussage war sehr klar.",
+    "bsp_en": "His statement was very clear."
+  },
+  "aussehen": {
+    "en": "to look / appear",
+    "tr": "görünmek",
+    "bsp": "Du siehst heute müde aus.",
+    "bsp_en": "You look tired today."
+  },
+  "aussteigen": {
+    "en": "to get off / out",
+    "tr": "inmek (araçtan)",
+    "bsp": "Wir steigen an der nächsten Haltestelle aus.",
+    "bsp_en": "We're getting off at the next stop."
+  },
+  "Ausweis": {
+    "en": "ID card",
+    "tr": "kimlik",
+    "bsp": "Zeigen Sie bitte Ihren Ausweis.",
+    "bsp_en": "Please show your ID card."
+  },
+  "ausziehen": {
+    "en": "to take off / move out",
+    "tr": "çıkarmak / taşınmak (evden)",
+    "bsp": "Zieh bitte die Schuhe aus.",
+    "bsp_en": "Please take off your shoes."
+  },
+  "Auto": {
+    "en": "car",
+    "tr": "araba",
+    "bsp": "Ich fahre mit dem Auto zur Arbeit.",
+    "bsp_en": "I drive to work by car."
+  },
+  "Autobahn": {
+    "en": "highway",
+    "tr": "otoyol",
+    "bsp": "Auf der Autobahn gibt es einen Stau.",
+    "bsp_en": "There's a traffic jam on the highway."
+  },
+  "Automat": {
+    "en": "vending machine",
+    "tr": "otomat",
+    "bsp": "Am Automaten kann man Tickets kaufen.",
+    "bsp_en": "You can buy tickets at the machine."
+  },
+  "automatisch": {
+    "en": "automatic",
+    "tr": "otomatik",
+    "bsp": "Die Tür öffnet sich automatisch.",
+    "bsp_en": "The door opens automatically."
+  },
+  "Baby": {
+    "en": "baby",
+    "tr": "bebek",
+    "bsp": "Das Baby schläft den ganzen Tag.",
+    "bsp_en": "The baby sleeps all day."
+  },
+  "Bäckerei": {
+    "en": "bakery",
+    "tr": "fırın",
+    "bsp": "Ich kaufe Brot in der Bäckerei.",
+    "bsp_en": "I buy bread at the bakery."
+  },
+  "Bad": {
+    "en": "bathroom",
+    "tr": "banyo",
+    "bsp": "Das Bad ist leider sehr klein.",
+    "bsp_en": "The bathroom is unfortunately very small."
+  },
+  "baden": {
+    "en": "to bathe",
+    "tr": "yıkanmak / banyo yapmak",
+    "bsp": "Die Kinder baden gern im See.",
+    "bsp_en": "The children like to bathe in the lake."
+  },
+  "Bahn": {
+    "en": "train / railway",
+    "tr": "tren",
+    "bsp": "Ich fahre lieber mit der Bahn.",
+    "bsp_en": "I prefer to travel by train."
+  },
+  "Bahnhof": {
+    "en": "train station",
+    "tr": "tren istasyonu",
+    "bsp": "Der Bahnhof liegt im Zentrum.",
+    "bsp_en": "The train station is in the city center."
+  },
+  "Bahnsteig": {
+    "en": "platform",
+    "tr": "peron",
+    "bsp": "Der Zug fährt von Bahnsteig zwei ab.",
+    "bsp_en": "The train departs from platform two."
+  },
+  "bald": {
+    "en": "soon",
+    "tr": "yakında",
+    "bsp": "Wir sehen uns bald wieder.",
+    "bsp_en": "We'll see each other again soon."
+  },
+  "Balkon": {
+    "en": "balcony",
+    "tr": "balkon",
+    "bsp": "Wir frühstücken oft auf dem Balkon.",
+    "bsp_en": "We often have breakfast on the balcony."
+  },
+  "Banane": {
+    "en": "banana",
+    "tr": "muz",
+    "bsp": "Ich esse morgens gern eine Banane.",
+    "bsp_en": "I like to eat a banana in the morning."
+  },
+  "Bank": {
+    "en": "bank / bench",
+    "tr": "banka / bank",
+    "bsp": "Ich hebe Geld bei der Bank ab.",
+    "bsp_en": "I withdraw money at the bank."
+  },
+  "bar": {
+    "en": "in cash",
+    "tr": "nakit",
+    "bsp": "Ich zahle lieber bar als mit Karte.",
+    "bsp_en": "I prefer to pay in cash rather than by card."
+  },
+  "Bauch": {
+    "en": "belly / stomach",
+    "tr": "karın",
+    "bsp": "Mir tut der Bauch weh.",
+    "bsp_en": "My stomach hurts."
+  },
+  "Baum": {
+    "en": "tree",
+    "tr": "ağaç",
+    "bsp": "Vor dem Haus steht ein großer Baum.",
+    "bsp_en": "There's a big tree in front of the house."
+  },
+  "Beamte": {
+    "en": "official / civil servant",
+    "tr": "memur",
+    "bsp": "Der Beamte hat meinen Ausweis kontrolliert.",
+    "bsp_en": "The official checked my ID."
+  },
+  "bedeuten": {
+    "en": "to mean",
+    "tr": "anlamına gelmek",
+    "bsp": "Was bedeutet dieses Wort auf Deutsch?",
+    "bsp_en": "What does this word mean in German?"
+  },
+  "beginnen": {
+    "en": "to begin",
+    "tr": "başlamak",
+    "bsp": "Der Film beginnt um acht Uhr.",
+    "bsp_en": "The film begins at eight o'clock."
+  },
+  "bei": {
+    "en": "at / with / near",
+    "tr": "yanında / -de",
+    "bsp": "Ich wohne bei meinen Eltern.",
+    "bsp_en": "I live with my parents."
+  },
+  "beide": {
+    "en": "both",
+    "tr": "her ikisi de",
+    "bsp": "Beide Kinder gehen zur Schule.",
+    "bsp_en": "Both children go to school."
+  },
+  "Bein": {
+    "en": "leg",
+    "tr": "bacak",
+    "bsp": "Er hat sich beim Sport das Bein verletzt.",
+    "bsp_en": "He injured his leg while doing sports."
+  },
+  "Beispiel": {
+    "en": "example",
+    "tr": "örnek",
+    "bsp": "Kannst du mir ein Beispiel geben?",
+    "bsp_en": "Can you give me an example?"
+  },
+  "bekannt": {
+    "en": "known / familiar",
+    "tr": "tanınmış / bilinen",
+    "bsp": "Dieses Restaurant ist sehr bekannt.",
+    "bsp_en": "This restaurant is very well-known."
+  },
+  "Bekannte": {
+    "en": "acquaintance",
+    "tr": "tanıdık",
+    "bsp": "Ich habe eine Bekannte in Berlin.",
+    "bsp_en": "I have an acquaintance in Berlin."
+  },
+  "bekommen": {
+    "en": "to get / receive",
+    "tr": "almak (elde etmek)",
+    "bsp": "Ich habe ein Paket bekommen.",
+    "bsp_en": "I received a package."
+  },
+  "benutzen": {
+    "en": "to use",
+    "tr": "kullanmak",
+    "bsp": "Darf ich Ihr Telefon benutzen?",
+    "bsp_en": "May I use your phone?"
+  },
+  "Beruf": {
+    "en": "profession",
+    "tr": "meslek",
+    "bsp": "Was sind Sie von Beruf?",
+    "bsp_en": "What is your profession?"
+  },
+  "besetzt": {
+    "en": "occupied / busy",
+    "tr": "dolu / meşgul",
+    "bsp": "Der Tisch am Fenster ist besetzt.",
+    "bsp_en": "The table by the window is occupied."
+  },
+  "besichtigen": {
+    "en": "to visit / tour",
+    "tr": "ziyaret etmek / gezmek",
+    "bsp": "Wir möchten das Schloss besichtigen.",
+    "bsp_en": "We would like to tour the castle."
+  },
+  "besser": {
+    "en": "better",
+    "tr": "daha iyi",
+    "bsp": "Mir geht es heute besser.",
+    "bsp_en": "I feel better today."
+  },
+  "best": {
+    "en": "best",
+    "tr": "en iyi",
+    "bsp": "Das ist das beste Restaurant der Stadt.",
+    "bsp_en": "That's the best restaurant in the city."
+  },
+  "bestellen": {
+    "en": "to order",
+    "tr": "sipariş etmek",
+    "bsp": "Ich möchte eine Pizza bestellen.",
+    "bsp_en": "I would like to order a pizza."
+  },
+  "besuchen": {
+    "en": "to visit",
+    "tr": "ziyaret etmek",
+    "bsp": "Ich besuche meine Großeltern am Sonntag.",
+    "bsp_en": "I'm visiting my grandparents on Sunday."
+  },
+  "Bett": {
+    "en": "bed",
+    "tr": "yatak",
+    "bsp": "Ich gehe früh ins Bett.",
+    "bsp_en": "I'm going to bed early."
+  },
+  "bezahlen": {
+    "en": "to pay",
+    "tr": "ödemek",
+    "bsp": "Kann ich mit Karte bezahlen?",
+    "bsp_en": "Can I pay by card?"
+  },
+  "Bier": {
+    "en": "beer",
+    "tr": "bira",
+    "bsp": "Er trinkt gern ein kaltes Bier.",
+    "bsp_en": "He likes to drink a cold beer."
+  },
+  "Bild": {
+    "en": "picture",
+    "tr": "resim",
+    "bsp": "Das Bild hängt im Wohnzimmer.",
+    "bsp_en": "The picture hangs in the living room."
+  },
+  "billig": {
+    "en": "cheap",
+    "tr": "ucuz",
+    "bsp": "Dieses Hotel ist sehr billig.",
+    "bsp_en": "This hotel is very cheap."
+  },
+  "Birne": {
+    "en": "pear / light bulb",
+    "tr": "armut / ampul",
+    "bsp": "Ich esse gern eine reife Birne.",
+    "bsp_en": "I like to eat a ripe pear."
+  },
+  "bis": {
+    "en": "until",
+    "tr": "kadar",
+    "bsp": "Ich arbeite bis fünf Uhr.",
+    "bsp_en": "I work until five o'clock."
+  },
+  "bisschen": {
+    "en": "a little / a bit",
+    "tr": "biraz",
+    "bsp": "Ich spreche ein bisschen Deutsch.",
+    "bsp_en": "I speak a little German."
+  },
+  "bitte": {
+    "en": "please",
+    "tr": "lütfen",
+    "bsp": "Kannst du mir bitte helfen?",
+    "bsp_en": "Can you please help me?"
+  },
+  "bitten": {
+    "en": "to ask / request",
+    "tr": "rica etmek",
+    "bsp": "Ich bitte Sie um Verständnis.",
+    "bsp_en": "I ask for your understanding."
+  },
+  "bitter": {
+    "en": "bitter",
+    "tr": "acı",
+    "bsp": "Der Kaffee schmeckt sehr bitter.",
+    "bsp_en": "The coffee tastes very bitter."
+  },
+  "blau": {
+    "en": "blue",
+    "tr": "mavi",
+    "bsp": "Der Himmel ist heute blau.",
+    "bsp_en": "The sky is blue today."
+  },
+  "bleiben": {
+    "en": "to stay / remain",
+    "tr": "kalmak",
+    "bsp": "Ich bleibe heute zu Hause.",
+    "bsp_en": "I'm staying home today."
+  },
+  "Bleistift": {
+    "en": "pencil",
+    "tr": "kurşun kalem",
+    "bsp": "Hast du einen Bleistift für mich?",
+    "bsp_en": "Do you have a pencil for me?"
+  },
+  "Blick": {
+    "en": "view / glance",
+    "tr": "bakış / manzara",
+    "bsp": "Von hier hat man einen schönen Blick.",
+    "bsp_en": "From here you have a beautiful view."
+  },
+  "Blume": {
+    "en": "flower",
+    "tr": "çiçek",
+    "bsp": "Ich kaufe meiner Mutter Blumen.",
+    "bsp_en": "I'm buying flowers for my mother."
+  },
+  "Bogen": {
+    "en": "sheet (of paper) / arch",
+    "tr": "tabaka / kemer",
+    "bsp": "Ich brauche noch einen Bogen Papier.",
+    "bsp_en": "I still need a sheet of paper."
+  },
+  "bös": {
+    "en": "angry / bad",
+    "tr": "kızgın / kötü",
+    "bsp": "Sei mir nicht bös, ich habe es vergessen.",
+    "bsp_en": "Don't be angry with me, I forgot."
+  },
+  "böse": {
+    "en": "angry / evil",
+    "tr": "kızgın / kötü",
+    "bsp": "Warum bist du so böse auf mich?",
+    "bsp_en": "Why are you so angry with me?"
+  },
+  "brauchen": {
+    "en": "to need",
+    "tr": "ihtiyaç duymak",
+    "bsp": "Ich brauche noch etwas Zeit.",
+    "bsp_en": "I still need some time."
+  },
+  "braun": {
+    "en": "brown",
+    "tr": "kahverengi",
+    "bsp": "Sie hat schöne braune Augen.",
+    "bsp_en": "She has beautiful brown eyes."
+  },
+  "breit": {
+    "en": "wide",
+    "tr": "geniş",
+    "bsp": "Die Straße ist sehr breit.",
+    "bsp_en": "The street is very wide."
+  },
+  "Brief": {
+    "en": "letter",
+    "tr": "mektup",
+    "bsp": "Ich habe einen Brief von meiner Freundin bekommen.",
+    "bsp_en": "I received a letter from my friend."
+  },
+  "Briefmarke": {
+    "en": "stamp",
+    "tr": "pul",
+    "bsp": "Ich brauche eine Briefmarke für den Brief.",
+    "bsp_en": "I need a stamp for the letter."
+  },
+  "bringen": {
+    "en": "to bring",
+    "tr": "getirmek",
+    "bsp": "Kannst du mir bitte Wasser bringen?",
+    "bsp_en": "Can you please bring me water?"
+  },
+  "Brot": {
+    "en": "bread",
+    "tr": "ekmek",
+    "bsp": "Wir kaufen frisches Brot beim Bäcker.",
+    "bsp_en": "We buy fresh bread at the bakery."
+  },
+  "Brötchen": {
+    "en": "bread roll",
+    "tr": "küçük ekmek / sandviç ekmeği",
+    "bsp": "Zum Frühstück gibt es Brötchen.",
+    "bsp_en": "There are bread rolls for breakfast."
+  },
+  "Bruder": {
+    "en": "brother",
+    "tr": "erkek kardeş",
+    "bsp": "Mein Bruder wohnt in München.",
+    "bsp_en": "My brother lives in Munich."
+  },
+  "Buch": {
+    "en": "book",
+    "tr": "kitap",
+    "bsp": "Ich lese gerade ein spannendes Buch.",
+    "bsp_en": "I'm currently reading an exciting book."
+  },
+  "Buchstabe": {
+    "en": "letter (of alphabet)",
+    "tr": "harf",
+    "bsp": "Das Wort beginnt mit dem Buchstaben A.",
+    "bsp_en": "The word begins with the letter A."
+  },
+  "buchstabieren": {
+    "en": "to spell",
+    "tr": "harflemek / hecelemek",
+    "bsp": "Können Sie Ihren Namen buchstabieren?",
+    "bsp_en": "Can you spell your name?"
+  },
+  "Bus": {
+    "en": "bus",
+    "tr": "otobüs",
+    "bsp": "Ich fahre mit dem Bus zur Schule.",
+    "bsp_en": "I take the bus to school."
+  },
+  "Butter": {
+    "en": "butter",
+    "tr": "tereyağı",
+    "bsp": "Ich streiche Butter aufs Brot.",
+    "bsp_en": "I spread butter on the bread."
+  },
+  "Café": {
+    "en": "café",
+    "tr": "kafe",
+    "bsp": "Wir treffen uns im Café um drei Uhr.",
+    "bsp_en": "We're meeting at the café at three o'clock."
+  },
+  "CD": {
+    "en": "CD",
+    "tr": "CD",
+    "bsp": "Ich habe die neue CD von meiner Lieblingsband.",
+    "bsp_en": "I have the new CD from my favorite band."
+  },
+  "Cent": {
+    "en": "cent",
+    "tr": "sent",
+    "bsp": "Das kostet nur fünfzig Cent.",
+    "bsp_en": "That only costs fifty cents."
+  },
+  "Chef": {
+    "en": "boss",
+    "tr": "patron",
+    "bsp": "Mein Chef ist sehr freundlich.",
+    "bsp_en": "My boss is very friendly."
+  },
+  "Computer": {
+    "en": "computer",
+    "tr": "bilgisayar",
+    "bsp": "Ich arbeite jeden Tag am Computer.",
+    "bsp_en": "I work on the computer every day."
+  },
+  "da": {
+    "en": "there / since",
+    "tr": "orada / çünkü",
+    "bsp": "Da ist mein Auto, direkt vor dem Haus.",
+    "bsp_en": "There is my car, right in front of the house."
+  },
+  "daneben": {
+    "en": "next to it",
+    "tr": "yanında",
+    "bsp": "Der Supermarkt ist da, und daneben ist die Bank.",
+    "bsp_en": "The supermarket is there, and next to it is the bank."
+  },
+  "Dank": {
+    "en": "thanks",
+    "tr": "teşekkür",
+    "bsp": "Vielen Dank für deine Hilfe!",
+    "bsp_en": "Thank you very much for your help!"
+  },
+  "danke": {
+    "en": "thank you",
+    "tr": "teşekkürler",
+    "bsp": "Danke, das war sehr nett von dir.",
+    "bsp_en": "Thanks, that was very kind of you."
+  },
+  "danken": {
+    "en": "to thank",
+    "tr": "teşekkür etmek",
+    "bsp": "Ich danke dir für das schöne Geschenk.",
+    "bsp_en": "I thank you for the lovely gift."
+  },
+  "dann": {
+    "en": "then",
+    "tr": "sonra / o zaman",
+    "bsp": "Zuerst esse ich, dann gehe ich schlafen.",
+    "bsp_en": "First I eat, then I go to sleep."
+  },
+  "das": {
+    "en": "the / that",
+    "tr": "o / bu (nötr)",
+    "bsp": "Das ist mein neues Fahrrad.",
+    "bsp_en": "That is my new bicycle."
+  },
+  "Datum": {
+    "en": "date",
+    "tr": "tarih",
+    "bsp": "Welches Datum haben wir heute?",
+    "bsp_en": "What is today's date?"
+  },
+  "dauern": {
+    "en": "to take (time) / last",
+    "tr": "sürmek (zaman)",
+    "bsp": "Die Fahrt dauert zwei Stunden.",
+    "bsp_en": "The journey takes two hours."
+  },
+  "dein": {
+    "en": "your",
+    "tr": "senin",
+    "bsp": "Ist das dein Auto?",
+    "bsp_en": "Is that your car?"
+  },
+  "deine": {
+    "en": "your",
+    "tr": "senin",
+    "bsp": "Wie heißt deine Schwester?",
+    "bsp_en": "What's your sister's name?"
+  },
+  "denn": {
+    "en": "because / for",
+    "tr": "çünkü",
+    "bsp": "Ich bleibe zu Hause, denn ich bin krank.",
+    "bsp_en": "I'm staying home, because I'm sick."
+  },
+  "der": {
+    "en": "the",
+    "tr": "o (eril)",
+    "bsp": "Der Mann steht vor der Tür.",
+    "bsp_en": "The man is standing in front of the door."
+  },
+  "deutsch": {
+    "en": "German",
+    "tr": "Almanca / Alman",
+    "bsp": "Ich lerne seit zwei Jahren deutsch.",
+    "bsp_en": "I've been learning German for two years."
+  },
+  "Deutsche": {
+    "en": "German (person)",
+    "tr": "Alman (kişi)",
+    "bsp": "Meine Nachbarin ist eine Deutsche.",
+    "bsp_en": "My neighbor is a German."
+  },
+  "Deutschland": {
+    "en": "Germany",
+    "tr": "Almanya",
+    "bsp": "Ich lebe seit fünf Jahren in Deutschland.",
+    "bsp_en": "I've been living in Germany for five years."
+  },
+  "Dezember": {
+    "en": "December",
+    "tr": "Aralık",
+    "bsp": "Im Dezember feiern wir Weihnachten.",
+    "bsp_en": "In December we celebrate Christmas."
+  },
+  "dich": {
+    "en": "you (accusative)",
+    "tr": "seni",
+    "bsp": "Ich liebe dich sehr.",
+    "bsp_en": "I love you very much."
+  },
+  "die": {
+    "en": "the",
+    "tr": "o (dişil/çoğul)",
+    "bsp": "Die Frau kauft Brot beim Bäcker.",
+    "bsp_en": "The woman buys bread at the bakery."
+  },
+  "Dienstag": {
+    "en": "Tuesday",
+    "tr": "Salı",
+    "bsp": "Am Dienstag habe ich einen Termin.",
+    "bsp_en": "On Tuesday I have an appointment."
+  },
+  "dir": {
+    "en": "to you (dative)",
+    "tr": "sana",
+    "bsp": "Ich gebe dir mein Buch.",
+    "bsp_en": "I'll give you my book."
+  },
+  "Doktor": {
+    "en": "doctor",
+    "tr": "doktor",
+    "bsp": "Herr Doktor, ich habe starke Kopfschmerzen.",
+    "bsp_en": "Doctor, I have a bad headache."
+  },
+  "Donnerstag": {
+    "en": "Thursday",
+    "tr": "Perşembe",
+    "bsp": "Der Kurs findet jeden Donnerstag statt.",
+    "bsp_en": "The course takes place every Thursday."
+  },
+  "Doppelzimmer": {
+    "en": "double room",
+    "tr": "çift kişilik oda",
+    "bsp": "Wir buchen ein Doppelzimmer im Hotel.",
+    "bsp_en": "We're booking a double room at the hotel."
+  },
+  "Dorf": {
+    "en": "village",
+    "tr": "köy",
+    "bsp": "Meine Großeltern wohnen in einem kleinen Dorf.",
+    "bsp_en": "My grandparents live in a small village."
+  },
+  "dort": {
+    "en": "there",
+    "tr": "orada",
+    "bsp": "Dort drüben ist die Bushaltestelle.",
+    "bsp_en": "Over there is the bus stop."
+  },
+  "draußen": {
+    "en": "outside",
+    "tr": "dışarıda",
+    "bsp": "Die Kinder spielen draußen im Garten.",
+    "bsp_en": "The children are playing outside in the garden."
+  },
+  "drei": {
+    "en": "three",
+    "tr": "üç",
+    "bsp": "Ich habe drei Geschwister.",
+    "bsp_en": "I have three siblings."
+  },
+  "dreißig": {
+    "en": "thirty",
+    "tr": "otuz",
+    "bsp": "Sie ist dreißig Jahre alt.",
+    "bsp_en": "She is thirty years old."
+  },
+  "dreizehn": {
+    "en": "thirteen",
+    "tr": "on üç",
+    "bsp": "Das Kind ist dreizehn Jahre alt.",
+    "bsp_en": "The child is thirteen years old."
+  },
+  "dritte": {
+    "en": "third",
+    "tr": "üçüncü",
+    "bsp": "Wir wohnen im dritten Stock.",
+    "bsp_en": "We live on the third floor."
+  },
+  "drucken": {
+    "en": "to print",
+    "tr": "yazdırmak",
+    "bsp": "Ich muss noch ein Dokument drucken.",
+    "bsp_en": "I still need to print a document."
+  },
+  "drücken": {
+    "en": "to push / press",
+    "tr": "basmak / itmek",
+    "bsp": "Drücken Sie bitte den grünen Knopf.",
+    "bsp_en": "Please press the green button."
+  },
+  "Drucker": {
+    "en": "printer",
+    "tr": "yazıcı",
+    "bsp": "Mein Drucker funktioniert leider nicht.",
+    "bsp_en": "My printer unfortunately doesn't work."
+  },
+  "durch": {
+    "en": "through",
+    "tr": "içinden / aracılığıyla",
+    "bsp": "Wir gehen durch den Park.",
+    "bsp_en": "We're walking through the park."
+  },
+  "Durchsage": {
+    "en": "announcement",
+    "tr": "anons",
+    "bsp": "Hast du die Durchsage im Zug gehört?",
+    "bsp_en": "Did you hear the announcement on the train?"
+  },
+  "dürfen": {
+    "en": "to be allowed to",
+    "tr": "izin sahibi olmak",
+    "bsp": "Hier darf man nicht rauchen.",
+    "bsp_en": "You are not allowed to smoke here."
+  },
+  "Durst": {
+    "en": "thirst",
+    "tr": "susuzluk",
+    "bsp": "Ich habe großen Durst nach dem Sport.",
+    "bsp_en": "I'm very thirsty after doing sports."
+  },
+  "Dusche": {
+    "en": "shower",
+    "tr": "duş",
+    "bsp": "Das Zimmer hat eine eigene Dusche.",
+    "bsp_en": "The room has its own shower."
+  },
+  "duschen": {
+    "en": "to shower",
+    "tr": "duş almak",
+    "bsp": "Ich dusche jeden Morgen.",
+    "bsp_en": "I shower every morning."
+  },
+  "E-Mail": {
+    "en": "email",
+    "tr": "e-posta",
+    "bsp": "Ich schreibe dir später eine E-Mail.",
+    "bsp_en": "I'll write you an email later."
+  },
+  "Ecke": {
+    "en": "corner",
+    "tr": "köşe",
+    "bsp": "Der Laden ist gleich um die Ecke.",
+    "bsp_en": "The shop is just around the corner."
+  },
+  "Ehefrau": {
+    "en": "wife",
+    "tr": "eş (kadın)",
+    "bsp": "Seine Ehefrau arbeitet als Lehrerin.",
+    "bsp_en": "His wife works as a teacher."
+  },
+  "Ehemann": {
+    "en": "husband",
+    "tr": "eş (erkek)",
+    "bsp": "Ihr Ehemann kocht sehr gern.",
+    "bsp_en": "Her husband likes to cook very much."
+  },
+  "Ei": {
+    "en": "egg",
+    "tr": "yumurta",
+    "bsp": "Zum Frühstück esse ich ein Ei.",
+    "bsp_en": "For breakfast I eat an egg."
+  },
+  "eilig": {
+    "en": "urgent / in a hurry",
+    "tr": "acele",
+    "bsp": "Ich habe es heute sehr eilig.",
+    "bsp_en": "I'm in a big hurry today."
+  },
+  "ein": {
+    "en": "a / one",
+    "tr": "bir",
+    "bsp": "Ich hätte gern ein Glas Wasser.",
+    "bsp_en": "I would like a glass of water."
+  },
+  "eine": {
+    "en": "a / one",
+    "tr": "bir",
+    "bsp": "Ich habe eine Frage an dich.",
+    "bsp_en": "I have a question for you."
+  },
+  "einfach": {
+    "en": "simple / one-way",
+    "tr": "basit / tek yön",
+    "bsp": "Diese Aufgabe ist wirklich einfach.",
+    "bsp_en": "This task is really simple."
+  },
+  "Eingang": {
+    "en": "entrance",
+    "tr": "giriş",
+    "bsp": "Der Eingang ist auf der linken Seite.",
+    "bsp_en": "The entrance is on the left side."
+  },
+  "einhundert": {
+    "en": "one hundred",
+    "tr": "yüz",
+    "bsp": "Das Buch kostet einhundert Euro.",
+    "bsp_en": "The book costs one hundred euros."
+  },
+  "einkaufen": {
+    "en": "to shop",
+    "tr": "alışveriş yapmak",
+    "bsp": "Ich gehe samstags immer einkaufen.",
+    "bsp_en": "I always go shopping on Saturdays."
+  },
+  "einladen": {
+    "en": "to invite",
+    "tr": "davet etmek",
+    "bsp": "Ich lade dich zu meiner Party ein.",
+    "bsp_en": "I'm inviting you to my party."
+  },
+  "Einladung": {
+    "en": "invitation",
+    "tr": "davet",
+    "bsp": "Vielen Dank für die Einladung!",
+    "bsp_en": "Thank you very much for the invitation!"
+  },
+  "eins": {
+    "en": "one",
+    "tr": "bir",
+    "bsp": "Es ist eins Uhr mittags.",
+    "bsp_en": "It's one o'clock in the afternoon."
+  },
+  "einsteigen": {
+    "en": "to get in / board",
+    "tr": "binmek (araca)",
+    "bsp": "Wir steigen gleich in den Zug ein.",
+    "bsp_en": "We're about to board the train."
+  },
+  "eintausend": {
+    "en": "one thousand",
+    "tr": "bin",
+    "bsp": "Das Auto kostet eintausend Euro.",
+    "bsp_en": "The car costs one thousand euros."
+  },
+  "Eintritt": {
+    "en": "admission / entry",
+    "tr": "giriş ücreti",
+    "bsp": "Der Eintritt kostet zehn Euro.",
+    "bsp_en": "Admission costs ten euros."
+  },
+  "Einzelzimmer": {
+    "en": "single room",
+    "tr": "tek kişilik oda",
+    "bsp": "Ich möchte ein Einzelzimmer buchen.",
+    "bsp_en": "I would like to book a single room."
+  },
+  "elf": {
+    "en": "eleven",
+    "tr": "on bir",
+    "bsp": "Der Kurs beginnt um elf Uhr.",
+    "bsp_en": "The course begins at eleven o'clock."
+  },
+  "Eltern": {
+    "en": "parents",
+    "tr": "ebeveynler",
+    "bsp": "Meine Eltern wohnen in Hamburg.",
+    "bsp_en": "My parents live in Hamburg."
+  },
+  "Empfänger": {
+    "en": "recipient",
+    "tr": "alıcı",
+    "bsp": "Der Empfänger des Pakets ist nicht zu Hause.",
+    "bsp_en": "The recipient of the package isn't home."
+  },
+  "empfehlen": {
+    "en": "to recommend",
+    "tr": "tavsiye etmek",
+    "bsp": "Können Sie mir ein gutes Restaurant empfehlen?",
+    "bsp_en": "Can you recommend a good restaurant?"
+  },
+  "Ende": {
+    "en": "end",
+    "tr": "son",
+    "bsp": "Am Ende des Films war ich sehr überrascht.",
+    "bsp_en": "At the end of the film I was very surprised."
+  },
+  "enden": {
+    "en": "to end",
+    "tr": "bitmek / sona ermek",
+    "bsp": "Der Film endet um zehn Uhr.",
+    "bsp_en": "The film ends at ten o'clock."
+  },
+  "entschuldigen": {
+    "en": "to excuse / apologize",
+    "tr": "özür dilemek",
+    "bsp": "Entschuldigen Sie bitte die Verspätung.",
+    "bsp_en": "Please excuse the delay."
+  },
+  "Entschuldigung": {
+    "en": "excuse me / apology",
+    "tr": "özür / affedersiniz",
+    "bsp": "Entschuldigung, wo ist der Bahnhof?",
+    "bsp_en": "Excuse me, where is the train station?"
+  },
+  "er": {
+    "en": "he",
+    "tr": "o (erkek)",
+    "bsp": "Er kommt aus Spanien.",
+    "bsp_en": "He comes from Spain."
+  },
+  "Ergebnis": {
+    "en": "result",
+    "tr": "sonuç",
+    "bsp": "Das Ergebnis der Prüfung war gut.",
+    "bsp_en": "The result of the exam was good."
+  },
+  "erklären": {
+    "en": "to explain",
+    "tr": "açıklamak",
+    "bsp": "Kannst du mir die Regel erklären?",
+    "bsp_en": "Can you explain the rule to me?"
+  },
+  "erlauben": {
+    "en": "to allow",
+    "tr": "izin vermek",
+    "bsp": "Meine Eltern erlauben mir das nicht.",
+    "bsp_en": "My parents don't allow me to do that."
+  },
+  "erste": {
+    "en": "first",
+    "tr": "birinci",
+    "bsp": "Das ist mein erster Tag im neuen Job.",
+    "bsp_en": "This is my first day at the new job."
+  },
+  "Erwachsene": {
+    "en": "adult",
+    "tr": "yetişkin",
+    "bsp": "Der Eintritt für Erwachsene kostet zehn Euro.",
+    "bsp_en": "Admission for adults costs ten euros."
+  },
+  "erzählen": {
+    "en": "to tell / narrate",
+    "tr": "anlatmak",
+    "bsp": "Erzähl mir bitte von deinem Urlaub.",
+    "bsp_en": "Please tell me about your vacation."
+  },
+  "es": {
+    "en": "it",
+    "tr": "o (nötr)",
+    "bsp": "Es regnet heute den ganzen Tag.",
+    "bsp_en": "It rains all day today."
+  },
+  "Essen": {
+    "en": "food / meal",
+    "tr": "yemek",
+    "bsp": "Das Essen im Restaurant war lecker.",
+    "bsp_en": "The food at the restaurant was delicious."
+  },
+  "euer": {
+    "en": "your (pl.)",
+    "tr": "sizin",
+    "bsp": "Ist das euer Haus?",
+    "bsp_en": "Is that your house?"
+  },
+  "eure": {
+    "en": "your (pl.)",
+    "tr": "sizin",
+    "bsp": "Wie heißt eure Lehrerin?",
+    "bsp_en": "What's your teacher's name?"
+  },
+  "Euro": {
+    "en": "euro",
+    "tr": "euro",
+    "bsp": "Das kostet fünf Euro.",
+    "bsp_en": "That costs five euros."
+  },
+  "Europa": {
+    "en": "Europe",
+    "tr": "Avrupa",
+    "bsp": "Wir reisen diesen Sommer durch Europa.",
+    "bsp_en": "We're traveling through Europe this summer."
+  },
+  "Europäer": {
+    "en": "European (person)",
+    "tr": "Avrupalı",
+    "bsp": "Viele Europäer sprechen mehrere Sprachen.",
+    "bsp_en": "Many Europeans speak several languages."
+  },
+  "europäisch": {
+    "en": "European",
+    "tr": "Avrupa'ya ait",
+    "bsp": "Die europäische Union hat viele Mitglieder.",
+    "bsp_en": "The European Union has many members."
+  },
+  "fahren": {
+    "en": "to drive / go",
+    "tr": "gitmek (araçla)",
+    "bsp": "Wir fahren morgen nach Berlin.",
+    "bsp_en": "We're driving to Berlin tomorrow."
+  },
+  "Fahrer": {
+    "en": "driver",
+    "tr": "şoför",
+    "bsp": "Der Fahrer des Busses war sehr freundlich.",
+    "bsp_en": "The bus driver was very friendly."
+  },
+  "Fahrkarte": {
+    "en": "ticket (travel)",
+    "tr": "bilet (ulaşım)",
+    "bsp": "Ich kaufe eine Fahrkarte nach München.",
+    "bsp_en": "I'm buying a ticket to Munich."
+  },
+  "Fahrrad": {
+    "en": "bicycle",
+    "tr": "bisiklet",
+    "bsp": "Ich fahre jeden Tag mit dem Fahrrad zur Arbeit.",
+    "bsp_en": "I ride my bicycle to work every day."
+  },
+  "falsch": {
+    "en": "wrong / false",
+    "tr": "yanlış",
+    "bsp": "Diese Antwort ist leider falsch.",
+    "bsp_en": "This answer is unfortunately wrong."
+  },
+  "Familie": {
+    "en": "family",
+    "tr": "aile",
+    "bsp": "Meine Familie ist sehr wichtig für mich.",
+    "bsp_en": "My family is very important to me."
+  },
+  "Familienname": {
+    "en": "surname",
+    "tr": "soyad",
+    "bsp": "Wie lautet Ihr Familienname?",
+    "bsp_en": "What is your surname?"
+  },
+  "Familienstand": {
+    "en": "marital status",
+    "tr": "medeni durum",
+    "bsp": "Bitte geben Sie Ihren Familienstand an.",
+    "bsp_en": "Please state your marital status."
+  },
+  "Farbe": {
+    "en": "color",
+    "tr": "renk",
+    "bsp": "Welche Farbe magst du am liebsten?",
+    "bsp_en": "Which color do you like best?"
+  },
+  "Fax": {
+    "en": "fax",
+    "tr": "faks",
+    "bsp": "Ich schicke Ihnen die Unterlagen per Fax.",
+    "bsp_en": "I'll send you the documents by fax."
+  },
+  "Februar": {
+    "en": "February",
+    "tr": "Şubat",
+    "bsp": "Im Februar ist es meistens noch kalt.",
+    "bsp_en": "In February it's usually still cold."
+  },
+  "fehlen": {
+    "en": "to be missing / lacking",
+    "tr": "eksik olmak",
+    "bsp": "In dem Formular fehlt eine Unterschrift.",
+    "bsp_en": "A signature is missing on the form."
+  },
+  "Fehler": {
+    "en": "mistake",
+    "tr": "hata",
+    "bsp": "Ich habe einen Fehler in der Aufgabe gemacht.",
+    "bsp_en": "I made a mistake in the exercise."
+  },
+  "Feierabend": {
+    "en": "end of the workday",
+    "tr": "iş çıkışı",
+    "bsp": "Endlich ist Feierabend!",
+    "bsp_en": "Finally, the workday is over!"
+  },
+  "feiern": {
+    "en": "to celebrate",
+    "tr": "kutlamak",
+    "bsp": "Wir feiern morgen meinen Geburtstag.",
+    "bsp_en": "We're celebrating my birthday tomorrow."
+  },
+  "Feiertag": {
+    "en": "public holiday",
+    "tr": "resmi tatil",
+    "bsp": "Am Feiertag sind alle Geschäfte geschlossen.",
+    "bsp_en": "On the public holiday all shops are closed."
+  },
+  "fernsehen": {
+    "en": "to watch TV",
+    "tr": "televizyon izlemek",
+    "bsp": "Abends sehen wir oft fern.",
+    "bsp_en": "In the evening we often watch TV."
+  },
+  "fertig": {
+    "en": "ready / finished",
+    "tr": "hazır / bitmiş",
+    "bsp": "Bist du mit den Hausaufgaben fertig?",
+    "bsp_en": "Are you finished with your homework?"
+  },
+  "Feuer": {
+    "en": "fire",
+    "tr": "ateş",
+    "bsp": "Im Kamin brennt ein warmes Feuer.",
+    "bsp_en": "A warm fire is burning in the fireplace."
+  },
+  "Fieber": {
+    "en": "fever",
+    "tr": "ateş (hastalık)",
+    "bsp": "Ich habe hohes Fieber und bleibe im Bett.",
+    "bsp_en": "I have a high fever and I'm staying in bed."
+  },
+  "Film": {
+    "en": "film / movie",
+    "tr": "film",
+    "bsp": "Wir schauen heute Abend einen Film.",
+    "bsp_en": "We're watching a movie tonight."
+  },
+  "finden": {
+    "en": "to find",
+    "tr": "bulmak",
+    "bsp": "Ich kann meinen Schlüssel nicht finden.",
+    "bsp_en": "I can't find my key."
+  },
+  "Firma": {
+    "en": "company",
+    "tr": "şirket",
+    "bsp": "Er arbeitet für eine große Firma.",
+    "bsp_en": "He works for a large company."
+  },
+  "Fisch": {
+    "en": "fish",
+    "tr": "balık",
+    "bsp": "Freitags essen wir oft Fisch.",
+    "bsp_en": "On Fridays we often eat fish."
+  },
+  "Flasche": {
+    "en": "bottle",
+    "tr": "şişe",
+    "bsp": "Bring bitte eine Flasche Wasser mit.",
+    "bsp_en": "Please bring a bottle of water."
+  },
+  "Fleisch": {
+    "en": "meat",
+    "tr": "et",
+    "bsp": "Sie isst kein Fleisch mehr.",
+    "bsp_en": "She no longer eats meat."
+  },
+  "fliegen": {
+    "en": "to fly",
+    "tr": "uçmak",
+    "bsp": "Wir fliegen nächste Woche nach Italien.",
+    "bsp_en": "We're flying to Italy next week."
+  },
+  "Flughafen": {
+    "en": "airport",
+    "tr": "havalimanı",
+    "bsp": "Der Flughafen ist eine Stunde entfernt.",
+    "bsp_en": "The airport is an hour away."
+  },
+  "Flugzeug": {
+    "en": "airplane",
+    "tr": "uçak",
+    "bsp": "Das Flugzeug landet pünktlich.",
+    "bsp_en": "The airplane lands on time."
+  },
+  "Formular": {
+    "en": "form",
+    "tr": "form / belge",
+    "bsp": "Bitte füllen Sie das Formular vollständig aus.",
+    "bsp_en": "Please fill out the form completely."
+  },
+  "Foto": {
+    "en": "photo",
+    "tr": "fotoğraf",
+    "bsp": "Ich mache ein Foto von der Landschaft.",
+    "bsp_en": "I'm taking a photo of the landscape."
+  },
+  "Frage": {
+    "en": "question",
+    "tr": "soru",
+    "bsp": "Ich habe noch eine Frage zur Prüfung.",
+    "bsp_en": "I still have a question about the exam."
+  },
+  "fragen": {
+    "en": "to ask",
+    "tr": "sormak",
+    "bsp": "Darf ich dich etwas fragen?",
+    "bsp_en": "May I ask you something?"
+  },
+  "Frau": {
+    "en": "woman / Mrs.",
+    "tr": "kadın / Bayan",
+    "bsp": "Die Frau neben mir liest ein Buch.",
+    "bsp_en": "The woman next to me is reading a book."
+  },
+  "frei": {
+    "en": "free",
+    "tr": "boş / özgür",
+    "bsp": "Ist dieser Platz noch frei?",
+    "bsp_en": "Is this seat still free?"
+  },
+  "Freitag": {
+    "en": "Friday",
+    "tr": "Cuma",
+    "bsp": "Am Freitag habe ich keine Zeit.",
+    "bsp_en": "I don't have time on Friday."
+  },
+  "Freizeit": {
+    "en": "free time",
+    "tr": "boş zaman",
+    "bsp": "In meiner Freizeit lese ich gern.",
+    "bsp_en": "In my free time I like to read."
+  },
+  "fremd": {
+    "en": "foreign / strange",
+    "tr": "yabancı",
+    "bsp": "Diese Stadt ist mir noch fremd.",
+    "bsp_en": "This city is still strange to me."
+  },
+  "freuen": {
+    "en": "to be glad / look forward to",
+    "tr": "sevinmek",
+    "bsp": "Ich freue mich auf deinen Besuch.",
+    "bsp_en": "I'm looking forward to your visit."
+  },
+  "Freund": {
+    "en": "friend (male) / boyfriend",
+    "tr": "arkadaş / erkek arkadaş",
+    "bsp": "Mein Freund kommt aus Frankreich.",
+    "bsp_en": "My friend comes from France."
+  },
+  "Freundin": {
+    "en": "friend (female) / girlfriend",
+    "tr": "arkadaş / kız arkadaş",
+    "bsp": "Meine Freundin studiert in Berlin.",
+    "bsp_en": "My friend is studying in Berlin."
+  },
+  "früher": {
+    "en": "earlier / in the past",
+    "tr": "eskiden / önceden",
+    "bsp": "Früher habe ich in Köln gewohnt.",
+    "bsp_en": "I used to live in Cologne."
+  },
+  "Frühjahr": {
+    "en": "spring",
+    "tr": "ilkbahar",
+    "bsp": "Im Frühjahr blühen die Blumen.",
+    "bsp_en": "In spring the flowers bloom."
+  },
+  "Frühling": {
+    "en": "spring",
+    "tr": "ilkbahar",
+    "bsp": "Der Frühling ist meine Lieblingsjahreszeit.",
+    "bsp_en": "Spring is my favorite season."
+  },
+  "Frühstück": {
+    "en": "breakfast",
+    "tr": "kahvaltı",
+    "bsp": "Das Frühstück ist im Hotelpreis enthalten.",
+    "bsp_en": "Breakfast is included in the hotel price."
+  },
+  "frühstücken": {
+    "en": "to have breakfast",
+    "tr": "kahvaltı yapmak",
+    "bsp": "Wir frühstücken heute später.",
+    "bsp_en": "We're having breakfast later today."
+  },
+  "Führung": {
+    "en": "guided tour / leadership",
+    "tr": "rehberli tur / liderlik",
+    "bsp": "Die Führung durch das Museum war interessant.",
+    "bsp_en": "The guided tour through the museum was interesting."
+  },
+  "fünf": {
+    "en": "five",
+    "tr": "beş",
+    "bsp": "Ich habe fünf Geschwister.",
+    "bsp_en": "I have five siblings."
+  },
+  "fünfzehn": {
+    "en": "fifteen",
+    "tr": "on beş",
+    "bsp": "Der Kurs dauert fünfzehn Wochen.",
+    "bsp_en": "The course lasts fifteen weeks."
+  },
+  "fünfzig": {
+    "en": "fifty",
+    "tr": "elli",
+    "bsp": "Mein Vater wird bald fünfzig.",
+    "bsp_en": "My father will soon turn fifty."
+  },
+  "für": {
+    "en": "for",
+    "tr": "için",
+    "bsp": "Das Geschenk ist für dich.",
+    "bsp_en": "The gift is for you."
+  },
+  "Fuß": {
+    "en": "foot",
+    "tr": "ayak",
+    "bsp": "Wir gehen zu Fuß zum Bahnhof.",
+    "bsp_en": "We're walking to the train station."
+  },
+  "Fußball": {
+    "en": "football / soccer",
+    "tr": "futbol",
+    "bsp": "Er spielt jeden Samstag Fußball.",
+    "bsp_en": "He plays football every Saturday."
+  },
+  "Garten": {
+    "en": "garden",
+    "tr": "bahçe",
+    "bsp": "Im Sommer sitzen wir oft im Garten.",
+    "bsp_en": "In summer we often sit in the garden."
+  },
+  "Gast": {
+    "en": "guest",
+    "tr": "misafir",
+    "bsp": "Wir erwarten heute Abend Gäste.",
+    "bsp_en": "We're expecting guests tonight."
+  },
+  "geben": {
+    "en": "to give",
+    "tr": "vermek",
+    "bsp": "Kannst du mir das Salz geben?",
+    "bsp_en": "Can you give me the salt?"
+  },
+  "geboren": {
+    "en": "born",
+    "tr": "doğmuş",
+    "bsp": "Ich bin in Istanbul geboren.",
+    "bsp_en": "I was born in Istanbul."
+  },
+  "Geburtsjahr": {
+    "en": "year of birth",
+    "tr": "doğum yılı",
+    "bsp": "Bitte geben Sie Ihr Geburtsjahr an.",
+    "bsp_en": "Please state your year of birth."
+  },
+  "Geburtsort": {
+    "en": "place of birth",
+    "tr": "doğum yeri",
+    "bsp": "Mein Geburtsort ist Ankara.",
+    "bsp_en": "My place of birth is Ankara."
+  },
+  "Geburtstag": {
+    "en": "birthday",
+    "tr": "doğum günü",
+    "bsp": "Ich habe morgen Geburtstag.",
+    "bsp_en": "Tomorrow is my birthday."
+  },
+  "gefallen": {
+    "en": "to please / like",
+    "tr": "hoşuna gitmek",
+    "bsp": "Die Wohnung gefällt mir sehr gut.",
+    "bsp_en": "I like the apartment very much."
+  },
+  "gegen": {
+    "en": "against / around (time)",
+    "tr": "karşı / civarında",
+    "bsp": "Ich komme gegen acht Uhr an.",
+    "bsp_en": "I'll arrive around eight o'clock."
+  },
+  "gehen": {
+    "en": "to go / walk",
+    "tr": "gitmek",
+    "bsp": "Ich gehe jetzt nach Hause.",
+    "bsp_en": "I'm going home now."
+  },
+  "gehören": {
+    "en": "to belong to",
+    "tr": "ait olmak",
+    "bsp": "Dieses Auto gehört meinem Bruder.",
+    "bsp_en": "This car belongs to my brother."
+  },
+  "gelb": {
+    "en": "yellow",
+    "tr": "sarı",
+    "bsp": "Die Sonne ist gelb.",
+    "bsp_en": "The sun is yellow."
+  },
+  "Geld": {
+    "en": "money",
+    "tr": "para",
+    "bsp": "Ich habe nicht genug Geld dabei.",
+    "bsp_en": "I don't have enough money with me."
+  },
+  "Gemüse": {
+    "en": "vegetables",
+    "tr": "sebze",
+    "bsp": "Ich esse jeden Tag frisches Gemüse.",
+    "bsp_en": "I eat fresh vegetables every day."
+  },
+  "Gepäck": {
+    "en": "luggage",
+    "tr": "bagaj",
+    "bsp": "Mein Gepäck ist noch nicht angekommen.",
+    "bsp_en": "My luggage hasn't arrived yet."
+  },
+  "gerade": {
+    "en": "just / straight",
+    "tr": "tam şu anda / düz",
+    "bsp": "Ich koche gerade das Abendessen.",
+    "bsp_en": "I'm just cooking dinner right now."
+  },
+  "geradeaus": {
+    "en": "straight ahead",
+    "tr": "düz ileri",
+    "bsp": "Gehen Sie einfach geradeaus.",
+    "bsp_en": "Just go straight ahead."
+  },
+  "gern": {
+    "en": "gladly / like to",
+    "tr": "seve seve",
+    "bsp": "Ich helfe dir gern.",
+    "bsp_en": "I'm glad to help you."
+  },
+  "gerne": {
+    "en": "gladly / like to",
+    "tr": "seve seve",
+    "bsp": "Ich trinke gerne Tee am Morgen.",
+    "bsp_en": "I like to drink tea in the morning."
+  },
+  "Geschäft": {
+    "en": "shop / business",
+    "tr": "dükkan / iş",
+    "bsp": "Das Geschäft schließt um acht Uhr.",
+    "bsp_en": "The shop closes at eight o'clock."
+  },
+  "Geschenk": {
+    "en": "gift",
+    "tr": "hediye",
+    "bsp": "Das ist ein Geschenk für meine Mutter.",
+    "bsp_en": "This is a gift for my mother."
+  },
+  "geschlossen": {
+    "en": "closed",
+    "tr": "kapalı",
+    "bsp": "Das Museum ist montags geschlossen.",
+    "bsp_en": "The museum is closed on Mondays."
+  },
+  "Geschwister": {
+    "en": "siblings",
+    "tr": "kardeşler",
+    "bsp": "Hast du Geschwister?",
+    "bsp_en": "Do you have siblings?"
+  },
+  "Gespräch": {
+    "en": "conversation",
+    "tr": "konuşma",
+    "bsp": "Wir hatten ein langes Gespräch.",
+    "bsp_en": "We had a long conversation."
+  },
+  "gestern": {
+    "en": "yesterday",
+    "tr": "dün",
+    "bsp": "Gestern war ich beim Arzt.",
+    "bsp_en": "Yesterday I was at the doctor's."
+  },
+  "Getränk": {
+    "en": "beverage",
+    "tr": "içecek",
+    "bsp": "Welches Getränk möchten Sie?",
+    "bsp_en": "Which beverage would you like?"
+  },
+  "Gewicht": {
+    "en": "weight",
+    "tr": "ağırlık",
+    "bsp": "Das Gewicht des Koffers ist zu hoch.",
+    "bsp_en": "The weight of the suitcase is too high."
+  },
+  "gewinnen": {
+    "en": "to win",
+    "tr": "kazanmak",
+    "bsp": "Unsere Mannschaft hat das Spiel gewonnen.",
+    "bsp_en": "Our team won the game."
+  },
+  "Glas": {
+    "en": "glass",
+    "tr": "bardak / cam",
+    "bsp": "Ich hätte gern ein Glas Wasser.",
+    "bsp_en": "I would like a glass of water."
+  },
+  "glauben": {
+    "en": "to believe / think",
+    "tr": "inanmak / sanmak",
+    "bsp": "Ich glaube, es regnet gleich.",
+    "bsp_en": "I think it's about to rain."
+  },
+  "gleich": {
+    "en": "same / soon",
+    "tr": "aynı / hemen",
+    "bsp": "Ich komme gleich zu dir.",
+    "bsp_en": "I'll come to you right away."
+  },
+  "Gleis": {
+    "en": "platform / track",
+    "tr": "peron / ray",
+    "bsp": "Der Zug fährt von Gleis fünf ab.",
+    "bsp_en": "The train departs from platform five."
+  },
+  "Glück": {
+    "en": "luck / happiness",
+    "tr": "şans / mutluluk",
+    "bsp": "Ich wünsche dir viel Glück!",
+    "bsp_en": "I wish you lots of luck!"
+  },
+  "glücklich": {
+    "en": "happy",
+    "tr": "mutlu",
+    "bsp": "Ich bin sehr glücklich mit meinem Leben.",
+    "bsp_en": "I'm very happy with my life."
+  },
+  "Glückwunsch": {
+    "en": "congratulations",
+    "tr": "tebrik",
+    "bsp": "Herzlichen Glückwunsch zum Geburtstag!",
+    "bsp_en": "Happy birthday!"
+  },
+  "Grad": {
+    "en": "degree",
+    "tr": "derece",
+    "bsp": "Heute sind es dreißig Grad.",
+    "bsp_en": "Today it's thirty degrees."
+  },
+  "grade": {
+    "en": "just (colloquial)",
+    "tr": "tam şu anda",
+    "bsp": "Ich bin grade unterwegs.",
+    "bsp_en": "I'm just on my way."
+  },
+  "gradeaus": {
+    "en": "straight ahead (colloquial)",
+    "tr": "düz ileri",
+    "bsp": "Fahren Sie gradeaus bis zur Ampel.",
+    "bsp_en": "Drive straight ahead to the traffic light."
+  },
+  "Gramm": {
+    "en": "gram",
+    "tr": "gram",
+    "bsp": "Ich brauche fünfhundert Gramm Mehl.",
+    "bsp_en": "I need five hundred grams of flour."
+  },
+  "gratulieren": {
+    "en": "to congratulate",
+    "tr": "tebrik etmek",
+    "bsp": "Ich gratuliere dir zur bestandenen Prüfung.",
+    "bsp_en": "I congratulate you on passing the exam."
+  },
+  "grau": {
+    "en": "gray",
+    "tr": "gri",
+    "bsp": "Der Himmel ist heute grau.",
+    "bsp_en": "The sky is gray today."
+  },
+  "grillen": {
+    "en": "to grill / barbecue",
+    "tr": "mangal yapmak",
+    "bsp": "Im Sommer grillen wir oft im Garten.",
+    "bsp_en": "In summer we often barbecue in the garden."
+  },
+  "groß": {
+    "en": "big / tall",
+    "tr": "büyük / uzun boylu",
+    "bsp": "Mein Bruder ist sehr groß.",
+    "bsp_en": "My brother is very tall."
+  },
+  "Größe": {
+    "en": "size",
+    "tr": "beden / boyut",
+    "bsp": "Welche Größe brauchen Sie?",
+    "bsp_en": "What size do you need?"
+  },
+  "Großeltern": {
+    "en": "grandparents",
+    "tr": "büyükanne ve büyükbaba",
+    "bsp": "Meine Großeltern wohnen auf dem Land.",
+    "bsp_en": "My grandparents live in the countryside."
+  },
+  "Großmutter": {
+    "en": "grandmother",
+    "tr": "büyükanne",
+    "bsp": "Meine Großmutter kocht sehr gut.",
+    "bsp_en": "My grandmother cooks very well."
+  },
+  "Großvater": {
+    "en": "grandfather",
+    "tr": "büyükbaba",
+    "bsp": "Mein Großvater erzählt gern Geschichten.",
+    "bsp_en": "My grandfather likes to tell stories."
+  },
+  "grün": {
+    "en": "green",
+    "tr": "yeşil",
+    "bsp": "Der Wald ist im Sommer sehr grün.",
+    "bsp_en": "The forest is very green in summer."
+  },
+  "Gruppe": {
+    "en": "group",
+    "tr": "grup",
+    "bsp": "Wir arbeiten heute in kleinen Gruppen.",
+    "bsp_en": "Today we're working in small groups."
+  },
+  "Gruß": {
+    "en": "greeting",
+    "tr": "selam",
+    "bsp": "Viele Grüße an deine Familie!",
+    "bsp_en": "Best regards to your family!"
+  },
+  "gültig": {
+    "en": "valid",
+    "tr": "geçerli",
+    "bsp": "Der Ausweis ist noch fünf Jahre gültig.",
+    "bsp_en": "The ID is valid for five more years."
+  },
+  "günstig": {
+    "en": "cheap / favorable",
+    "tr": "uygun fiyatlı",
+    "bsp": "Diese Wohnung ist sehr günstig.",
+    "bsp_en": "This apartment is very cheap."
+  },
+  "gut": {
+    "en": "good",
+    "tr": "iyi",
+    "bsp": "Das Essen schmeckt sehr gut.",
+    "bsp_en": "The food tastes very good."
+  },
+  "Haar": {
+    "en": "hair",
+    "tr": "saç",
+    "bsp": "Sie hat lange, blonde Haare.",
+    "bsp_en": "She has long, blonde hair."
+  },
+  "haben": {
+    "en": "to have",
+    "tr": "sahip olmak",
+    "bsp": "Ich habe heute keine Zeit.",
+    "bsp_en": "I don't have time today."
+  },
+  "Hähnchen": {
+    "en": "chicken (food)",
+    "tr": "tavuk (yemek)",
+    "bsp": "Ich esse gern gegrilltes Hähnchen.",
+    "bsp_en": "I like to eat grilled chicken."
+  },
+  "halb": {
+    "en": "half",
+    "tr": "yarım",
+    "bsp": "Es ist halb neun.",
+    "bsp_en": "It's half past eight."
+  },
+  "Halbpension": {
+    "en": "half board",
+    "tr": "yarım pansiyon",
+    "bsp": "Wir haben Halbpension im Hotel gebucht.",
+    "bsp_en": "We booked half board at the hotel."
+  },
+  "Halle": {
+    "en": "hall",
+    "tr": "salon",
+    "bsp": "Das Konzert findet in der großen Halle statt.",
+    "bsp_en": "The concert takes place in the big hall."
+  },
+  "hallo": {
+    "en": "hello",
+    "tr": "merhaba",
+    "bsp": "Hallo, wie geht es dir?",
+    "bsp_en": "Hello, how are you?"
+  },
+  "halten": {
+    "en": "to hold / stop",
+    "tr": "tutmak / durmak",
+    "bsp": "Der Bus hält an jeder Haltestelle.",
+    "bsp_en": "The bus stops at every stop."
+  },
+  "Haltestelle": {
+    "en": "stop (bus/tram)",
+    "tr": "durak",
+    "bsp": "Die nächste Haltestelle ist der Marktplatz.",
+    "bsp_en": "The next stop is the market square."
+  },
+  "Hand": {
+    "en": "hand",
+    "tr": "el",
+    "bsp": "Gib mir bitte deine Hand.",
+    "bsp_en": "Please give me your hand."
+  },
+  "Handy": {
+    "en": "mobile phone",
+    "tr": "cep telefonu",
+    "bsp": "Mein Handy hat keinen Akku mehr.",
+    "bsp_en": "My mobile phone is out of battery."
+  },
+  "Haus": {
+    "en": "house",
+    "tr": "ev",
+    "bsp": "Wir wohnen in einem kleinen Haus.",
+    "bsp_en": "We live in a small house."
+  },
+  "Hausaufgabe": {
+    "en": "homework",
+    "tr": "ev ödevi",
+    "bsp": "Ich mache meine Hausaufgaben nach der Schule.",
+    "bsp_en": "I do my homework after school."
+  },
+  "Hausfrau": {
+    "en": "housewife",
+    "tr": "ev hanımı",
+    "bsp": "Meine Nachbarin ist Hausfrau.",
+    "bsp_en": "My neighbor is a housewife."
+  },
+  "Hausmann": {
+    "en": "house husband",
+    "tr": "ev erkeği",
+    "bsp": "Er ist seit einem Jahr Hausmann.",
+    "bsp_en": "He has been a house husband for a year."
+  },
+  "Heimat": {
+    "en": "homeland",
+    "tr": "vatan / anavatan",
+    "bsp": "Meine Heimat ist die Türkei.",
+    "bsp_en": "My homeland is Turkey."
+  },
+  "heiraten": {
+    "en": "to marry",
+    "tr": "evlenmek",
+    "bsp": "Sie heiraten nächsten Sommer.",
+    "bsp_en": "They're getting married next summer."
+  },
+  "heißen": {
+    "en": "to be called",
+    "tr": "adında olmak",
+    "bsp": "Wie heißt du?",
+    "bsp_en": "What is your name?"
+  },
+  "helfen": {
+    "en": "to help",
+    "tr": "yardım etmek",
+    "bsp": "Kannst du mir bitte helfen?",
+    "bsp_en": "Can you please help me?"
+  },
+  "hell": {
+    "en": "bright / light",
+    "tr": "aydınlık / açık renk",
+    "bsp": "Das Zimmer ist sehr hell.",
+    "bsp_en": "The room is very bright."
+  },
+  "Herbst": {
+    "en": "autumn / fall",
+    "tr": "sonbahar",
+    "bsp": "Im Herbst werden die Blätter bunt.",
+    "bsp_en": "In autumn the leaves turn colorful."
+  },
+  "Herd": {
+    "en": "stove",
+    "tr": "ocak",
+    "bsp": "Der Herd in der Küche ist neu.",
+    "bsp_en": "The stove in the kitchen is new."
+  },
+  "Herr": {
+    "en": "Mr. / gentleman",
+    "tr": "Bay / bey",
+    "bsp": "Herr Müller wartet vor der Tür.",
+    "bsp_en": "Mr. Müller is waiting outside the door."
+  },
+  "herzlich": {
+    "en": "cordial / warm",
+    "tr": "içten / samimi",
+    "bsp": "Herzlichen Glückwunsch zur bestandenen Prüfung!",
+    "bsp_en": "Warm congratulations on passing the exam!"
+  },
+  "heut": {
+    "en": "today (colloquial)",
+    "tr": "bugün",
+    "bsp": "Heut habe ich leider keine Zeit.",
+    "bsp_en": "I unfortunately don't have time today."
+  },
+  "heute": {
+    "en": "today",
+    "tr": "bugün",
+    "bsp": "Heute ist das Wetter sehr schön.",
+    "bsp_en": "The weather is very nice today."
+  },
+  "hier": {
+    "en": "here",
+    "tr": "burada",
+    "bsp": "Ich wohne seit zwei Jahren hier.",
+    "bsp_en": "I've been living here for two years."
+  },
+  "Hilfe": {
+    "en": "help",
+    "tr": "yardım",
+    "bsp": "Vielen Dank für deine Hilfe!",
+    "bsp_en": "Thank you very much for your help!"
+  },
+  "hinten": {
+    "en": "at the back",
+    "tr": "arkada",
+    "bsp": "Die Kinder sitzen hinten im Auto.",
+    "bsp_en": "The children sit at the back of the car."
+  },
+  "Hobby": {
+    "en": "hobby",
+    "tr": "hobi",
+    "bsp": "Mein Hobby ist Fotografieren.",
+    "bsp_en": "My hobby is photography."
+  },
+  "hoch": {
+    "en": "high / tall",
+    "tr": "yüksek",
+    "bsp": "Der Berg ist sehr hoch.",
+    "bsp_en": "The mountain is very high."
+  },
+  "Hochzeit": {
+    "en": "wedding",
+    "tr": "düğün",
+    "bsp": "Ihre Hochzeit war wunderschön.",
+    "bsp_en": "Their wedding was beautiful."
+  },
+  "holen": {
+    "en": "to fetch / get",
+    "tr": "getirmek / almak",
+    "bsp": "Ich hole schnell Brot vom Bäcker.",
+    "bsp_en": "I'll quickly get bread from the bakery."
+  },
+  "hören": {
+    "en": "to hear / listen",
+    "tr": "duymak / dinlemek",
+    "bsp": "Ich höre gern Musik.",
+    "bsp_en": "I like to listen to music."
+  },
+  "Hotel": {
+    "en": "hotel",
+    "tr": "otel",
+    "bsp": "Wir übernachten in einem kleinen Hotel.",
+    "bsp_en": "We're staying at a small hotel."
+  },
+  "Hund": {
+    "en": "dog",
+    "tr": "köpek",
+    "bsp": "Unser Hund heißt Max.",
+    "bsp_en": "Our dog's name is Max."
+  },
+  "hundert": {
+    "en": "hundred",
+    "tr": "yüz",
+    "bsp": "Das kostet ungefähr hundert Euro.",
+    "bsp_en": "That costs about a hundred euros."
+  },
+  "Hunger": {
+    "en": "hunger",
+    "tr": "açlık",
+    "bsp": "Ich habe großen Hunger.",
+    "bsp_en": "I'm very hungry."
+  },
+  "ich": {
+    "en": "I",
+    "tr": "ben",
+    "bsp": "Ich komme aus der Türkei.",
+    "bsp_en": "I come from Turkey."
+  },
+  "ihm": {
+    "en": "to him (dative)",
+    "tr": "ona (erkek)",
+    "bsp": "Ich gebe ihm das Buch.",
+    "bsp_en": "I'm giving him the book."
+  },
+  "ihn": {
+    "en": "him (accusative)",
+    "tr": "onu (erkek)",
+    "bsp": "Ich sehe ihn jeden Tag.",
+    "bsp_en": "I see him every day."
+  },
+  "Ihr": {
+    "en": "your (formal)",
+    "tr": "sizin",
+    "bsp": "Ist das Ihr Auto?",
+    "bsp_en": "Is that your car?"
+  },
+  "Ihre": {
+    "en": "your (formal)",
+    "tr": "sizin",
+    "bsp": "Wie lautet Ihre Adresse?",
+    "bsp_en": "What is your address?"
+  },
+  "immer": {
+    "en": "always",
+    "tr": "her zaman",
+    "bsp": "Er kommt immer pünktlich.",
+    "bsp_en": "He always arrives on time."
+  },
+  "in": {
+    "en": "in",
+    "tr": "içinde",
+    "bsp": "Ich wohne in Berlin.",
+    "bsp_en": "I live in Berlin."
+  },
+  "Information": {
+    "en": "information",
+    "tr": "bilgi",
+    "bsp": "Ich brauche mehr Informationen dazu.",
+    "bsp_en": "I need more information about that."
+  },
+  "ins": {
+    "en": "into the",
+    "tr": "içine",
+    "bsp": "Wir gehen ins Kino.",
+    "bsp_en": "We're going to the cinema."
+  },
+  "international": {
+    "en": "international",
+    "tr": "uluslararası",
+    "bsp": "Die Firma ist international bekannt.",
+    "bsp_en": "The company is internationally known."
+  },
+  "Internet": {
+    "en": "internet",
+    "tr": "internet",
+    "bsp": "Ich surfe gern im Internet.",
+    "bsp_en": "I like to surf the internet."
+  },
+  "ja": {
+    "en": "yes",
+    "tr": "evet",
+    "bsp": "Ja, ich komme gern mit.",
+    "bsp_en": "Yes, I'll gladly come along."
+  },
+  "Jacke": {
+    "en": "jacket",
+    "tr": "ceket",
+    "bsp": "Zieh eine warme Jacke an.",
+    "bsp_en": "Put on a warm jacket."
+  },
+  "Jahr": {
+    "en": "year",
+    "tr": "yıl",
+    "bsp": "Ich lerne seit einem Jahr Deutsch.",
+    "bsp_en": "I've been learning German for a year."
+  },
+  "Januar": {
+    "en": "January",
+    "tr": "Ocak",
+    "bsp": "Im Januar ist es meistens sehr kalt.",
+    "bsp_en": "In January it's usually very cold."
+  },
+  "jede": {
+    "en": "every / each",
+    "tr": "her",
+    "bsp": "Jede Woche gehe ich einkaufen.",
+    "bsp_en": "Every week I go shopping."
+  },
+  "jeder": {
+    "en": "every / each",
+    "tr": "her",
+    "bsp": "Jeder Mensch braucht Urlaub.",
+    "bsp_en": "Every person needs a vacation."
+  },
+  "jedes": {
+    "en": "every / each",
+    "tr": "her",
+    "bsp": "Jedes Kind bekommt ein Geschenk.",
+    "bsp_en": "Every child gets a present."
+  },
+  "jetzt": {
+    "en": "now",
+    "tr": "şimdi",
+    "bsp": "Ich muss jetzt leider gehen.",
+    "bsp_en": "I unfortunately have to go now."
+  },
+  "Job": {
+    "en": "job",
+    "tr": "iş",
+    "bsp": "Ich suche einen neuen Job.",
+    "bsp_en": "I'm looking for a new job."
+  },
+  "Jugendliche": {
+    "en": "teenager / young person",
+    "tr": "genç",
+    "bsp": "Viele Jugendliche nutzen soziale Medien.",
+    "bsp_en": "Many teenagers use social media."
+  },
+  "Juli": {
+    "en": "July",
+    "tr": "Temmuz",
+    "bsp": "Im Juli fahren wir ans Meer.",
+    "bsp_en": "In July we go to the seaside."
+  },
+  "jung": {
+    "en": "young",
+    "tr": "genç",
+    "bsp": "Sie ist noch sehr jung.",
+    "bsp_en": "She is still very young."
+  },
+  "Junge": {
+    "en": "boy",
+    "tr": "erkek çocuk",
+    "bsp": "Der Junge spielt im Garten.",
+    "bsp_en": "The boy is playing in the garden."
+  },
+  "Juni": {
+    "en": "June",
+    "tr": "Haziran",
+    "bsp": "Im Juni beginnen die Sommerferien.",
+    "bsp_en": "Summer vacation starts in June."
+  },
+  "Kaffee": {
+    "en": "coffee",
+    "tr": "kahve",
+    "bsp": "Ich trinke morgens immer Kaffee.",
+    "bsp_en": "I always drink coffee in the morning."
+  },
+  "kaputt": {
+    "en": "broken",
+    "tr": "bozuk / kırık",
+    "bsp": "Mein Handy ist leider kaputt.",
+    "bsp_en": "My phone is unfortunately broken."
+  },
+  "Karte": {
+    "en": "card / map / ticket",
+    "tr": "kart / harita / bilet",
+    "bsp": "Ich zahle mit Karte.",
+    "bsp_en": "I'll pay by card."
+  },
+  "Kartoffel": {
+    "en": "potato",
+    "tr": "patates",
+    "bsp": "Wir essen heute Kartoffeln mit Fleisch.",
+    "bsp_en": "We're eating potatoes with meat today."
+  },
+  "Kasse": {
+    "en": "cash register / checkout",
+    "tr": "kasa",
+    "bsp": "Bitte gehen Sie zur Kasse.",
+    "bsp_en": "Please go to the checkout."
+  },
+  "kaufen": {
+    "en": "to buy",
+    "tr": "satın almak",
+    "bsp": "Ich kaufe ein neues Fahrrad.",
+    "bsp_en": "I'm buying a new bicycle."
+  },
+  "kein": {
+    "en": "no / not any",
+    "tr": "hiç",
+    "bsp": "Ich habe heute kein Geld dabei.",
+    "bsp_en": "I don't have any money with me today."
+  },
+  "kennen": {
+    "en": "to know (someone/something)",
+    "tr": "tanımak / bilmek",
+    "bsp": "Ich kenne diese Stadt sehr gut.",
+    "bsp_en": "I know this city very well."
+  },
+  "kennenlernen": {
+    "en": "to get to know / meet",
+    "tr": "tanışmak",
+    "bsp": "Ich möchte dich gern kennenlernen.",
+    "bsp_en": "I would like to get to know you."
+  },
+  "Kilo": {
+    "en": "kilo",
+    "tr": "kilo",
+    "bsp": "Ich kaufe zwei Kilo Äpfel.",
+    "bsp_en": "I'm buying two kilos of apples."
+  },
+  "Kilogramm": {
+    "en": "kilogram",
+    "tr": "kilogram",
+    "bsp": "Der Koffer wiegt fünfzehn Kilogramm.",
+    "bsp_en": "The suitcase weighs fifteen kilograms."
+  },
+  "Kilometer": {
+    "en": "kilometer",
+    "tr": "kilometre",
+    "bsp": "Der Bahnhof ist zwei Kilometer entfernt.",
+    "bsp_en": "The train station is two kilometers away."
+  },
+  "Kind": {
+    "en": "child",
+    "tr": "çocuk",
+    "bsp": "Das Kind spielt im Park.",
+    "bsp_en": "The child is playing in the park."
+  },
+  "Kindergarten": {
+    "en": "kindergarten",
+    "tr": "anaokulu",
+    "bsp": "Mein Sohn geht in den Kindergarten.",
+    "bsp_en": "My son goes to kindergarten."
+  },
+  "Kino": {
+    "en": "cinema",
+    "tr": "sinema",
+    "bsp": "Wir gehen heute ins Kino.",
+    "bsp_en": "We're going to the cinema today."
+  },
+  "Kiosk": {
+    "en": "kiosk",
+    "tr": "büfe",
+    "bsp": "Am Kiosk kann man Zeitungen kaufen.",
+    "bsp_en": "You can buy newspapers at the kiosk."
+  },
+  "klar": {
+    "en": "clear / of course",
+    "tr": "açık / tabii ki",
+    "bsp": "Klar, ich helfe dir gern!",
+    "bsp_en": "Sure, I'll gladly help you!"
+  },
+  "Klasse": {
+    "en": "class",
+    "tr": "sınıf",
+    "bsp": "Unsere Klasse hat zwanzig Schüler.",
+    "bsp_en": "Our class has twenty students."
+  },
+  "Kleidung": {
+    "en": "clothing",
+    "tr": "giysi",
+    "bsp": "Ich kaufe neue Kleidung für den Winter.",
+    "bsp_en": "I'm buying new clothing for winter."
+  },
+  "klein": {
+    "en": "small",
+    "tr": "küçük",
+    "bsp": "Unsere Wohnung ist ziemlich klein.",
+    "bsp_en": "Our apartment is quite small."
+  },
+  "kochen": {
+    "en": "to cook",
+    "tr": "yemek pişirmek",
+    "bsp": "Ich koche heute Abend Pasta.",
+    "bsp_en": "I'm cooking pasta tonight."
+  },
+  "Koffer": {
+    "en": "suitcase",
+    "tr": "bavul",
+    "bsp": "Mein Koffer ist sehr schwer.",
+    "bsp_en": "My suitcase is very heavy."
+  },
+  "Kollege": {
+    "en": "colleague",
+    "tr": "iş arkadaşı",
+    "bsp": "Mein Kollege hilft mir oft.",
+    "bsp_en": "My colleague often helps me."
+  },
+  "kommen": {
+    "en": "to come",
+    "tr": "gelmek",
+    "bsp": "Kommst du morgen zur Party?",
+    "bsp_en": "Are you coming to the party tomorrow?"
+  },
+  "können": {
+    "en": "to be able to / can",
+    "tr": "yapabilmek",
+    "bsp": "Ich kann sehr gut kochen.",
+    "bsp_en": "I can cook very well."
+  },
+  "Konto": {
+    "en": "bank account",
+    "tr": "hesap",
+    "bsp": "Ich habe ein neues Konto eröffnet.",
+    "bsp_en": "I opened a new bank account."
+  },
+  "Kopf": {
+    "en": "head",
+    "tr": "kafa / baş",
+    "bsp": "Mir tut der Kopf weh.",
+    "bsp_en": "My head hurts."
+  },
+  "kosten": {
+    "en": "to cost",
+    "tr": "mal olmak",
+    "bsp": "Wie viel kostet dieses Buch?",
+    "bsp_en": "How much does this book cost?"
+  },
+  "krank": {
+    "en": "sick / ill",
+    "tr": "hasta",
+    "bsp": "Ich bin heute leider krank.",
+    "bsp_en": "I'm unfortunately sick today."
+  },
+  "Kreditkarte": {
+    "en": "credit card",
+    "tr": "kredi kartı",
+    "bsp": "Ich zahle mit Kreditkarte.",
+    "bsp_en": "I'll pay with my credit card."
+  },
+  "kriegen": {
+    "en": "to get (colloquial)",
+    "tr": "almak (günlük dil)",
+    "bsp": "Ich kriege morgen mein Zeugnis.",
+    "bsp_en": "I'm getting my report card tomorrow."
+  },
+  "Küche": {
+    "en": "kitchen",
+    "tr": "mutfak",
+    "bsp": "Die Küche ist sehr modern.",
+    "bsp_en": "The kitchen is very modern."
+  },
+  "Kuchen": {
+    "en": "cake",
+    "tr": "kek / pasta",
+    "bsp": "Meine Oma backt einen leckeren Kuchen.",
+    "bsp_en": "My grandma bakes a delicious cake."
+  },
+  "Kugelschreiber": {
+    "en": "ballpoint pen",
+    "tr": "tükenmez kalem",
+    "bsp": "Hast du einen Kugelschreiber für mich?",
+    "bsp_en": "Do you have a pen for me?"
+  },
+  "Kühlschrank": {
+    "en": "refrigerator",
+    "tr": "buzdolabı",
+    "bsp": "Die Milch ist im Kühlschrank.",
+    "bsp_en": "The milk is in the refrigerator."
+  },
+  "kulturell": {
+    "en": "cultural",
+    "tr": "kültürel",
+    "bsp": "Die Stadt bietet viele kulturelle Angebote.",
+    "bsp_en": "The city offers many cultural activities."
+  },
+  "kümmern": {
+    "en": "to take care of",
+    "tr": "ilgilenmek",
+    "bsp": "Ich kümmere mich um meine kranke Oma.",
+    "bsp_en": "I'm taking care of my sick grandma."
+  },
+  "Kunde": {
+    "en": "customer (male)",
+    "tr": "müşteri",
+    "bsp": "Der Kunde wartet an der Kasse.",
+    "bsp_en": "The customer is waiting at the checkout."
+  },
+  "Kundin": {
+    "en": "customer (female)",
+    "tr": "müşteri (kadın)",
+    "bsp": "Die Kundin möchte das Kleid umtauschen.",
+    "bsp_en": "The customer wants to exchange the dress."
+  },
+  "Kurs": {
+    "en": "course",
+    "tr": "kurs",
+    "bsp": "Ich besuche einen Deutschkurs.",
+    "bsp_en": "I'm attending a German course."
+  },
+  "kurz": {
+    "en": "short",
+    "tr": "kısa",
+    "bsp": "Der Film war ziemlich kurz.",
+    "bsp_en": "The film was quite short."
+  },
+  "lachen": {
+    "en": "to laugh",
+    "tr": "gülmek",
+    "bsp": "Wir haben den ganzen Abend gelacht.",
+    "bsp_en": "We laughed all evening."
+  },
+  "Laden": {
+    "en": "shop / store",
+    "tr": "dükkan",
+    "bsp": "Der Laden hat bis acht Uhr geöffnet.",
+    "bsp_en": "The shop is open until eight o'clock."
+  },
+  "Land": {
+    "en": "country",
+    "tr": "ülke",
+    "bsp": "Aus welchem Land kommst du?",
+    "bsp_en": "Which country do you come from?"
+  },
+  "lang": {
+    "en": "long",
+    "tr": "uzun",
+    "bsp": "Der Weg zur Arbeit ist sehr lang.",
+    "bsp_en": "The way to work is very long."
+  },
+  "lange": {
+    "en": "for a long time",
+    "tr": "uzun süre",
+    "bsp": "Ich warte schon lange auf dich.",
+    "bsp_en": "I've been waiting for you for a long time."
+  },
+  "langsam": {
+    "en": "slow",
+    "tr": "yavaş",
+    "bsp": "Bitte sprechen Sie langsamer.",
+    "bsp_en": "Please speak more slowly."
+  },
+  "laufen": {
+    "en": "to run / walk",
+    "tr": "koşmak / yürümek",
+    "bsp": "Ich laufe jeden Morgen im Park.",
+    "bsp_en": "I run in the park every morning."
+  },
+  "laut": {
+    "en": "loud",
+    "tr": "gürültülü",
+    "bsp": "Die Musik ist mir zu laut.",
+    "bsp_en": "The music is too loud for me."
+  },
+  "leben": {
+    "en": "to live",
+    "tr": "yaşamak",
+    "bsp": "Ich lebe seit drei Jahren in Deutschland.",
+    "bsp_en": "I have been living in Germany for three years."
+  },
+  "Lebensmittel": {
+    "en": "groceries / food",
+    "tr": "gıda / market ürünleri",
+    "bsp": "Ich kaufe Lebensmittel im Supermarkt.",
+    "bsp_en": "I buy groceries at the supermarket."
+  },
+  "ledig": {
+    "en": "single (unmarried)",
+    "tr": "bekar",
+    "bsp": "Ich bin ledig und habe keine Kinder.",
+    "bsp_en": "I am single and have no children."
+  },
+  "legen": {
+    "en": "to lay / put",
+    "tr": "koymak / yatırmak",
+    "bsp": "Ich lege das Buch auf den Tisch.",
+    "bsp_en": "I'm putting the book on the table."
+  },
+  "Lehrer": {
+    "en": "teacher",
+    "tr": "öğretmen",
+    "bsp": "Mein Lehrer ist sehr geduldig.",
+    "bsp_en": "My teacher is very patient."
+  },
+  "leicht": {
+    "en": "easy / light",
+    "tr": "kolay / hafif",
+    "bsp": "Die Prüfung war überraschend leicht.",
+    "bsp_en": "The exam was surprisingly easy."
+  },
+  "leider": {
+    "en": "unfortunately",
+    "tr": "maalesef",
+    "bsp": "Ich kann leider nicht kommen.",
+    "bsp_en": "I unfortunately can't come."
+  },
+  "leise": {
+    "en": "quiet",
+    "tr": "sessiz",
+    "bsp": "Bitte sei leise, das Baby schläft.",
+    "bsp_en": "Please be quiet, the baby is sleeping."
+  },
+  "lernen": {
+    "en": "to learn",
+    "tr": "öğrenmek",
+    "bsp": "Ich lerne seit zwei Jahren Deutsch.",
+    "bsp_en": "I've been learning German for two years."
+  },
+  "lesen": {
+    "en": "to read",
+    "tr": "okumak",
+    "bsp": "Ich lese jeden Abend ein Buch.",
+    "bsp_en": "I read a book every evening."
+  },
+  "letzt": {
+    "en": "last",
+    "tr": "son",
+    "bsp": "Das war unser letzter Urlaubstag.",
+    "bsp_en": "That was our last day of vacation."
+  },
+  "Leute": {
+    "en": "people",
+    "tr": "insanlar",
+    "bsp": "Viele Leute waren auf der Party.",
+    "bsp_en": "Many people were at the party."
+  },
+  "Licht": {
+    "en": "light",
+    "tr": "ışık",
+    "bsp": "Mach bitte das Licht an.",
+    "bsp_en": "Please turn on the light."
+  },
+  "lieb": {
+    "en": "dear / kind",
+    "tr": "sevgili / tatlı",
+    "bsp": "Sie ist eine sehr liebe Person.",
+    "bsp_en": "She is a very kind person."
+  },
+  "lieben": {
+    "en": "to love",
+    "tr": "sevmek",
+    "bsp": "Ich liebe meine Familie sehr.",
+    "bsp_en": "I love my family very much."
+  },
+  "lieber": {
+    "en": "rather / preferably",
+    "tr": "tercihen",
+    "bsp": "Ich trinke lieber Tee als Kaffee.",
+    "bsp_en": "I prefer tea to coffee."
+  },
+  "Lieblingslied": {
+    "en": "favorite song",
+    "tr": "en sevilen şarkı",
+    "bsp": "Das ist mein Lieblingslied.",
+    "bsp_en": "This is my favorite song."
+  },
+  "Lied": {
+    "en": "song",
+    "tr": "şarkı",
+    "bsp": "Sie singt ein trauriges Lied.",
+    "bsp_en": "She's singing a sad song."
+  },
+  "liegen": {
+    "en": "to lie / be located",
+    "tr": "yatmak / bulunmak",
+    "bsp": "Das Buch liegt auf dem Tisch.",
+    "bsp_en": "The book is lying on the table."
+  },
+  "links": {
+    "en": "left",
+    "tr": "sol",
+    "bsp": "Die Post ist links neben der Bank.",
+    "bsp_en": "The post office is to the left of the bank."
+  },
+  "Liter": {
+    "en": "liter",
+    "tr": "litre",
+    "bsp": "Ich kaufe zwei Liter Milch.",
+    "bsp_en": "I'm buying two liters of milk."
+  },
+  "Lkw": {
+    "en": "truck",
+    "tr": "kamyon",
+    "bsp": "Ein großer Lkw blockiert die Straße.",
+    "bsp_en": "A big truck is blocking the road."
+  },
+  "Lokal": {
+    "en": "restaurant / pub",
+    "tr": "lokanta / mekan",
+    "bsp": "Wir treffen uns in einem gemütlichen Lokal.",
+    "bsp_en": "We're meeting at a cozy restaurant."
+  },
+  "Lösung": {
+    "en": "solution",
+    "tr": "çözüm",
+    "bsp": "Ich habe eine gute Lösung für das Problem.",
+    "bsp_en": "I have a good solution for the problem."
+  },
+  "lustig": {
+    "en": "funny",
+    "tr": "komik / eğlenceli",
+    "bsp": "Der Film war wirklich lustig.",
+    "bsp_en": "The film was really funny."
+  },
+  "machen": {
+    "en": "to do / make",
+    "tr": "yapmak",
+    "bsp": "Was machst du heute Abend?",
+    "bsp_en": "What are you doing tonight?"
+  },
+  "Mädchen": {
+    "en": "girl",
+    "tr": "kız çocuk",
+    "bsp": "Das Mädchen spielt mit ihrer Puppe.",
+    "bsp_en": "The girl is playing with her doll."
+  },
+  "Mai": {
+    "en": "May",
+    "tr": "Mayıs",
+    "bsp": "Im Mai wird das Wetter schon warm.",
+    "bsp_en": "In May the weather already gets warm."
+  },
+  "man": {
+    "en": "one / people (impersonal)",
+    "tr": "insan (genel)",
+    "bsp": "Man kann hier gut parken.",
+    "bsp_en": "You can park well here."
+  },
+  "Mann": {
+    "en": "man / husband",
+    "tr": "erkek / koca",
+    "bsp": "Der Mann trägt einen schwarzen Anzug.",
+    "bsp_en": "The man is wearing a black suit."
+  },
+  "männlich": {
+    "en": "male",
+    "tr": "erkek (cinsiyet)",
+    "bsp": "Bitte kreuzen Sie an: männlich oder weiblich.",
+    "bsp_en": "Please tick: male or female."
+  },
+  "März": {
+    "en": "March",
+    "tr": "Mart",
+    "bsp": "Im März beginnt der Frühling.",
+    "bsp_en": "Spring begins in March."
+  },
+  "Maschine": {
+    "en": "machine",
+    "tr": "makine",
+    "bsp": "Die Maschine ist leider kaputt.",
+    "bsp_en": "The machine is unfortunately broken."
+  },
+  "Meer": {
+    "en": "sea",
+    "tr": "deniz",
+    "bsp": "Wir fahren im Sommer ans Meer.",
+    "bsp_en": "In summer we go to the sea."
+  },
+  "mehr": {
+    "en": "more",
+    "tr": "daha fazla",
+    "bsp": "Ich möchte mehr über dich wissen.",
+    "bsp_en": "I would like to know more about you."
+  },
+  "mein": {
+    "en": "my",
+    "tr": "benim",
+    "bsp": "Das ist mein Auto.",
+    "bsp_en": "That is my car."
+  },
+  "meine": {
+    "en": "my",
+    "tr": "benim",
+    "bsp": "Meine Schwester wohnt in Köln.",
+    "bsp_en": "My sister lives in Cologne."
+  },
+  "meist": {
+    "en": "most (of the time)",
+    "tr": "çoğunlukla",
+    "bsp": "Meist arbeite ich von zu Hause aus.",
+    "bsp_en": "Most of the time I work from home."
+  },
+  "Mensch": {
+    "en": "human / person",
+    "tr": "insan",
+    "bsp": "Jeder Mensch ist anders.",
+    "bsp_en": "Every person is different."
+  },
+  "Meter": {
+    "en": "meter",
+    "tr": "metre",
+    "bsp": "Die Wohnung hat fünfzig Quadratmeter.",
+    "bsp_en": "The apartment has fifty square meters."
+  },
+  "Miete": {
+    "en": "rent",
+    "tr": "kira",
+    "bsp": "Die Miete ist diesen Monat gestiegen.",
+    "bsp_en": "The rent has increased this month."
+  },
+  "mieten": {
+    "en": "to rent",
+    "tr": "kiralamak",
+    "bsp": "Wir mieten ein Auto für den Urlaub.",
+    "bsp_en": "We're renting a car for the vacation."
+  },
+  "Milch": {
+    "en": "milk",
+    "tr": "süt",
+    "bsp": "Ich trinke morgens gern Milch.",
+    "bsp_en": "I like to drink milk in the morning."
+  },
+  "Milliarde": {
+    "en": "billion",
+    "tr": "milyar",
+    "bsp": "Die Firma macht Milliarden Umsatz.",
+    "bsp_en": "The company makes billions in revenue."
+  },
+  "Million": {
+    "en": "million",
+    "tr": "milyon",
+    "bsp": "Die Stadt hat über eine Million Einwohner.",
+    "bsp_en": "The city has over a million inhabitants."
+  },
+  "Minute": {
+    "en": "minute",
+    "tr": "dakika",
+    "bsp": "Ich komme in fünf Minuten.",
+    "bsp_en": "I'll be there in five minutes."
+  },
+  "mit": {
+    "en": "with",
+    "tr": "ile",
+    "bsp": "Ich fahre mit dem Bus zur Arbeit.",
+    "bsp_en": "I take the bus to work."
+  },
+  "mitbringen": {
+    "en": "to bring along",
+    "tr": "beraberinde getirmek",
+    "bsp": "Kannst du bitte Wein mitbringen?",
+    "bsp_en": "Can you please bring wine along?"
+  },
+  "mitkommen": {
+    "en": "to come along",
+    "tr": "birlikte gelmek",
+    "bsp": "Möchtest du zum Kino mitkommen?",
+    "bsp_en": "Would you like to come to the cinema?"
+  },
+  "mitmachen": {
+    "en": "to take part / join in",
+    "tr": "katılmak",
+    "bsp": "Ich möchte beim Wettbewerb mitmachen.",
+    "bsp_en": "I would like to take part in the competition."
+  },
+  "mitnehmen": {
+    "en": "to take along",
+    "tr": "yanına almak",
+    "bsp": "Ich nehme einen Regenschirm mit.",
+    "bsp_en": "I'm taking an umbrella with me."
+  },
+  "Mittag": {
+    "en": "midday / noon",
+    "tr": "öğle",
+    "bsp": "Wir essen um zwölf Uhr Mittag.",
+    "bsp_en": "We have lunch at twelve noon."
+  },
+  "Mitte": {
+    "en": "middle / center",
+    "tr": "orta",
+    "bsp": "Das Hotel liegt in der Mitte der Stadt.",
+    "bsp_en": "The hotel is in the center of the city."
+  },
+  "Mittwoch": {
+    "en": "Wednesday",
+    "tr": "Çarşamba",
+    "bsp": "Am Mittwoch habe ich einen Termin.",
+    "bsp_en": "I have an appointment on Wednesday."
+  },
+  "Möbel": {
+    "en": "furniture",
+    "tr": "mobilya",
+    "bsp": "Wir kaufen neue Möbel für das Wohnzimmer.",
+    "bsp_en": "We're buying new furniture for the living room."
+  },
+  "mögen": {
+    "en": "to like",
+    "tr": "beğenmek / sevmek",
+    "bsp": "Ich mag klassische Musik.",
+    "bsp_en": "I like classical music."
+  },
+  "möglich": {
+    "en": "possible",
+    "tr": "mümkün",
+    "bsp": "Ist ein früherer Termin möglich?",
+    "bsp_en": "Is an earlier appointment possible?"
+  },
+  "Moment": {
+    "en": "moment",
+    "tr": "an",
+    "bsp": "Einen Moment bitte, ich komme gleich.",
+    "bsp_en": "One moment please, I'll be right there."
+  },
+  "Montag": {
+    "en": "Monday",
+    "tr": "Pazartesi",
+    "bsp": "Am Montag beginnt die neue Woche.",
+    "bsp_en": "The new week starts on Monday."
+  },
+  "morgen": {
+    "en": "tomorrow",
+    "tr": "yarın",
+    "bsp": "Morgen habe ich einen wichtigen Termin.",
+    "bsp_en": "Tomorrow I have an important appointment."
+  },
+  "müde": {
+    "en": "tired",
+    "tr": "yorgun",
+    "bsp": "Ich bin heute sehr müde.",
+    "bsp_en": "I'm very tired today."
+  },
+  "Mund": {
+    "en": "mouth",
+    "tr": "ağız",
+    "bsp": "Öffnen Sie bitte den Mund.",
+    "bsp_en": "Please open your mouth."
+  },
+  "müssen": {
+    "en": "to have to / must",
+    "tr": "zorunda olmak",
+    "bsp": "Ich muss heute länger arbeiten.",
+    "bsp_en": "I have to work longer today."
+  },
+  "Mutter": {
+    "en": "mother",
+    "tr": "anne",
+    "bsp": "Meine Mutter kocht sehr gut.",
+    "bsp_en": "My mother cooks very well."
+  },
+  "nach": {
+    "en": "after / to",
+    "tr": "sonra / -e doğru",
+    "bsp": "Wir fahren nach Berlin.",
+    "bsp_en": "We're going to Berlin."
+  },
+  "Nachmittag": {
+    "en": "afternoon",
+    "tr": "öğleden sonra",
+    "bsp": "Am Nachmittag trinke ich gern Kaffee.",
+    "bsp_en": "In the afternoon I like to drink coffee."
+  },
+  "nächst": {
+    "en": "next",
+    "tr": "sonraki",
+    "bsp": "Der nächste Zug fährt in zehn Minuten.",
+    "bsp_en": "The next train leaves in ten minutes."
+  },
+  "Name": {
+    "en": "name",
+    "tr": "isim",
+    "bsp": "Wie ist Ihr Name, bitte?",
+    "bsp_en": "What is your name, please?"
+  },
+  "Namen": {
+    "en": "name (dative/acc.)",
+    "tr": "isim",
+    "bsp": "Ich habe seinen Namen vergessen.",
+    "bsp_en": "I forgot his name."
+  },
+  "nehmen": {
+    "en": "to take",
+    "tr": "almak",
+    "bsp": "Ich nehme den Bus zur Arbeit.",
+    "bsp_en": "I take the bus to work."
+  },
+  "nein": {
+    "en": "no",
+    "tr": "hayır",
+    "bsp": "Nein, ich habe leider keine Zeit.",
+    "bsp_en": "No, I unfortunately don't have time."
+  },
+  "neu": {
+    "en": "new",
+    "tr": "yeni",
+    "bsp": "Ich habe ein neues Auto gekauft.",
+    "bsp_en": "I bought a new car."
+  },
+  "neun": {
+    "en": "nine",
+    "tr": "dokuz",
+    "bsp": "Der Kurs beginnt um neun Uhr.",
+    "bsp_en": "The course begins at nine o'clock."
+  },
+  "neunzehn": {
+    "en": "nineteen",
+    "tr": "on dokuz",
+    "bsp": "Sie ist neunzehn Jahre alt.",
+    "bsp_en": "She is nineteen years old."
+  },
+  "neunzig": {
+    "en": "ninety",
+    "tr": "doksan",
+    "bsp": "Mein Opa wird bald neunzig.",
+    "bsp_en": "My grandpa will soon turn ninety."
+  },
+  "nicht": {
+    "en": "not",
+    "tr": "değil",
+    "bsp": "Ich verstehe das nicht.",
+    "bsp_en": "I don't understand that."
+  },
+  "nichts": {
+    "en": "nothing",
+    "tr": "hiçbir şey",
+    "bsp": "Ich habe heute nichts gegessen.",
+    "bsp_en": "I haven't eaten anything today."
+  },
+  "nie": {
+    "en": "never",
+    "tr": "asla",
+    "bsp": "Ich war noch nie in Japan.",
+    "bsp_en": "I've never been to Japan."
+  },
+  "noch": {
+    "en": "still / yet",
+    "tr": "hala / henüz",
+    "bsp": "Ich bin noch nicht fertig.",
+    "bsp_en": "I'm not finished yet."
+  },
+  "Norden": {
+    "en": "north",
+    "tr": "kuzey",
+    "bsp": "Hamburg liegt im Norden von Deutschland.",
+    "bsp_en": "Hamburg is in the north of Germany."
+  },
+  "normal": {
+    "en": "normal",
+    "tr": "normal",
+    "bsp": "Das ist ein ganz normaler Tag.",
+    "bsp_en": "That's a completely normal day."
+  },
+  "November": {
+    "en": "November",
+    "tr": "Kasım",
+    "bsp": "Im November wird es schon kalt.",
+    "bsp_en": "In November it already gets cold."
+  },
+  "Nummer": {
+    "en": "number",
+    "tr": "numara",
+    "bsp": "Wie ist deine Telefonnummer?",
+    "bsp_en": "What's your phone number?"
+  },
+  "nur": {
+    "en": "only",
+    "tr": "sadece",
+    "bsp": "Ich habe nur zwei Euro dabei.",
+    "bsp_en": "I only have two euros with me."
+  },
+  "oben": {
+    "en": "up / upstairs",
+    "tr": "yukarıda",
+    "bsp": "Mein Zimmer ist oben im ersten Stock.",
+    "bsp_en": "My room is upstairs on the first floor."
+  },
+  "Obst": {
+    "en": "fruit",
+    "tr": "meyve",
+    "bsp": "Ich esse jeden Tag frisches Obst.",
+    "bsp_en": "I eat fresh fruit every day."
+  },
+  "oder": {
+    "en": "or",
+    "tr": "veya",
+    "bsp": "Möchtest du Tee oder Kaffee?",
+    "bsp_en": "Would you like tea or coffee?"
+  },
+  "öffnen": {
+    "en": "to open",
+    "tr": "açmak",
+    "bsp": "Können Sie bitte das Fenster öffnen?",
+    "bsp_en": "Can you please open the window?"
+  },
+  "oft": {
+    "en": "often",
+    "tr": "sık sık",
+    "bsp": "Ich gehe oft ins Kino.",
+    "bsp_en": "I often go to the cinema."
+  },
+  "ohne": {
+    "en": "without",
+    "tr": "olmadan",
+    "bsp": "Ich trinke Kaffee ohne Zucker.",
+    "bsp_en": "I drink coffee without sugar."
+  },
+  "Oktober": {
+    "en": "October",
+    "tr": "Ekim",
+    "bsp": "Im Oktober beginnt das Semester.",
+    "bsp_en": "The semester begins in October."
+  },
+  "Öl": {
+    "en": "oil",
+    "tr": "yağ",
+    "bsp": "Ich koche das Gemüse mit Olivenöl.",
+    "bsp_en": "I'm cooking the vegetables with olive oil."
+  },
+  "Oma": {
+    "en": "grandma",
+    "tr": "babaanne / anneanne",
+    "bsp": "Meine Oma backt jeden Sonntag Kuchen.",
+    "bsp_en": "My grandma bakes a cake every Sunday."
+  },
+  "Opa": {
+    "en": "grandpa",
+    "tr": "dede",
+    "bsp": "Mein Opa erzählt gern von früher.",
+    "bsp_en": "My grandpa likes to talk about the past."
+  },
+  "Ordnung": {
+    "en": "order",
+    "tr": "düzen",
+    "bsp": "Alles ist in bester Ordnung.",
+    "bsp_en": "Everything is in perfect order."
+  },
+  "Ort": {
+    "en": "place / town",
+    "tr": "yer / kasaba",
+    "bsp": "Das ist ein sehr schöner Ort.",
+    "bsp_en": "This is a very beautiful place."
+  },
+  "Osten": {
+    "en": "east",
+    "tr": "doğu",
+    "bsp": "Die Sonne geht im Osten auf.",
+    "bsp_en": "The sun rises in the east."
+  },
+  "Papier": {
+    "en": "paper",
+    "tr": "kağıt",
+    "bsp": "Ich brauche noch ein Blatt Papier.",
+    "bsp_en": "I still need a sheet of paper."
+  },
+  "Partner": {
+    "en": "partner (male)",
+    "tr": "partner (erkek)",
+    "bsp": "Mein Partner arbeitet als Ingenieur.",
+    "bsp_en": "My partner works as an engineer."
+  },
+  "Partnerin": {
+    "en": "partner (female)",
+    "tr": "partner (kadın)",
+    "bsp": "Meine Partnerin kommt aus Spanien.",
+    "bsp_en": "My partner comes from Spain."
+  },
+  "Party": {
+    "en": "party",
+    "tr": "parti",
+    "bsp": "Wir feiern eine große Party.",
+    "bsp_en": "We're having a big party."
+  },
+  "Pass": {
+    "en": "passport",
+    "tr": "pasaport",
+    "bsp": "Bitte zeigen Sie Ihren Pass.",
+    "bsp_en": "Please show your passport."
+  },
+  "Pause": {
+    "en": "break",
+    "tr": "mola / ara",
+    "bsp": "Wir machen jetzt eine kurze Pause.",
+    "bsp_en": "We're taking a short break now."
+  },
+  "Pfund": {
+    "en": "pound",
+    "tr": "libre",
+    "bsp": "Ich kaufe ein Pfund Butter.",
+    "bsp_en": "I'm buying a pound of butter."
+  },
+  "Plan": {
+    "en": "plan",
+    "tr": "plan",
+    "bsp": "Hast du schon Pläne für morgen?",
+    "bsp_en": "Do you already have plans for tomorrow?"
+  },
+  "Platz": {
+    "en": "place / seat / square",
+    "tr": "yer / meydan",
+    "bsp": "Ist dieser Platz noch frei?",
+    "bsp_en": "Is this seat still free?"
+  },
+  "Polizei": {
+    "en": "police",
+    "tr": "polis",
+    "bsp": "Wir haben die Polizei angerufen.",
+    "bsp_en": "We called the police."
+  },
+  "Pommes frites": {
+    "en": "French fries",
+    "tr": "patates kızartması",
+    "bsp": "Ich esse gern Pommes frites mit Ketchup.",
+    "bsp_en": "I like to eat fries with ketchup."
+  },
+  "Post": {
+    "en": "post office / mail",
+    "tr": "postane / posta",
+    "bsp": "Ich gehe schnell zur Post.",
+    "bsp_en": "I'm quickly going to the post office."
+  },
+  "Postleitzahl": {
+    "en": "postal code",
+    "tr": "posta kodu",
+    "bsp": "Wie lautet Ihre Postleitzahl?",
+    "bsp_en": "What is your postal code?"
+  },
+  "Praktikum": {
+    "en": "internship",
+    "tr": "staj",
+    "bsp": "Ich mache ein Praktikum bei einer Firma.",
+    "bsp_en": "I'm doing an internship at a company."
+  },
+  "Praxis": {
+    "en": "doctor's office / practice",
+    "tr": "klinik / muayenehane",
+    "bsp": "Die Praxis ist bis achtzehn Uhr geöffnet.",
+    "bsp_en": "The practice is open until six o'clock."
+  },
+  "Preis": {
+    "en": "price",
+    "tr": "fiyat",
+    "bsp": "Der Preis ist heute stark gesunken.",
+    "bsp_en": "The price has dropped sharply today."
+  },
+  "Problem": {
+    "en": "problem",
+    "tr": "sorun",
+    "bsp": "Wir haben ein kleines Problem.",
+    "bsp_en": "We have a small problem."
+  },
+  "Prospekt": {
+    "en": "brochure",
+    "tr": "broşür",
+    "bsp": "Ich habe einen Prospekt vom Reisebüro.",
+    "bsp_en": "I have a brochure from the travel agency."
+  },
+  "Prozent": {
+    "en": "percent",
+    "tr": "yüzde",
+    "bsp": "Es gibt zwanzig Prozent Rabatt.",
+    "bsp_en": "There's a twenty percent discount."
+  },
+  "Prüfung": {
+    "en": "exam / test",
+    "tr": "sınav",
+    "bsp": "Ich habe morgen eine wichtige Prüfung.",
+    "bsp_en": "I have an important exam tomorrow."
+  },
+  "pünktlich": {
+    "en": "punctual / on time",
+    "tr": "dakik / zamanında",
+    "bsp": "Der Zug kam pünktlich an.",
+    "bsp_en": "The train arrived on time."
+  },
+  "Quadratmeter": {
+    "en": "square meter",
+    "tr": "metrekare",
+    "bsp": "Die Wohnung hat sechzig Quadratmeter.",
+    "bsp_en": "The apartment has sixty square meters."
+  },
+  "Rad fahren": {
+    "en": "to cycle",
+    "tr": "bisiklete binmek",
+    "bsp": "Wir fahren am Wochenende gern Rad.",
+    "bsp_en": "We like to cycle on the weekend."
+  },
+  "rauchen": {
+    "en": "to smoke",
+    "tr": "sigara içmek",
+    "bsp": "Hier darf man nicht rauchen.",
+    "bsp_en": "Smoking is not allowed here."
+  },
+  "Raum": {
+    "en": "room / space",
+    "tr": "oda / alan",
+    "bsp": "Der Raum ist für zwanzig Personen groß genug.",
+    "bsp_en": "The room is big enough for twenty people."
+  },
+  "Rechnung": {
+    "en": "bill / invoice",
+    "tr": "fatura",
+    "bsp": "Können wir bitte die Rechnung haben?",
+    "bsp_en": "Can we have the bill, please?"
+  },
+  "rechts": {
+    "en": "right",
+    "tr": "sağ",
+    "bsp": "Die Bank ist rechts neben dem Supermarkt.",
+    "bsp_en": "The bank is to the right of the supermarket."
+  },
+  "Regen": {
+    "en": "rain",
+    "tr": "yağmur",
+    "bsp": "Bei Regen bleiben wir zu Hause.",
+    "bsp_en": "In case of rain we'll stay home."
+  },
+  "regnen": {
+    "en": "to rain",
+    "tr": "yağmur yağmak",
+    "bsp": "Es regnet schon seit dem Morgen.",
+    "bsp_en": "It has been raining since morning."
+  },
+  "Reis": {
+    "en": "rice",
+    "tr": "pirinç",
+    "bsp": "Wir essen heute Reis mit Gemüse.",
+    "bsp_en": "We're eating rice with vegetables today."
+  },
+  "Reise": {
+    "en": "trip / journey",
+    "tr": "yolculuk",
+    "bsp": "Die Reise nach Japan war unvergesslich.",
+    "bsp_en": "The trip to Japan was unforgettable."
+  },
+  "Reisebüro": {
+    "en": "travel agency",
+    "tr": "seyahat acentesi",
+    "bsp": "Ich buche den Urlaub im Reisebüro.",
+    "bsp_en": "I'm booking the vacation at the travel agency."
+  },
+  "Reiseführer": {
+    "en": "travel guide",
+    "tr": "seyahat rehberi",
+    "bsp": "Ich habe einen Reiseführer über Italien gekauft.",
+    "bsp_en": "I bought a travel guide about Italy."
+  },
+  "reisen": {
+    "en": "to travel",
+    "tr": "seyahat etmek",
+    "bsp": "Ich reise sehr gern.",
+    "bsp_en": "I really enjoy traveling."
+  },
+  "Reparatur": {
+    "en": "repair",
+    "tr": "tamir",
+    "bsp": "Die Reparatur des Autos dauert zwei Tage.",
+    "bsp_en": "The car repair takes two days."
+  },
+  "reparieren": {
+    "en": "to repair",
+    "tr": "tamir etmek",
+    "bsp": "Kannst du mein Fahrrad reparieren?",
+    "bsp_en": "Can you repair my bicycle?"
+  },
+  "Restaurant": {
+    "en": "restaurant",
+    "tr": "restoran",
+    "bsp": "Wir essen heute im Restaurant.",
+    "bsp_en": "We're eating at the restaurant today."
+  },
+  "Rezeption": {
+    "en": "reception (hotel)",
+    "tr": "resepsiyon",
+    "bsp": "Der Schlüssel ist an der Rezeption.",
+    "bsp_en": "The key is at the reception."
+  },
+  "richtig": {
+    "en": "correct / right",
+    "tr": "doğru",
+    "bsp": "Deine Antwort war ganz richtig.",
+    "bsp_en": "Your answer was quite correct."
+  },
+  "riechen": {
+    "en": "to smell",
+    "tr": "koklamak / kokmak",
+    "bsp": "Das Essen riecht sehr gut.",
+    "bsp_en": "The food smells very good."
+  },
+  "rot": {
+    "en": "red",
+    "tr": "kırmızı",
+    "bsp": "Sie trägt ein rotes Kleid.",
+    "bsp_en": "She's wearing a red dress."
+  },
+  "ruhig": {
+    "en": "calm / quiet",
+    "tr": "sakin",
+    "bsp": "Das Dorf ist sehr ruhig.",
+    "bsp_en": "The village is very quiet."
+  },
+  "S-Bahn": {
+    "en": "suburban train",
+    "tr": "banliyö treni",
+    "bsp": "Ich fahre mit der S-Bahn zur Arbeit.",
+    "bsp_en": "I take the suburban train to work."
+  },
+  "Saft": {
+    "en": "juice",
+    "tr": "meyve suyu",
+    "bsp": "Ich trinke morgens gern Orangensaft.",
+    "bsp_en": "I like to drink orange juice in the morning."
+  },
+  "sagen": {
+    "en": "to say",
+    "tr": "söylemek",
+    "bsp": "Was hast du gerade gesagt?",
+    "bsp_en": "What did you just say?"
+  },
+  "Salat": {
+    "en": "salad",
+    "tr": "salata",
+    "bsp": "Ich esse zum Mittagessen einen Salat.",
+    "bsp_en": "I'm having a salad for lunch."
+  },
+  "Salz": {
+    "en": "salt",
+    "tr": "tuz",
+    "bsp": "Kannst du mir das Salz geben?",
+    "bsp_en": "Can you pass me the salt?"
+  },
+  "Samstag": {
+    "en": "Saturday",
+    "tr": "Cumartesi",
+    "bsp": "Am Samstag gehen wir einkaufen.",
+    "bsp_en": "On Saturday we're going shopping."
+  },
+  "Satz": {
+    "en": "sentence",
+    "tr": "cümle",
+    "bsp": "Bilde einen Satz mit diesem Wort.",
+    "bsp_en": "Form a sentence with this word."
+  },
+  "Schalter": {
+    "en": "counter / switch",
+    "tr": "gişe / anahtar",
+    "bsp": "Am Schalter drei können Sie bezahlen.",
+    "bsp_en": "You can pay at counter three."
+  },
+  "scheinen": {
+    "en": "to shine / seem",
+    "tr": "parlamak / görünmek",
+    "bsp": "Heute scheint die Sonne.",
+    "bsp_en": "The sun is shining today."
+  },
+  "schicken": {
+    "en": "to send",
+    "tr": "göndermek",
+    "bsp": "Ich schicke dir die Dokumente per E-Mail.",
+    "bsp_en": "I'll send you the documents by email."
+  },
+  "Schild": {
+    "en": "sign",
+    "tr": "tabela / işaret",
+    "bsp": "Das Schild zeigt den Weg zum Bahnhof.",
+    "bsp_en": "The sign shows the way to the train station."
+  },
+  "Schinken": {
+    "en": "ham",
+    "tr": "jambon",
+    "bsp": "Ich esse gern ein Brötchen mit Schinken.",
+    "bsp_en": "I like to eat a roll with ham."
+  },
+  "schlafen": {
+    "en": "to sleep",
+    "tr": "uyumak",
+    "bsp": "Ich schlafe meistens acht Stunden.",
+    "bsp_en": "I usually sleep eight hours."
+  },
+  "schlecht": {
+    "en": "bad",
+    "tr": "kötü",
+    "bsp": "Mir geht es heute schlecht.",
+    "bsp_en": "I feel bad today."
+  },
+  "schließen": {
+    "en": "to close",
+    "tr": "kapatmak",
+    "bsp": "Der Laden schließt um acht Uhr.",
+    "bsp_en": "The shop closes at eight o'clock."
+  },
+  "Schluss": {
+    "en": "end",
+    "tr": "son / bitiş",
+    "bsp": "Zum Schluss möchte ich mich bedanken.",
+    "bsp_en": "In conclusion, I would like to say thank you."
+  },
+  "Schlüssel": {
+    "en": "key",
+    "tr": "anahtar",
+    "bsp": "Ich habe meinen Schlüssel verloren.",
+    "bsp_en": "I lost my key."
+  },
+  "schmecken": {
+    "en": "to taste",
+    "tr": "tadı olmak",
+    "bsp": "Der Kuchen schmeckt sehr lecker.",
+    "bsp_en": "The cake tastes very delicious."
+  },
+  "schnell": {
+    "en": "fast / quick",
+    "tr": "hızlı",
+    "bsp": "Er läuft sehr schnell.",
+    "bsp_en": "He runs very fast."
+  },
+  "schon": {
+    "en": "already",
+    "tr": "zaten / çoktan",
+    "bsp": "Ich habe das Buch schon gelesen.",
+    "bsp_en": "I've already read the book."
+  },
+  "schön": {
+    "en": "beautiful",
+    "tr": "güzel",
+    "bsp": "Das Wetter ist heute sehr schön.",
+    "bsp_en": "The weather is very beautiful today."
+  },
+  "Schrank": {
+    "en": "cupboard / closet",
+    "tr": "dolap",
+    "bsp": "Meine Kleidung ist im Schrank.",
+    "bsp_en": "My clothes are in the closet."
+  },
+  "schreiben": {
+    "en": "to write",
+    "tr": "yazmak",
+    "bsp": "Ich schreibe meiner Freundin eine E-Mail.",
+    "bsp_en": "I'm writing an email to my friend."
+  },
+  "Schuh": {
+    "en": "shoe",
+    "tr": "ayakkabı",
+    "bsp": "Diese Schuhe sind sehr bequem.",
+    "bsp_en": "These shoes are very comfortable."
+  },
+  "Schule": {
+    "en": "school",
+    "tr": "okul",
+    "bsp": "Meine Tochter geht gern zur Schule.",
+    "bsp_en": "My daughter likes going to school."
+  },
+  "Schüler": {
+    "en": "pupil / student",
+    "tr": "öğrenci",
+    "bsp": "Der Schüler lernt fleißig für die Prüfung.",
+    "bsp_en": "The student is studying diligently for the exam."
+  },
+  "schwarz": {
+    "en": "black",
+    "tr": "siyah",
+    "bsp": "Er trägt einen schwarzen Anzug.",
+    "bsp_en": "He's wearing a black suit."
+  },
+  "schwer": {
+    "en": "heavy / difficult",
+    "tr": "ağır / zor",
+    "bsp": "Der Koffer ist sehr schwer.",
+    "bsp_en": "The suitcase is very heavy."
+  },
+  "Schwester": {
+    "en": "sister",
+    "tr": "kız kardeş",
+    "bsp": "Meine Schwester studiert in Hamburg.",
+    "bsp_en": "My sister is studying in Hamburg."
+  },
+  "Schwimmbad": {
+    "en": "swimming pool",
+    "tr": "yüzme havuzu",
+    "bsp": "Wir gehen heute ins Schwimmbad.",
+    "bsp_en": "We're going to the swimming pool today."
+  },
+  "schwimmen": {
+    "en": "to swim",
+    "tr": "yüzmek",
+    "bsp": "Ich schwimme gern im Sommer.",
+    "bsp_en": "I like to swim in summer."
+  },
+  "sechs": {
+    "en": "six",
+    "tr": "altı",
+    "bsp": "Ich stehe um sechs Uhr auf.",
+    "bsp_en": "I get up at six o'clock."
+  },
+  "sechzehn": {
+    "en": "sixteen",
+    "tr": "on altı",
+    "bsp": "Mein Bruder ist sechzehn Jahre alt.",
+    "bsp_en": "My brother is sixteen years old."
+  },
+  "sechzig": {
+    "en": "sixty",
+    "tr": "altmış",
+    "bsp": "Mein Vater wird bald sechzig.",
+    "bsp_en": "My father will soon turn sixty."
+  },
+  "See": {
+    "en": "lake / sea",
+    "tr": "göl / deniz",
+    "bsp": "Wir schwimmen im See.",
+    "bsp_en": "We're swimming in the lake."
+  },
+  "sehen": {
+    "en": "to see",
+    "tr": "görmek",
+    "bsp": "Ich sehe dich morgen.",
+    "bsp_en": "I'll see you tomorrow."
+  },
+  "Sehenswürdigkeit": {
+    "en": "sight / attraction",
+    "tr": "turistik yer",
+    "bsp": "Die Stadt hat viele Sehenswürdigkeiten.",
+    "bsp_en": "The city has many attractions."
+  },
+  "sehr": {
+    "en": "very",
+    "tr": "çok",
+    "bsp": "Ich bin sehr müde heute.",
+    "bsp_en": "I'm very tired today."
+  },
+  "sein": {
+    "en": "to be / his",
+    "tr": "olmak / onun (erkek)",
+    "bsp": "Er will Arzt sein.",
+    "bsp_en": "He wants to be a doctor."
+  },
+  "seine": {
+    "en": "his",
+    "tr": "onun (erkek)",
+    "bsp": "Seine Schwester wohnt in Bremen.",
+    "bsp_en": "His sister lives in Bremen."
+  },
+  "seit": {
+    "en": "since / for",
+    "tr": "-den beri",
+    "bsp": "Ich wohne seit drei Jahren hier.",
+    "bsp_en": "I've been living here for three years."
+  },
+  "Sekunde": {
+    "en": "second (time)",
+    "tr": "saniye",
+    "bsp": "Warte bitte eine Sekunde.",
+    "bsp_en": "Please wait a second."
+  },
+  "selbständig": {
+    "en": "self-employed / independent",
+    "tr": "bağımsız / kendi işinin sahibi",
+    "bsp": "Sie arbeitet selbständig als Designerin.",
+    "bsp_en": "She works independently as a designer."
+  },
+  "selbstständig": {
+    "en": "self-employed / independent",
+    "tr": "bağımsız / kendi işinin sahibi",
+    "bsp": "Er ist seit einem Jahr selbstständig.",
+    "bsp_en": "He has been self-employed for a year."
+  },
+  "September": {
+    "en": "September",
+    "tr": "Eylül",
+    "bsp": "Im September beginnt die Schule wieder.",
+    "bsp_en": "School starts again in September."
+  },
+  "sich": {
+    "en": "oneself / himself/herself",
+    "tr": "kendisi (dönüşlü)",
+    "bsp": "Er wäscht sich jeden Morgen.",
+    "bsp_en": "He washes himself every morning."
+  },
+  "sie": {
+    "en": "she / they",
+    "tr": "o (kadın) / onlar",
+    "bsp": "Sie kommt aus Italien.",
+    "bsp_en": "She comes from Italy."
+  },
+  "sieben": {
+    "en": "seven",
+    "tr": "yedi",
+    "bsp": "Ich habe sieben Kollegen.",
+    "bsp_en": "I have seven colleagues."
+  },
+  "siebenzig": {
+    "en": "seventy",
+    "tr": "yetmiş",
+    "bsp": "Meine Oma ist siebenzig Jahre alt.",
+    "bsp_en": "My grandma is seventy years old."
+  },
+  "siebzehn": {
+    "en": "seventeen",
+    "tr": "on yedi",
+    "bsp": "Er ist siebzehn Jahre alt.",
+    "bsp_en": "He is seventeen years old."
+  },
+  "siebzig": {
+    "en": "seventy",
+    "tr": "yetmiş",
+    "bsp": "Mein Opa wird bald siebzig.",
+    "bsp_en": "My grandpa will soon turn seventy."
+  },
+  "sitzen": {
+    "en": "to sit",
+    "tr": "oturmak",
+    "bsp": "Wir sitzen gern im Garten.",
+    "bsp_en": "We like to sit in the garden."
+  },
+  "so": {
+    "en": "so / like this",
+    "tr": "böyle / bu kadar",
+    "bsp": "So ein schönes Wetter heute!",
+    "bsp_en": "Such nice weather today!"
+  },
+  "Sofa": {
+    "en": "sofa",
+    "tr": "kanepe",
+    "bsp": "Ich sitze abends gern auf dem Sofa.",
+    "bsp_en": "I like to sit on the sofa in the evening."
+  },
+  "sofort": {
+    "en": "immediately",
+    "tr": "hemen",
+    "bsp": "Ich komme sofort zu dir.",
+    "bsp_en": "I'll come to you immediately."
+  },
+  "Sohn": {
+    "en": "son",
+    "tr": "oğul",
+    "bsp": "Mein Sohn geht in die Schule.",
+    "bsp_en": "My son goes to school."
+  },
+  "sollen": {
+    "en": "should / to be supposed to",
+    "tr": "-meli / -malı",
+    "bsp": "Ich soll morgen früh aufstehen.",
+    "bsp_en": "I'm supposed to get up early tomorrow."
+  },
+  "Sommer": {
+    "en": "summer",
+    "tr": "yaz",
+    "bsp": "Im Sommer fahren wir ans Meer.",
+    "bsp_en": "In summer we go to the sea."
+  },
+  "Sonnabend": {
+    "en": "Saturday",
+    "tr": "Cumartesi",
+    "bsp": "Am Sonnabend haben wir frei.",
+    "bsp_en": "We have the day off on Saturday."
+  },
+  "Sonne": {
+    "en": "sun",
+    "tr": "güneş",
+    "bsp": "Die Sonne scheint heute den ganzen Tag.",
+    "bsp_en": "The sun is shining all day today."
+  },
+  "Sonntag": {
+    "en": "Sunday",
+    "tr": "Pazar",
+    "bsp": "Am Sonntag schlafen wir lange.",
+    "bsp_en": "On Sunday we sleep in."
+  },
+  "spät": {
+    "en": "late",
+    "tr": "geç",
+    "bsp": "Es ist schon spät, ich muss gehen.",
+    "bsp_en": "It's already late, I have to go."
+  },
+  "später": {
+    "en": "later",
+    "tr": "sonra",
+    "bsp": "Wir sehen uns später am Abend.",
+    "bsp_en": "We'll see each other later this evening."
+  },
+  "Speisekarte": {
+    "en": "menu",
+    "tr": "menü",
+    "bsp": "Können wir die Speisekarte haben?",
+    "bsp_en": "Can we have the menu?"
+  },
+  "Speisenkarte": {
+    "en": "menu",
+    "tr": "menü",
+    "bsp": "Die Speisenkarte liegt auf dem Tisch.",
+    "bsp_en": "The menu is on the table."
+  },
+  "spielen": {
+    "en": "to play",
+    "tr": "oynamak",
+    "bsp": "Die Kinder spielen im Garten.",
+    "bsp_en": "The children are playing in the garden."
+  },
+  "Sport": {
+    "en": "sport",
+    "tr": "spor",
+    "bsp": "Ich mache dreimal die Woche Sport.",
+    "bsp_en": "I do sports three times a week."
+  },
+  "Sprache": {
+    "en": "language",
+    "tr": "dil",
+    "bsp": "Deutsch ist eine schwierige Sprache.",
+    "bsp_en": "German is a difficult language."
+  },
+  "sprechen": {
+    "en": "to speak",
+    "tr": "konuşmak",
+    "bsp": "Sprechen Sie Englisch?",
+    "bsp_en": "Do you speak English?"
+  },
+  "Stadt": {
+    "en": "city",
+    "tr": "şehir",
+    "bsp": "Ich wohne gern in einer großen Stadt.",
+    "bsp_en": "I like living in a big city."
+  },
+  "stehen": {
+    "en": "to stand",
+    "tr": "ayakta durmak",
+    "bsp": "Er steht vor der Tür.",
+    "bsp_en": "He is standing in front of the door."
+  },
+  "Stelle": {
+    "en": "place / job position",
+    "tr": "yer / kadro",
+    "bsp": "Ich habe eine neue Stelle gefunden.",
+    "bsp_en": "I found a new job position."
+  },
+  "stellen": {
+    "en": "to place / put",
+    "tr": "koymak (dik olarak)",
+    "bsp": "Ich stelle die Vase auf den Tisch.",
+    "bsp_en": "I'm putting the vase on the table."
+  },
+  "Stock": {
+    "en": "floor / storey",
+    "tr": "kat",
+    "bsp": "Wir wohnen im zweiten Stock.",
+    "bsp_en": "We live on the second floor."
+  },
+  "Straße": {
+    "en": "street",
+    "tr": "sokak",
+    "bsp": "Die Straße ist heute sehr voll.",
+    "bsp_en": "The street is very busy today."
+  },
+  "Straßenbahn": {
+    "en": "tram",
+    "tr": "tramvay",
+    "bsp": "Ich fahre mit der Straßenbahn zur Uni.",
+    "bsp_en": "I take the tram to university."
+  },
+  "Student": {
+    "en": "student (university)",
+    "tr": "üniversite öğrencisi",
+    "bsp": "Er ist Student an der Universität Berlin.",
+    "bsp_en": "He is a student at the University of Berlin."
+  },
+  "studieren": {
+    "en": "to study (university)",
+    "tr": "üniversite okumak",
+    "bsp": "Ich studiere Medizin in München.",
+    "bsp_en": "I study medicine in Munich."
+  },
+  "Studium": {
+    "en": "studies / degree",
+    "tr": "üniversite eğitimi",
+    "bsp": "Mein Studium dauert noch zwei Jahre.",
+    "bsp_en": "My studies will take two more years."
+  },
+  "Stunde": {
+    "en": "hour",
+    "tr": "saat (süre)",
+    "bsp": "Die Fahrt dauert eine Stunde.",
+    "bsp_en": "The trip takes one hour."
+  },
+  "suchen": {
+    "en": "to search / look for",
+    "tr": "aramak",
+    "bsp": "Ich suche meine Schlüssel.",
+    "bsp_en": "I'm looking for my keys."
+  },
+  "Süden": {
+    "en": "south",
+    "tr": "güney",
+    "bsp": "Im Süden ist es viel wärmer.",
+    "bsp_en": "In the south it's much warmer."
+  },
+  "Tag": {
+    "en": "day",
+    "tr": "gün",
+    "bsp": "Heute ist ein schöner Tag.",
+    "bsp_en": "Today is a beautiful day."
+  },
+  "tanzen": {
+    "en": "to dance",
+    "tr": "dans etmek",
+    "bsp": "Wir tanzen gern auf Partys.",
+    "bsp_en": "We like to dance at parties."
+  },
+  "Tasche": {
+    "en": "bag",
+    "tr": "çanta",
+    "bsp": "Ich habe meine Tasche vergessen.",
+    "bsp_en": "I forgot my bag."
+  },
+  "tausend": {
+    "en": "thousand",
+    "tr": "bin",
+    "bsp": "Das Auto kostet tausend Euro.",
+    "bsp_en": "The car costs a thousand euros."
+  },
+  "Taxi": {
+    "en": "taxi",
+    "tr": "taksi",
+    "bsp": "Wir nehmen ein Taxi zum Flughafen.",
+    "bsp_en": "We're taking a taxi to the airport."
+  },
+  "Tee": {
+    "en": "tea",
+    "tr": "çay",
+    "bsp": "Ich trinke abends gern Tee.",
+    "bsp_en": "I like to drink tea in the evening."
+  },
+  "Teil": {
+    "en": "part",
+    "tr": "parça / kısım",
+    "bsp": "Das ist nur ein kleiner Teil des Problems.",
+    "bsp_en": "That's only a small part of the problem."
+  },
+  "Telefon": {
+    "en": "telephone",
+    "tr": "telefon",
+    "bsp": "Das Telefon klingelt schon lange.",
+    "bsp_en": "The telephone has been ringing for a while."
+  },
+  "telefonieren": {
+    "en": "to make a phone call",
+    "tr": "telefonla konuşmak",
+    "bsp": "Ich telefoniere gerade mit meiner Mutter.",
+    "bsp_en": "I'm currently on the phone with my mother."
+  },
+  "Termin": {
+    "en": "appointment",
+    "tr": "randevu",
+    "bsp": "Ich habe morgen einen Termin beim Arzt.",
+    "bsp_en": "I have an appointment at the doctor's tomorrow."
+  },
+  "Test": {
+    "en": "test",
+    "tr": "test",
+    "bsp": "Der Test war überraschend leicht.",
+    "bsp_en": "The test was surprisingly easy."
+  },
+  "teuer": {
+    "en": "expensive",
+    "tr": "pahalı",
+    "bsp": "Diese Wohnung ist mir zu teuer.",
+    "bsp_en": "This apartment is too expensive for me."
+  },
+  "Text": {
+    "en": "text",
+    "tr": "metin",
+    "bsp": "Bitte lesen Sie den Text laut vor.",
+    "bsp_en": "Please read the text aloud."
+  },
+  "Thema": {
+    "en": "topic",
+    "tr": "konu",
+    "bsp": "Das ist ein wichtiges Thema für uns.",
+    "bsp_en": "That's an important topic for us."
+  },
+  "Ticket": {
+    "en": "ticket",
+    "tr": "bilet",
+    "bsp": "Ich habe das Ticket online gekauft.",
+    "bsp_en": "I bought the ticket online."
+  },
+  "Tisch": {
+    "en": "table",
+    "tr": "masa",
+    "bsp": "Das Essen steht auf dem Tisch.",
+    "bsp_en": "The food is on the table."
+  },
+  "Tochter": {
+    "en": "daughter",
+    "tr": "kız evlat",
+    "bsp": "Meine Tochter geht in den Kindergarten.",
+    "bsp_en": "My daughter goes to kindergarten."
+  },
+  "Toilette": {
+    "en": "toilet",
+    "tr": "tuvalet",
+    "bsp": "Wo ist bitte die Toilette?",
+    "bsp_en": "Where is the toilet, please?"
+  },
+  "Tomate": {
+    "en": "tomato",
+    "tr": "domates",
+    "bsp": "Ich brauche zwei Tomaten für den Salat.",
+    "bsp_en": "I need two tomatoes for the salad."
+  },
+  "tot": {
+    "en": "dead",
+    "tr": "ölü",
+    "bsp": "Die Pflanze ist leider tot.",
+    "bsp_en": "The plant is unfortunately dead."
+  },
+  "treffen": {
+    "en": "to meet",
+    "tr": "buluşmak",
+    "bsp": "Wir treffen uns um sieben Uhr.",
+    "bsp_en": "We're meeting at seven o'clock."
+  },
+  "Treppe": {
+    "en": "stairs",
+    "tr": "merdiven",
+    "bsp": "Ich nehme lieber die Treppe als den Aufzug.",
+    "bsp_en": "I prefer the stairs to the elevator."
+  },
+  "trinken": {
+    "en": "to drink",
+    "tr": "içmek",
+    "bsp": "Ich trinke morgens immer Kaffee.",
+    "bsp_en": "I always drink coffee in the morning."
+  },
+  "Tschüss": {
+    "en": "bye",
+    "tr": "hoşça kal",
+    "bsp": "Tschüss, bis morgen!",
+    "bsp_en": "Bye, see you tomorrow!"
+  },
+  "tun": {
+    "en": "to do",
+    "tr": "yapmak",
+    "bsp": "Was kann ich für dich tun?",
+    "bsp_en": "What can I do for you?"
+  },
+  "über": {
+    "en": "over / about",
+    "tr": "üzerinden / hakkında",
+    "bsp": "Wir sprechen über das Wetter.",
+    "bsp_en": "We're talking about the weather."
+  },
+  "übernachten": {
+    "en": "to stay overnight",
+    "tr": "gecelemek",
+    "bsp": "Wir übernachten in einem Hotel.",
+    "bsp_en": "We're staying overnight at a hotel."
+  },
+  "überweisen": {
+    "en": "to transfer (money)",
+    "tr": "havale etmek",
+    "bsp": "Ich überweise dir das Geld morgen.",
+    "bsp_en": "I'll transfer the money to you tomorrow."
+  },
+  "Uhr": {
+    "en": "clock / o'clock",
+    "tr": "saat",
+    "bsp": "Es ist jetzt acht Uhr.",
+    "bsp_en": "It's eight o'clock now."
+  },
+  "um": {
+    "en": "at / around",
+    "tr": "saat -de",
+    "bsp": "Der Kurs beginnt um neun Uhr.",
+    "bsp_en": "The course begins at nine o'clock."
+  },
+  "umziehen": {
+    "en": "to move (house) / change clothes",
+    "tr": "taşınmak / üstünü değiştirmek",
+    "bsp": "Wir ziehen nächsten Monat um.",
+    "bsp_en": "We're moving next month."
+  },
+  "und": {
+    "en": "and",
+    "tr": "ve",
+    "bsp": "Ich trinke Tee und esse Kuchen.",
+    "bsp_en": "I'm drinking tea and eating cake."
+  },
+  "unser": {
+    "en": "our",
+    "tr": "bizim",
+    "bsp": "Das ist unser neues Auto.",
+    "bsp_en": "That is our new car."
+  },
+  "unsere": {
+    "en": "our",
+    "tr": "bizim",
+    "bsp": "Unsere Wohnung ist sehr hell.",
+    "bsp_en": "Our apartment is very bright."
+  },
+  "unsre": {
+    "en": "our (colloquial)",
+    "tr": "bizim",
+    "bsp": "Unsre Nachbarn sind sehr nett.",
+    "bsp_en": "Our neighbors are very nice."
+  },
+  "unten": {
+    "en": "below / downstairs",
+    "tr": "aşağıda",
+    "bsp": "Die Küche ist unten im Erdgeschoss.",
+    "bsp_en": "The kitchen is downstairs on the ground floor."
+  },
+  "unter": {
+    "en": "under",
+    "tr": "altında",
+    "bsp": "Die Katze schläft unter dem Tisch.",
+    "bsp_en": "The cat is sleeping under the table."
+  },
+  "Unterricht": {
+    "en": "lesson / class",
+    "tr": "ders",
+    "bsp": "Der Unterricht beginnt um acht Uhr.",
+    "bsp_en": "Class begins at eight o'clock."
+  },
+  "unterschreiben": {
+    "en": "to sign",
+    "tr": "imzalamak",
+    "bsp": "Bitte unterschreiben Sie hier.",
+    "bsp_en": "Please sign here."
+  },
+  "Unterschrift": {
+    "en": "signature",
+    "tr": "imza",
+    "bsp": "Ich brauche noch Ihre Unterschrift.",
+    "bsp_en": "I still need your signature."
+  },
+  "Urlaub": {
+    "en": "vacation / holiday",
+    "tr": "tatil",
+    "bsp": "Wir fahren im Sommer in Urlaub.",
+    "bsp_en": "We're going on vacation in summer."
+  },
+  "Vater": {
+    "en": "father",
+    "tr": "baba",
+    "bsp": "Mein Vater arbeitet als Lehrer.",
+    "bsp_en": "My father works as a teacher."
+  },
+  "verboten": {
+    "en": "forbidden",
+    "tr": "yasak",
+    "bsp": "Rauchen ist hier verboten.",
+    "bsp_en": "Smoking is forbidden here."
+  },
+  "verdienen": {
+    "en": "to earn",
+    "tr": "kazanmak (para)",
+    "bsp": "Sie verdient gut in ihrem neuen Job.",
+    "bsp_en": "She earns well in her new job."
+  },
+  "Verein": {
+    "en": "club / association",
+    "tr": "dernek / kulüp",
+    "bsp": "Ich bin Mitglied in einem Sportverein.",
+    "bsp_en": "I'm a member of a sports club."
+  },
+  "verheiratet": {
+    "en": "married",
+    "tr": "evli",
+    "bsp": "Meine Schwester ist seit zwei Jahren verheiratet.",
+    "bsp_en": "My sister has been married for two years."
+  },
+  "verkaufen": {
+    "en": "to sell",
+    "tr": "satmak",
+    "bsp": "Ich verkaufe mein altes Fahrrad.",
+    "bsp_en": "I'm selling my old bicycle."
+  },
+  "Verkäufer": {
+    "en": "salesperson",
+    "tr": "satıcı",
+    "bsp": "Der Verkäufer war sehr freundlich.",
+    "bsp_en": "The salesperson was very friendly."
+  },
+  "vermieten": {
+    "en": "to rent out",
+    "tr": "kiraya vermek",
+    "bsp": "Wir vermieten unsere Wohnung.",
+    "bsp_en": "We're renting out our apartment."
+  },
+  "Vermieter": {
+    "en": "landlord",
+    "tr": "ev sahibi",
+    "bsp": "Mein Vermieter ist sehr nett.",
+    "bsp_en": "My landlord is very nice."
+  },
+  "verstehen": {
+    "en": "to understand",
+    "tr": "anlamak",
+    "bsp": "Ich verstehe die Aufgabe nicht.",
+    "bsp_en": "I don't understand the task."
+  },
+  "Verwandte": {
+    "en": "relative (family)",
+    "tr": "akraba",
+    "bsp": "Meine Verwandten wohnen in der Türkei.",
+    "bsp_en": "My relatives live in Turkey."
+  },
+  "viel": {
+    "en": "much / a lot",
+    "tr": "çok",
+    "bsp": "Ich habe heute viel zu tun.",
+    "bsp_en": "I have a lot to do today."
+  },
+  "vielleicht": {
+    "en": "maybe",
+    "tr": "belki",
+    "bsp": "Vielleicht komme ich später vorbei.",
+    "bsp_en": "Maybe I'll stop by later."
+  },
+  "vier": {
+    "en": "four",
+    "tr": "dört",
+    "bsp": "Ich habe vier Geschwister.",
+    "bsp_en": "I have four siblings."
+  },
+  "vierte": {
+    "en": "fourth",
+    "tr": "dördüncü",
+    "bsp": "Das ist meine vierte Prüfung diesen Monat.",
+    "bsp_en": "This is my fourth exam this month."
+  },
+  "Viertel": {
+    "en": "quarter",
+    "tr": "çeyrek",
+    "bsp": "Es ist Viertel nach acht.",
+    "bsp_en": "It's a quarter past eight."
+  },
+  "vierzehn": {
+    "en": "fourteen",
+    "tr": "on dört",
+    "bsp": "Meine Tochter ist vierzehn Jahre alt.",
+    "bsp_en": "My daughter is fourteen years old."
+  },
+  "vierzig": {
+    "en": "forty",
+    "tr": "kırk",
+    "bsp": "Meine Mutter wird bald vierzig.",
+    "bsp_en": "My mother will soon turn forty."
+  },
+  "von": {
+    "en": "from / of",
+    "tr": "-den",
+    "bsp": "Das Geschenk ist von meiner Freundin.",
+    "bsp_en": "The gift is from my friend."
+  },
+  "vor": {
+    "en": "in front of / before",
+    "tr": "önünde / önce",
+    "bsp": "Ich stehe vor der Tür.",
+    "bsp_en": "I'm standing in front of the door."
+  },
+  "Vormittag": {
+    "en": "morning (before noon)",
+    "tr": "öğleden önce",
+    "bsp": "Ich arbeite am Vormittag im Büro.",
+    "bsp_en": "I work in the office in the morning."
+  },
+  "Vorname": {
+    "en": "first name",
+    "tr": "ad",
+    "bsp": "Wie lautet Ihr Vorname?",
+    "bsp_en": "What is your first name?"
+  },
+  "Vorsicht": {
+    "en": "caution",
+    "tr": "dikkat",
+    "bsp": "Vorsicht, die Straße ist glatt!",
+    "bsp_en": "Caution, the road is slippery!"
+  },
+  "vorstellen": {
+    "en": "to introduce / imagine",
+    "tr": "tanıtmak / hayal etmek",
+    "bsp": "Darf ich Ihnen meine Kollegin vorstellen?",
+    "bsp_en": "May I introduce my colleague to you?"
+  },
+  "Vorwahl": {
+    "en": "area code",
+    "tr": "alan kodu",
+    "bsp": "Die Vorwahl für Berlin ist 030.",
+    "bsp_en": "The area code for Berlin is 030."
+  },
+  "Wagen": {
+    "en": "car / carriage",
+    "tr": "araba / vagon",
+    "bsp": "Der Wagen steht vor dem Haus.",
+    "bsp_en": "The car is parked in front of the house."
+  },
+  "wandern": {
+    "en": "to hike",
+    "tr": "yürüyüş yapmak (doğada)",
+    "bsp": "Wir wandern am Wochenende in den Bergen.",
+    "bsp_en": "We're hiking in the mountains on the weekend."
+  },
+  "wann": {
+    "en": "when",
+    "tr": "ne zaman",
+    "bsp": "Wann beginnt der Kurs?",
+    "bsp_en": "When does the course begin?"
+  },
+  "warten": {
+    "en": "to wait",
+    "tr": "beklemek",
+    "bsp": "Ich warte schon seit einer Stunde.",
+    "bsp_en": "I've been waiting for an hour."
+  },
+  "warum": {
+    "en": "why",
+    "tr": "neden",
+    "bsp": "Warum kommst du nicht mit?",
+    "bsp_en": "Why aren't you coming along?"
+  },
+  "was": {
+    "en": "what",
+    "tr": "ne",
+    "bsp": "Was machst du gerade?",
+    "bsp_en": "What are you doing right now?"
+  },
+  "was für ein": {
+    "en": "what kind of",
+    "tr": "ne tür bir",
+    "bsp": "Was für ein Auto fährst du?",
+    "bsp_en": "What kind of car do you drive?"
+  },
+  "was für eine": {
+    "en": "what kind of",
+    "tr": "ne tür bir",
+    "bsp": "Was für eine Wohnung suchst du?",
+    "bsp_en": "What kind of apartment are you looking for?"
+  },
+  "waschen": {
+    "en": "to wash",
+    "tr": "yıkamak",
+    "bsp": "Ich wasche meine Kleidung am Sonntag.",
+    "bsp_en": "I wash my clothes on Sunday."
+  },
+  "Wasser": {
+    "en": "water",
+    "tr": "su",
+    "bsp": "Ich trinke viel Wasser am Tag.",
+    "bsp_en": "I drink a lot of water during the day."
+  },
+  "weg sein": {
+    "en": "to be gone / away",
+    "tr": "gitmiş olmak",
+    "bsp": "Mein Schlüssel ist plötzlich weg.",
+    "bsp_en": "My key is suddenly gone."
+  },
+  "wehtun": {
+    "en": "to hurt",
+    "tr": "acımak (vücut)",
+    "bsp": "Mir tut der Kopf weh.",
+    "bsp_en": "My head hurts."
+  },
+  "weiblich": {
+    "en": "female",
+    "tr": "kadın (cinsiyet)",
+    "bsp": "Bitte kreuzen Sie an: männlich oder weiblich.",
+    "bsp_en": "Please tick: male or female."
+  },
+  "Wein": {
+    "en": "wine",
+    "tr": "şarap",
+    "bsp": "Er trinkt gern ein Glas Rotwein.",
+    "bsp_en": "He likes to drink a glass of red wine."
+  },
+  "weiß": {
+    "en": "white",
+    "tr": "beyaz",
+    "bsp": "Sie trägt ein weißes Kleid.",
+    "bsp_en": "She's wearing a white dress."
+  },
+  "weit": {
+    "en": "far",
+    "tr": "uzak",
+    "bsp": "Der Bahnhof ist nicht weit von hier.",
+    "bsp_en": "The train station is not far from here."
+  },
+  "welche": {
+    "en": "which",
+    "tr": "hangi",
+    "bsp": "Welche Farbe magst du?",
+    "bsp_en": "Which color do you like?"
+  },
+  "welcher": {
+    "en": "which",
+    "tr": "hangi",
+    "bsp": "Welcher Bus fährt zum Zentrum?",
+    "bsp_en": "Which bus goes to the city center?"
+  },
+  "welches": {
+    "en": "which",
+    "tr": "hangi",
+    "bsp": "Welches Buch möchtest du lesen?",
+    "bsp_en": "Which book would you like to read?"
+  },
+  "Welt": {
+    "en": "world",
+    "tr": "dünya",
+    "bsp": "Ich möchte die ganze Welt bereisen.",
+    "bsp_en": "I would like to travel the whole world."
+  },
+  "wenig": {
+    "en": "little / few",
+    "tr": "az",
+    "bsp": "Ich habe heute wenig Zeit.",
+    "bsp_en": "I have little time today."
+  },
+  "wer": {
+    "en": "who",
+    "tr": "kim",
+    "bsp": "Wer kommt heute Abend zur Party?",
+    "bsp_en": "Who is coming to the party tonight?"
+  },
+  "werden": {
+    "en": "to become",
+    "tr": "olmak (hale gelmek)",
+    "bsp": "Sie möchte Ärztin werden.",
+    "bsp_en": "She wants to become a doctor."
+  },
+  "Westen": {
+    "en": "west",
+    "tr": "batı",
+    "bsp": "Die Sonne geht im Westen unter.",
+    "bsp_en": "The sun sets in the west."
+  },
+  "Wetter": {
+    "en": "weather",
+    "tr": "hava durumu",
+    "bsp": "Das Wetter ist heute wunderschön.",
+    "bsp_en": "The weather is beautiful today."
+  },
+  "wichtig": {
+    "en": "important",
+    "tr": "önemli",
+    "bsp": "Diese Prüfung ist sehr wichtig für mich.",
+    "bsp_en": "This exam is very important to me."
+  },
+  "wie": {
+    "en": "how / as",
+    "tr": "nasıl / gibi",
+    "bsp": "Wie geht es dir?",
+    "bsp_en": "How are you?"
+  },
+  "wie viel": {
+    "en": "how much",
+    "tr": "ne kadar",
+    "bsp": "Wie viel kostet das Buch?",
+    "bsp_en": "How much does the book cost?"
+  },
+  "wieder": {
+    "en": "again",
+    "tr": "tekrar",
+    "bsp": "Ich sehe dich morgen wieder.",
+    "bsp_en": "I'll see you again tomorrow."
+  },
+  "wieder holen": {
+    "en": "to fetch again",
+    "tr": "tekrar getirmek",
+    "bsp": "Ich muss das Paket wieder holen.",
+    "bsp_en": "I have to fetch the package again."
+  },
+  "wiederholen": {
+    "en": "to repeat",
+    "tr": "tekrarlamak",
+    "bsp": "Können Sie das bitte wiederholen?",
+    "bsp_en": "Can you please repeat that?"
+  },
+  "Wiederhören": {
+    "en": "goodbye (on phone)",
+    "tr": "telefonda hoşça kal",
+    "bsp": "Auf Wiederhören, einen schönen Tag noch!",
+    "bsp_en": "Goodbye, have a nice day!"
+  },
+  "Wiedersehen": {
+    "en": "goodbye",
+    "tr": "görüşmek üzere",
+    "bsp": "Auf Wiedersehen, bis bald!",
+    "bsp_en": "Goodbye, see you soon!"
+  },
+  "willkommen": {
+    "en": "welcome",
+    "tr": "hoş geldiniz",
+    "bsp": "Herzlich willkommen in Deutschland!",
+    "bsp_en": "Welcome to Germany!"
+  },
+  "Wind": {
+    "en": "wind",
+    "tr": "rüzgar",
+    "bsp": "Heute weht ein starker Wind.",
+    "bsp_en": "There's a strong wind blowing today."
+  },
+  "Winter": {
+    "en": "winter",
+    "tr": "kış",
+    "bsp": "Im Winter schneit es oft.",
+    "bsp_en": "It often snows in winter."
+  },
+  "wir": {
+    "en": "we",
+    "tr": "biz",
+    "bsp": "Wir fahren morgen nach Berlin.",
+    "bsp_en": "We're going to Berlin tomorrow."
+  },
+  "wissen": {
+    "en": "to know (a fact)",
+    "tr": "bilmek (bilgi)",
+    "bsp": "Ich weiß nicht, wo der Bahnhof ist.",
+    "bsp_en": "I don't know where the train station is."
+  },
+  "wo": {
+    "en": "where",
+    "tr": "nerede",
+    "bsp": "Wo wohnst du?",
+    "bsp_en": "Where do you live?"
+  },
+  "Woche": {
+    "en": "week",
+    "tr": "hafta",
+    "bsp": "Ich arbeite fünf Tage die Woche.",
+    "bsp_en": "I work five days a week."
+  },
+  "Wochenende": {
+    "en": "weekend",
+    "tr": "hafta sonu",
+    "bsp": "Was machst du am Wochenende?",
+    "bsp_en": "What are you doing on the weekend?"
+  },
+  "Wochentag": {
+    "en": "weekday",
+    "tr": "hafta içi günü",
+    "bsp": "An welchem Wochentag hast du Zeit?",
+    "bsp_en": "On which weekday do you have time?"
+  },
+  "woher": {
+    "en": "from where",
+    "tr": "nereden",
+    "bsp": "Woher kommst du?",
+    "bsp_en": "Where do you come from?"
+  },
+  "wohin": {
+    "en": "where to",
+    "tr": "nereye",
+    "bsp": "Wohin fährst du im Urlaub?",
+    "bsp_en": "Where are you going on vacation?"
+  },
+  "wohnen": {
+    "en": "to live / reside",
+    "tr": "oturmak / yaşamak",
+    "bsp": "Ich wohne in einer kleinen Wohnung.",
+    "bsp_en": "I live in a small apartment."
+  },
+  "Wohnung": {
+    "en": "apartment",
+    "tr": "daire",
+    "bsp": "Meine Wohnung ist im dritten Stock.",
+    "bsp_en": "My apartment is on the third floor."
+  },
+  "wollen": {
+    "en": "to want",
+    "tr": "istemek",
+    "bsp": "Ich will heute früh schlafen gehen.",
+    "bsp_en": "I want to go to sleep early today."
+  },
+  "Wort": {
+    "en": "word",
+    "tr": "kelime",
+    "bsp": "Ich kenne dieses Wort noch nicht.",
+    "bsp_en": "I don't know this word yet."
+  },
+  "wunderbar": {
+    "en": "wonderful",
+    "tr": "harika",
+    "bsp": "Der Urlaub war wirklich wunderbar.",
+    "bsp_en": "The vacation was really wonderful."
+  },
+  "zahlen": {
+    "en": "to pay",
+    "tr": "ödemek",
+    "bsp": "Ich möchte bitte zahlen.",
+    "bsp_en": "I would like to pay, please."
+  },
+  "zehn": {
+    "en": "ten",
+    "tr": "on",
+    "bsp": "Ich habe zehn Euro dabei.",
+    "bsp_en": "I have ten euros with me."
+  },
+  "Zeit": {
+    "en": "time",
+    "tr": "zaman",
+    "bsp": "Ich habe heute leider keine Zeit.",
+    "bsp_en": "I unfortunately don't have time today."
+  },
+  "Zeitung": {
+    "en": "newspaper",
+    "tr": "gazete",
+    "bsp": "Ich lese jeden Morgen die Zeitung.",
+    "bsp_en": "I read the newspaper every morning."
+  },
+  "Zentimeter": {
+    "en": "centimeter",
+    "tr": "santimetre",
+    "bsp": "Der Tisch ist achtzig Zentimeter hoch.",
+    "bsp_en": "The table is eighty centimeters high."
+  },
+  "Zigarette": {
+    "en": "cigarette",
+    "tr": "sigara",
+    "bsp": "Er raucht keine Zigaretten mehr.",
+    "bsp_en": "He no longer smokes cigarettes."
+  },
+  "Zimmer": {
+    "en": "room",
+    "tr": "oda",
+    "bsp": "Mein Zimmer ist sehr gemütlich.",
+    "bsp_en": "My room is very cozy."
+  },
+  "zirka": {
+    "en": "approximately",
+    "tr": "yaklaşık",
+    "bsp": "Die Fahrt dauert zirka eine Stunde.",
+    "bsp_en": "The trip takes approximately one hour."
+  },
+  "Zoll": {
+    "en": "customs",
+    "tr": "gümrük",
+    "bsp": "Am Zoll mussten wir lange warten.",
+    "bsp_en": "We had to wait a long time at customs."
+  },
+  "zu": {
+    "en": "to / too",
+    "tr": "-e / çok fazla",
+    "bsp": "Ich gehe zu meiner Freundin.",
+    "bsp_en": "I'm going to my friend's place."
+  },
+  "zu sein": {
+    "en": "to be closed",
+    "tr": "kapalı olmak",
+    "bsp": "Der Laden ist sonntags zu.",
+    "bsp_en": "The shop is closed on Sundays."
+  },
+  "zufrieden": {
+    "en": "satisfied",
+    "tr": "memnun",
+    "bsp": "Ich bin sehr zufrieden mit meiner Arbeit.",
+    "bsp_en": "I'm very satisfied with my work."
+  },
+  "Zug": {
+    "en": "train",
+    "tr": "tren",
+    "bsp": "Der Zug kommt in zehn Minuten an.",
+    "bsp_en": "The train arrives in ten minutes."
+  },
+  "zurück": {
+    "en": "back",
+    "tr": "geri",
+    "bsp": "Ich bin gleich wieder zurück.",
+    "bsp_en": "I'll be right back."
+  },
+  "zurzeit": {
+    "en": "currently",
+    "tr": "şu anda",
+    "bsp": "Zurzeit arbeite ich viel.",
+    "bsp_en": "I'm working a lot currently."
+  },
+  "zusammen": {
+    "en": "together",
+    "tr": "birlikte",
+    "bsp": "Wir wohnen seit einem Jahr zusammen.",
+    "bsp_en": "We've been living together for a year."
+  },
+  "zwanzig": {
+    "en": "twenty",
+    "tr": "yirmi",
+    "bsp": "Sie ist zwanzig Jahre alt.",
+    "bsp_en": "She is twenty years old."
+  },
+  "zwei": {
+    "en": "two",
+    "tr": "iki",
+    "bsp": "Ich habe zwei Brüder.",
+    "bsp_en": "I have two brothers."
+  },
+  "zweihundert": {
+    "en": "two hundred",
+    "tr": "iki yüz",
+    "bsp": "Das Fahrrad kostet zweihundert Euro.",
+    "bsp_en": "The bicycle costs two hundred euros."
+  },
+  "zweite": {
+    "en": "second",
+    "tr": "ikinci",
+    "bsp": "Das ist mein zweiter Besuch in Berlin.",
+    "bsp_en": "This is my second visit to Berlin."
+  },
+  "zwischen": {
+    "en": "between",
+    "tr": "arasında",
+    "bsp": "Die Bank ist zwischen der Post und dem Café.",
+    "bsp_en": "The bank is between the post office and the café."
+  },
+  "zwölf": {
+    "en": "twelve",
+    "tr": "on iki",
+    "bsp": "Es ist zwölf Uhr mittags.",
+    "bsp_en": "It's twelve o'clock noon."
+  },
+  "’s": {
+    "en": "it's / it (colloquial)",
+    "tr": "o (günlük dilde kısaltma)",
+    "bsp": "Wie geht’s dir heute?",
+    "bsp_en": "How's it going with you today?"
+  }
+}

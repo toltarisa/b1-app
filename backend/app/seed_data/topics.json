@@ -1,0 +1,5577 @@
+[
+  {
+    "id": "praesens",
+    "tier": 0,
+    "n": "A1",
+    "titel": "Präsens & Konjugation",
+    "unter": "Verbendungen, Vokalwechsel, sein & haben",
+    "kern": "Sechs Endungen, drei Vokalwechsel-Gruppen und zwei unregelmäßige Verben. Das ist das ganze Präsens.",
+    "bloecke": [
+      {
+        "t": "tabelle",
+        "h": "Regelmäßige Endungen",
+        "kopf": [
+          "",
+          "lernen",
+          "arbeiten (-t/-d)",
+          "heißen (-ß/-s/-z)"
+        ],
+        "zeilen": [
+          [
+            "ich",
+            "lerne",
+            "arbeite",
+            "heiße"
+          ],
+          [
+            "du",
+            "lernst",
+            "arbeit**e**st",
+            "heißt"
+          ],
+          [
+            "er/sie/es",
+            "lernt",
+            "arbeit**e**t",
+            "heißt"
+          ],
+          [
+            "wir",
+            "lernen",
+            "arbeiten",
+            "heißen"
+          ],
+          [
+            "ihr",
+            "lernt",
+            "arbeit**e**t",
+            "heißt"
+          ],
+          [
+            "sie/Sie",
+            "lernen",
+            "arbeiten",
+            "heißen"
+          ]
+        ],
+        "hinweis": "Endet der Stamm auf -t oder -d (arbeiten, finden, reden), schiebt sich bei du/er/ihr ein e ein. Endet er auf -s, -ß, -z, -x, verliert du das s: du heißt, du tanzt."
+      },
+      {
+        "t": "tabelle",
+        "h": "Vokalwechsel — nur bei du und er/sie/es",
+        "kopf": [
+          "Wechsel",
+          "Infinitiv",
+          "du",
+          "er/sie/es"
+        ],
+        "zeilen": [
+          [
+            "e → i",
+            "sprechen",
+            "sprichst",
+            "spricht"
+          ],
+          [
+            "e → i",
+            "essen",
+            "isst",
+            "isst"
+          ],
+          [
+            "e → i",
+            "geben",
+            "gibst",
+            "gibt"
+          ],
+          [
+            "e → i",
+            "helfen",
+            "hilfst",
+            "hilft"
+          ],
+          [
+            "e → i",
+            "nehmen",
+            "nimmst",
+            "nimmt"
+          ],
+          [
+            "e → ie",
+            "sehen",
+            "siehst",
+            "sieht"
+          ],
+          [
+            "e → ie",
+            "lesen",
+            "liest",
+            "liest"
+          ],
+          [
+            "a → ä",
+            "fahren",
+            "fährst",
+            "fährt"
+          ],
+          [
+            "a → ä",
+            "schlafen",
+            "schläfst",
+            "schläft"
+          ],
+          [
+            "a → ä",
+            "tragen",
+            "trägst",
+            "trägt"
+          ],
+          [
+            "au → äu",
+            "laufen",
+            "läufst",
+            "läuft"
+          ],
+          [
+            "unregelmäßig",
+            "wissen",
+            "weißt",
+            "weiß"
+          ]
+        ],
+        "hinweis": "wir, ihr und sie bleiben immer regelmäßig: wir sprechen, ihr sprecht, sie sprechen."
+      },
+      {
+        "t": "tabelle",
+        "h": "sein & haben — auswendig",
+        "kopf": [
+          "",
+          "sein",
+          "haben",
+          "werden"
+        ],
+        "zeilen": [
+          [
+            "ich",
+            "bin",
+            "habe",
+            "werde"
+          ],
+          [
+            "du",
+            "bist",
+            "hast",
+            "wirst"
+          ],
+          [
+            "er/sie/es",
+            "ist",
+            "hat",
+            "wird"
+          ],
+          [
+            "wir",
+            "sind",
+            "haben",
+            "werden"
+          ],
+          [
+            "ihr",
+            "seid",
+            "habt",
+            "werdet"
+          ],
+          [
+            "sie/Sie",
+            "sind",
+            "haben",
+            "werden"
+          ]
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "Was es im Deutschen nicht gibt",
+        "punkte": [
+          "**Keine Verlaufsform.** _Ich lerne Deutsch._ heißt sowohl *I learn* als auch *I am learning*. Es gibt kein *„Ich bin lernend“*.",
+          "Willst du „gerade jetzt“ betonen, nimmst du ein Wort dazu: _Ich lerne **gerade** Deutsch._",
+          "**Präsens für die Zukunft:** _**Morgen** fahre ich nach Berlin._ — mit Zeitangabe ist das die normale Form."
+        ]
+      }
+    ],
+    "en": "The vowel change only ever hits du and er/sie/es. If you're conjugating wir/ihr/sie, you can stop worrying about it entirely.",
+    "fallen": [
+      "*nehmen* ist besonders unregelmäßig: **du nimmst, er nimmt** (doppeltes m, kein h).",
+      "Der Vokalwechsel gilt **nicht** für *wir/ihr/sie*: _wir fahren_, nicht *wir fähren*.",
+      "*werden* heißt „to become“ — nicht „will“. _Ich werde Lehrer._ = Ich **werde** Lehrer sein."
+    ],
+    "pruefung": "Wird nie direkt abgefragt, aber ein falsch konjugiertes Verb in Sprechen fällt sofort auf und kostet in „Korrektheit“.",
+    "ue": [
+      {
+        "t": "luecke",
+        "f": "Du ___ (sprechen) sehr gut Deutsch.",
+        "a": [
+          "sprichst"
+        ],
+        "w": "*sprechen* wechselt e → i bei *du*: **sprichst**."
+      },
+      {
+        "t": "mc",
+        "f": "Er ___ jeden Tag mit dem Auto zur Arbeit.",
+        "o": [
+          "fahrt",
+          "fährt",
+          "fahrst"
+        ],
+        "a": 1,
+        "w": "*fahren* wechselt a → ä bei *er*: **fährt**."
+      },
+      {
+        "t": "luecke",
+        "f": "Wir ___ (arbeiten) seit drei Jahren zusammen.",
+        "a": [
+          "arbeiten"
+        ],
+        "w": "*wir* ist immer regelmäßig — kein eingeschobenes e nötig: **arbeiten**."
+      },
+      {
+        "t": "luecke",
+        "f": "Du ___ (arbeiten) zu viel!",
+        "a": [
+          "arbeitest"
+        ],
+        "w": "Stamm auf -t → bei *du* schiebt sich ein **e** ein: **arbeitest**."
+      },
+      {
+        "t": "mc",
+        "f": "___ ihr Zeit am Wochenende?",
+        "o": [
+          "Habt",
+          "Habet",
+          "Hast"
+        ],
+        "a": 0,
+        "w": "*ihr* + *haben* → **habt**."
+      },
+      {
+        "t": "mc",
+        "f": "Sie ___ ein Buch. (er/sie/es + nehmen)",
+        "o": [
+          "nehmt",
+          "nimmt",
+          "nehmst"
+        ],
+        "a": 1,
+        "w": "*nehmen* → **nimmt** (unregelmäßig, doppeltes m)."
+      }
+    ]
+  },
+  {
+    "id": "genus",
+    "tier": 0,
+    "n": "A2",
+    "titel": "Artikel, Genus & Plural",
+    "unter": "der, die, das — und wie man rät",
+    "kern": "Das Genus ist nicht logisch, aber es ist zu 80 % vorhersagbar — an der Endung des Wortes.",
+    "bloecke": [
+      {
+        "t": "tabelle",
+        "h": "Endungen, die das Genus verraten",
+        "kopf": [
+          "Artikel",
+          "Endungen",
+          "Beispiele"
+        ],
+        "zeilen": [
+          [
+            "die",
+            "-ung, -heit, -keit, -schaft, -ion, -tät, -ik, -ur, -ei, -enz",
+            "die Wohnung, die Gesundheit, die Möglichkeit, die Freundschaft, die Situation, die Universität"
+          ],
+          [
+            "der",
+            "-er, -ling, -ismus, -or; Tage, Monate, Jahreszeiten, Wetter",
+            "der Lehrer, der Motor, der Montag, der Sommer, der Regen"
+          ],
+          [
+            "das",
+            "-chen, -lein, -ment, -um, -tum; Ge-; Verben als Nomen",
+            "das Mädchen, das Dokument, das Zentrum, das Gebäude, das Essen"
+          ]
+        ],
+        "hinweis": "das Mädchen ist neutral, obwohl es ein Mädchen ist — die Endung -chen gewinnt immer gegen die Bedeutung."
+      },
+      {
+        "t": "tabelle",
+        "h": "Pluralformen",
+        "kopf": [
+          "Typ",
+          "Muster",
+          "Beispiel"
+        ],
+        "zeilen": [
+          [
+            "-e (oft + Umlaut)",
+            "viele maskuline Nomen",
+            "der Tisch → die Tische; der Stuhl → die Stühle"
+          ],
+          [
+            "-(e)n",
+            "fast alle femininen Nomen",
+            "die Frau → die Frauen; die Wohnung → die Wohnungen"
+          ],
+          [
+            "-er (+ Umlaut)",
+            "viele neutrale Nomen",
+            "das Kind → die Kinder; das Haus → die Häuser"
+          ],
+          [
+            "-s",
+            "Fremdwörter, Abkürzungen",
+            "das Auto → die Autos; der Chef → die Chefs"
+          ],
+          [
+            "keine Endung (evtl. Umlaut)",
+            "Nomen auf -er, -en, -el",
+            "der Lehrer → die Lehrer; der Vater → die Väter"
+          ],
+          [
+            "-nen",
+            "feminine Berufe auf -in",
+            "die Ärztin → die Ärztinnen"
+          ]
+        ],
+        "hinweis": "Im Plural heißt der Artikel immer die — egal welches Genus das Nomen im Singular hatte."
+      },
+      {
+        "t": "regel",
+        "h": "Der wichtigste Lerntipp",
+        "punkte": [
+          "Lerne **niemals** ein Nomen allein. Lerne immer **Artikel + Nomen + Plural**: _**die** Wohnung, **die** Wohnung**en**_.",
+          "Ein falsches Genus zieht **alles** mit: Adjektivendung, Relativpronomen, Präposition. Ein Fehler wird zu vier.",
+          "**Komposita** übernehmen den Artikel vom **letzten** Wort: die Arbeit + der Platz = **der** Arbeitsplatz."
+        ]
+      }
+    ],
+    "en": "Learning a noun without its article is learning it wrong. The article is part of the word, not decoration on top of it.",
+    "fallen": [
+      "**das** Mädchen, **das** Brötchen — die Endung *-chen* macht alles neutral, auch Personen.",
+      "Im **Dativ Plural** bekommt das Nomen ein zusätzliches **-n**: _mit den Kinder**n**, in den Häuser**n**._",
+      "Komposita: **der** Arbeit**splatz** (nicht *die*), weil *Platz* am Ende steht."
+    ],
+    "pruefung": "Indirekt überall. Ein falsches Genus produziert automatisch falsche Adjektivendungen — und die stehen in den Bewertungskriterien für Schreiben.",
+    "ue": [
+      {
+        "t": "mc",
+        "f": "___ Wohnung ist sehr hell.",
+        "o": [
+          "Der",
+          "Die",
+          "Das"
+        ],
+        "a": 1,
+        "w": "Endung *-ung* → immer **die**."
+      },
+      {
+        "t": "mc",
+        "f": "___ Mädchen spielt im Garten.",
+        "o": [
+          "Der",
+          "Die",
+          "Das"
+        ],
+        "a": 2,
+        "w": "Endung *-chen* → immer **das**, auch bei Personen."
+      },
+      {
+        "t": "luecke",
+        "f": "___ (Artikel) Möglichkeit gefällt mir.",
+        "a": [
+          "die"
+        ],
+        "w": "*-keit* → **die**."
+      },
+      {
+        "t": "luecke",
+        "f": "Plural von „das Haus“: die ___",
+        "a": [
+          "häuser"
+        ],
+        "w": "Neutrum → oft **-er + Umlaut**: die **Häuser**."
+      },
+      {
+        "t": "mc",
+        "f": "Wie heißt der Plural von „der Lehrer“?",
+        "o": [
+          "die Lehrers",
+          "die Lehrer",
+          "die Lehreren"
+        ],
+        "a": 1,
+        "w": "Nomen auf *-er* bleiben im Plural meist **unverändert**: die Lehrer."
+      },
+      {
+        "t": "mc",
+        "f": "Welcher Artikel? ___ Arbeitsplatz",
+        "o": [
+          "der",
+          "die",
+          "das"
+        ],
+        "a": 0,
+        "w": "Komposita nehmen den Artikel vom **letzten** Wort: der Platz → **der** Arbeitsplatz."
+      }
+    ]
+  },
+  {
+    "id": "trennbar",
+    "tier": 0,
+    "n": "A3",
+    "titel": "Trennbare Verben",
+    "unter": "aufstehen, einkaufen, anrufen",
+    "kern": "Das Präfix fliegt im Hauptsatz ans Satzende — und kehrt überall sonst zurück.",
+    "bloecke": [
+      {
+        "t": "liste",
+        "h": "Trennbare Präfixe (betont)",
+        "items": [
+          [
+            "an-",
+            "anrufen, ankommen, anfangen"
+          ],
+          [
+            "auf-",
+            "aufstehen, aufhören, aufmachen"
+          ],
+          [
+            "aus-",
+            "ausgehen, aussehen, ausfüllen"
+          ],
+          [
+            "ein-",
+            "einkaufen, einladen, einsteigen"
+          ],
+          [
+            "mit-",
+            "mitkommen, mitbringen, mitmachen"
+          ],
+          [
+            "ab-",
+            "abfahren, abholen, abgeben"
+          ],
+          [
+            "zu-",
+            "zumachen, zuhören, zunehmen"
+          ],
+          [
+            "vor-",
+            "vorstellen, vorhaben, vorbereiten"
+          ],
+          [
+            "zurück-",
+            "zurückkommen, zurückgeben"
+          ],
+          [
+            "weg-",
+            "weggehen, wegfahren"
+          ],
+          [
+            "fern-",
+            "fernsehen"
+          ],
+          [
+            "teil-",
+            "teilnehmen"
+          ]
+        ]
+      },
+      {
+        "t": "liste",
+        "h": "Untrennbare Präfixe (unbetont) — bleiben immer dran",
+        "items": [
+          [
+            "be-",
+            "besuchen, bezahlen, bekommen"
+          ],
+          [
+            "ver-",
+            "verstehen, verkaufen, vergessen"
+          ],
+          [
+            "er-",
+            "erklären, erzählen, erreichen"
+          ],
+          [
+            "ent-",
+            "entscheiden, entschuldigen"
+          ],
+          [
+            "emp-",
+            "empfehlen, empfangen"
+          ],
+          [
+            "ge-",
+            "gefallen, gehören, gewinnen"
+          ],
+          [
+            "zer-",
+            "zerstören"
+          ],
+          [
+            "miss-",
+            "missverstehen"
+          ]
+        ]
+      },
+      {
+        "t": "tabelle",
+        "h": "Wo steht das Präfix?",
+        "kopf": [
+          "Situation",
+          "Beispiel (anrufen)"
+        ],
+        "zeilen": [
+          [
+            "Hauptsatz",
+            "Ich **rufe** dich morgen **an**."
+          ],
+          [
+            "Nebensatz",
+            "…, weil ich dich morgen **anrufe**."
+          ],
+          [
+            "mit Modalverb",
+            "Ich muss dich morgen **anrufen**."
+          ],
+          [
+            "Perfekt",
+            "Ich habe dich **angerufen**."
+          ],
+          [
+            "Infinitiv mit zu",
+            "Ich vergesse, dich **anzurufen**."
+          ],
+          [
+            "Imperativ",
+            "**Ruf** mich **an**!"
+          ]
+        ],
+        "hinweis": "Das Präfix trennt sich nur im Hauptsatz und im Imperativ. In allen anderen Fällen bleibt das Verb zusammen."
+      },
+      {
+        "t": "regel",
+        "h": "Der Hörtest",
+        "punkte": [
+          "**Betonung entscheidet.** _**AN**rufen_ → betont auf dem Präfix → **trennbar**.",
+          "_be**SU**chen_ → betont auf dem Stamm → **untrennbar**.",
+          "Untrennbare Verben haben im Perfekt **kein ge-**: _besucht, verstanden, bekommen_."
+        ]
+      }
+    ],
+    "en": "The prefix separates in exactly two places: main clauses and imperatives. Everywhere else the verb stays whole.",
+    "fallen": [
+      "Im **Nebensatz** bleibt das Verb zusammen: _..., weil ich früh **aufstehe**._ — nicht *„weil ich stehe früh auf“*.",
+      "Perfekt: das *ge-* schiebt sich **in die Mitte**: **ein**ge**kauft**, **an**ge**rufen**.",
+      "*zu* schiebt sich ebenfalls in die Mitte: **anzurufen**, nicht *zu anrufen*."
+    ],
+    "pruefung": "Hören Teil 1 (Ansagen: *Der Zug fährt ab*), Lesen Teil 5 (Anweisungen: *Füllen Sie das Formular aus*).",
+    "ue": [
+      {
+        "t": "mc",
+        "f": "Ich ___ jeden Morgen um sechs Uhr ___.",
+        "o": [
+          "aufstehe / —",
+          "stehe / auf",
+          "stehe auf / —"
+        ],
+        "a": 1,
+        "w": "Im Hauptsatz trennt sich das Präfix: *Ich **stehe** um sechs **auf**.*"
+      },
+      {
+        "t": "mc",
+        "f": "Ich bin müde, weil ich so früh ___.",
+        "o": [
+          "stehe auf",
+          "aufstehe",
+          "auf stehe"
+        ],
+        "a": 1,
+        "w": "Im Nebensatz bleibt das Verb **zusammen**: *aufstehe*."
+      },
+      {
+        "t": "luecke",
+        "f": "Gestern habe ich im Supermarkt ___ (einkaufen).",
+        "a": [
+          "eingekauft"
+        ],
+        "w": "Perfekt: *ge-* rutscht in die Mitte → **eingekauft**."
+      },
+      {
+        "t": "luecke",
+        "f": "Ich habe meine Freundin gestern ___ (besuchen).",
+        "a": [
+          "besucht"
+        ],
+        "w": "*be-* ist untrennbar → **kein ge-**: *besucht*."
+      },
+      {
+        "t": "mc",
+        "f": "Kannst du mich später ___?",
+        "o": [
+          "an rufen",
+          "anrufen",
+          "rufst an"
+        ],
+        "a": 1,
+        "w": "Nach einem Modalverb steht der ganze Infinitiv: **anrufen**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Hauptsatz:",
+        "chips": [
+          "ich",
+          "kaufe",
+          "heute",
+          "im Supermarkt",
+          "ein"
+        ],
+        "a": "ich kaufe heute im supermarkt ein",
+        "w": "Verb auf Position 2, Präfix ganz ans Ende."
+      }
+    ]
+  },
+  {
+    "id": "possessiv",
+    "tier": 0,
+    "n": "A4",
+    "titel": "Possessivartikel",
+    "unter": "mein, dein, sein, ihr …",
+    "kern": "Wem gehört es? Das entscheidet den Stamm. Was ist das Nomen? Das entscheidet die Endung.",
+    "bloecke": [
+      {
+        "t": "tabelle",
+        "h": "Die Stämme",
+        "kopf": [
+          "Person",
+          "Possessivartikel",
+          "Beispiel"
+        ],
+        "zeilen": [
+          [
+            "ich",
+            "mein-",
+            "mein Auto"
+          ],
+          [
+            "du",
+            "dein-",
+            "dein Auto"
+          ],
+          [
+            "er / es",
+            "sein-",
+            "sein Auto"
+          ],
+          [
+            "sie (sg.)",
+            "ihr-",
+            "ihr Auto"
+          ],
+          [
+            "wir",
+            "unser-",
+            "unser Auto"
+          ],
+          [
+            "ihr",
+            "euer- / eur-",
+            "euer Auto / eure Wohnung"
+          ],
+          [
+            "sie (pl.)",
+            "ihr-",
+            "ihr Auto"
+          ],
+          [
+            "Sie (formell)",
+            "Ihr-",
+            "Ihr Auto"
+          ]
+        ],
+        "hinweis": "euer verliert das e, sobald eine Endung kommt: euer Auto → eure Wohnung, euren Freund."
+      },
+      {
+        "t": "tabelle",
+        "h": "Die Endungen — genau wie bei ein / kein",
+        "kopf": [
+          "",
+          "maskulin",
+          "feminin",
+          "neutral",
+          "Plural"
+        ],
+        "zeilen": [
+          [
+            "Nominativ",
+            "mein Bruder",
+            "meine Schwester",
+            "mein Kind",
+            "meine Eltern"
+          ],
+          [
+            "Akkusativ",
+            "meinen Bruder",
+            "meine Schwester",
+            "mein Kind",
+            "meine Eltern"
+          ],
+          [
+            "Dativ",
+            "meinem Bruder",
+            "meiner Schwester",
+            "meinem Kind",
+            "meinen Eltern"
+          ],
+          [
+            "Genitiv",
+            "meines Bruders",
+            "meiner Schwester",
+            "meines Kindes",
+            "meiner Eltern"
+          ]
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "Die zwei Fragen",
+        "punkte": [
+          "**Frage 1 — wem gehört es?** _Anna und **ihr** Bruder._ (Anna = sie → **ihr**) / _Max und **sein** Bruder._ (Max = er → **sein**)",
+          "**Frage 2 — was ist das Nomen im Satz?** _Ich sehe **ihren** Bruder._ (Bruder = maskulin Akkusativ → **-en**)",
+          "Die zwei Fragen sind **unabhängig**. Der Besitzer bestimmt den Stamm, das besessene Nomen bestimmt die Endung."
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "ihr ist dreideutig",
+        "punkte": [
+          "**ihr** = ihr (sie, Singular): _Anna und **ihr** Hund._",
+          "**ihr** = ihr (sie, Plural): _Die Kinder und **ihre** Eltern._",
+          "**Ihr** (groß) = Ihr (Sie, formell): _Ist das **Ihr** Mantel, Herr Schmidt?_",
+          "Nur der Kontext — und die Großschreibung — unterscheiden sie."
+        ]
+      }
+    ],
+    "en": "Two independent decisions: whose (stem) and what (ending). Most learners get the stem right and the ending wrong.",
+    "fallen": [
+      "**euer** → **eure**, **euren**, **eurem** — das zweite *e* fällt weg, sobald eine Endung kommt.",
+      "*sein* gehört zu **er** und **es**, nicht zu *sie*. _Das Kind und **sein** Spielzeug._",
+      "Die höfliche Form **Ihr** wird **großgeschrieben** — in einer formellen Mail ist das Pflicht."
+    ],
+    "pruefung": "Schreiben Aufgabe 3 (formelle Mail): *Vielen Dank für **Ihre** Nachricht.* Kleinschreibung ist dort ein echter Fehler.",
+    "ue": [
+      {
+        "t": "mc",
+        "f": "Anna fährt mit ___ Bruder in den Urlaub.",
+        "o": [
+          "ihrem",
+          "ihren",
+          "seinem"
+        ],
+        "a": 0,
+        "w": "Anna = *sie* → Stamm **ihr-**. *mit* + Dativ, *Bruder* maskulin → **ihrem**."
+      },
+      {
+        "t": "luecke",
+        "f": "Max und ___ (sein) Schwester wohnen in Köln.",
+        "a": [
+          "seine"
+        ],
+        "w": "Max = *er* → **sein-**. *Schwester* feminin Nominativ → **seine**."
+      },
+      {
+        "t": "mc",
+        "f": "Habt ihr ___ Tickets dabei?",
+        "o": [
+          "euer",
+          "eure",
+          "euren"
+        ],
+        "a": 1,
+        "w": "*euer* + Plural Akkusativ → das e fällt weg: **eure**."
+      },
+      {
+        "t": "luecke",
+        "f": "Sehr geehrte Frau Meier, vielen Dank für ___ Nachricht. (formell)",
+        "a": [
+          "ihre"
+        ],
+        "w": "Formelle Anrede → **Ihre** (großgeschrieben)."
+      },
+      {
+        "t": "mc",
+        "f": "Ich habe ___ Schlüssel verloren.",
+        "o": [
+          "mein",
+          "meinen",
+          "meinem"
+        ],
+        "a": 1,
+        "w": "*Schlüssel* ist maskulin, *verlieren* + Akkusativ → **meinen**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Satz:",
+        "chips": [
+          "ich",
+          "habe",
+          "meiner",
+          "Schwester",
+          "geholfen"
+        ],
+        "a": "ich habe meiner schwester geholfen",
+        "w": "*helfen* + Dativ, *Schwester* feminin → **meiner**."
+      }
+    ]
+  },
+  {
+    "id": "imperativ",
+    "tier": 0,
+    "n": "A5",
+    "titel": "Imperativ",
+    "unter": "Komm! Kommt! Kommen Sie!",
+    "kern": "Drei Formen für drei Anreden. Die du-Form ist die einzige, die tricky ist.",
+    "bloecke": [
+      {
+        "t": "tabelle",
+        "h": "Die drei Formen",
+        "kopf": [
+          "Anrede",
+          "Bildung",
+          "Beispiel"
+        ],
+        "zeilen": [
+          [
+            "du",
+            "Verbstamm, **ohne** Endung, **ohne** du",
+            "**Komm!** / **Warte!** / **Hör** zu!"
+          ],
+          [
+            "ihr",
+            "wie das Präsens, **ohne** ihr",
+            "**Kommt!** / **Wartet!** / **Hört** zu!"
+          ],
+          [
+            "Sie",
+            "Infinitiv + **Sie**",
+            "**Kommen Sie!** / **Warten Sie!**"
+          ]
+        ]
+      },
+      {
+        "t": "tabelle",
+        "h": "Vokalwechsel im Imperativ",
+        "kopf": [
+          "Wechsel",
+          "Infinitiv",
+          "du-Imperativ",
+          "Regel"
+        ],
+        "zeilen": [
+          [
+            "e → i",
+            "sprechen",
+            "**Sprich!**",
+            "bleibt erhalten ✓"
+          ],
+          [
+            "e → i",
+            "nehmen",
+            "**Nimm!**",
+            "bleibt erhalten ✓"
+          ],
+          [
+            "e → ie",
+            "lesen",
+            "**Lies!**",
+            "bleibt erhalten ✓"
+          ],
+          [
+            "e → i",
+            "geben",
+            "**Gib!**",
+            "bleibt erhalten ✓"
+          ],
+          [
+            "a → ä",
+            "fahren",
+            "**Fahr!**",
+            "fällt weg ✗ (nicht *Fähr!*)"
+          ],
+          [
+            "a → ä",
+            "schlafen",
+            "**Schlaf!**",
+            "fällt weg ✗"
+          ]
+        ],
+        "hinweis": "Merke: e-Wechsel bleibt, a-Umlaut verschwindet. Das ist der einzige Trick beim Imperativ."
+      },
+      {
+        "t": "liste",
+        "h": "Sonderformen",
+        "items": [
+          [
+            "sein",
+            "**Sei** ruhig! / **Seid** ruhig! / **Seien Sie** ruhig!"
+          ],
+          [
+            "haben",
+            "**Hab** keine Angst! / **Habt** … / **Haben Sie** …"
+          ],
+          [
+            "Stamm auf -t/-d",
+            "**Arbeite!** / **Warte!** (ein e wird angehängt)"
+          ],
+          [
+            "trennbare Verben",
+            "**Ruf** mich **an**! / **Steh** früher **auf**!"
+          ]
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "Höflicher klingen",
+        "punkte": [
+          "**bitte** entschärft jeden Imperativ: _**Warte bitte** kurz!_",
+          "**mal** macht ihn beiläufig: _**Guck mal!** / **Hör mal!**_",
+          "Noch höflicher: gar kein Imperativ, sondern **Konjunktiv II** — _**Könnten Sie** mir bitte helfen?_ Das ist die Prüfungsform."
+        ]
+      }
+    ],
+    "en": "The du-imperative drops the -st and the pronoun. Sprich! not Sprichst du! — but a-umlauts (fahren) revert: Fahr!",
+    "fallen": [
+      "Beim **du**-Imperativ steht **kein** *du*: _**Komm!**_, nicht *„Komm du!“*",
+      "**Fahr!** — nicht *Fähr!*. Der a-Umlaut verschwindet im Imperativ.",
+      "In der Prüfung ist ein direkter Imperativ gegenüber Fremden oft **zu direkt**. Nimm *Könnten Sie …?*"
+    ],
+    "pruefung": "Lesen Teil 5 und Hören Teil 1 (Anweisungen, Durchsagen: *Steigen Sie bitte ein*). In Schreiben eher vermeiden — höflicher formulieren.",
+    "ue": [
+      {
+        "t": "mc",
+        "f": "___ bitte lauter! (du + sprechen)",
+        "o": [
+          "Sprech",
+          "Sprich",
+          "Sprichst"
+        ],
+        "a": 1,
+        "w": "e → i bleibt im Imperativ erhalten: **Sprich!**"
+      },
+      {
+        "t": "mc",
+        "f": "___ nicht so schnell! (du + fahren)",
+        "o": [
+          "Fähr",
+          "Fahr",
+          "Fahrst"
+        ],
+        "a": 1,
+        "w": "Der a-Umlaut **verschwindet** im Imperativ: **Fahr!**"
+      },
+      {
+        "t": "luecke",
+        "f": "___ Sie bitte einen Moment! (warten, formell)",
+        "a": [
+          "warten"
+        ],
+        "w": "Sie-Form = Infinitiv + Sie: **Warten Sie**."
+      },
+      {
+        "t": "luecke",
+        "f": "___ bitte ruhig! (du + sein)",
+        "a": [
+          "sei"
+        ],
+        "w": "*sein* ist unregelmäßig: **Sei!**"
+      },
+      {
+        "t": "mc",
+        "f": "___ mich morgen ___! (du + anrufen)",
+        "o": [
+          "Ruf / an",
+          "Anruf / —",
+          "Rufst / an"
+        ],
+        "a": 0,
+        "w": "Trennbares Verb im Imperativ: **Ruf** mich **an!**"
+      },
+      {
+        "t": "mc",
+        "f": "Wie fragst du höflich einen Fremden nach dem Weg?",
+        "o": [
+          "Sag mir den Weg zum Bahnhof!",
+          "Könnten Sie mir bitte sagen, wie ich zum Bahnhof komme?"
+        ],
+        "a": 1,
+        "w": "Bei Fremden nimm **Konjunktiv II**, nicht den Imperativ. Genau das wird in Sprechen bewertet."
+      }
+    ]
+  },
+  {
+    "id": "zeitangaben",
+    "tier": 0,
+    "n": "A6",
+    "titel": "Zahlen, Uhrzeit & Datum",
+    "unter": "um, am, im — halb drei",
+    "kern": "Die Zahlen laufen rückwärts, „halb drei“ heißt 2:30, und am/im/um sind nicht austauschbar.",
+    "bloecke": [
+      {
+        "t": "regel",
+        "h": "Zahlen laufen rückwärts",
+        "punkte": [
+          "**21** = **einundzwanzig** — erst die Einer, dann die Zehner. Wörtlich: „eins-und-zwanzig“.",
+          "**76** = sechsundsiebzig · **99** = neunundneunzig · **345** = dreihundertfünfundvierzig",
+          "Das ist beim **Hören** die häufigste Fehlerquelle: Preise, Hausnummern, Telefonnummern."
+        ]
+      },
+      {
+        "t": "tabelle",
+        "h": "Uhrzeit — offiziell und umgangssprachlich",
+        "kopf": [
+          "Uhr",
+          "Offiziell (Bahn, Radio)",
+          "Umgangssprachlich"
+        ],
+        "zeilen": [
+          [
+            "14:00",
+            "vierzehn Uhr",
+            "zwei"
+          ],
+          [
+            "14:15",
+            "vierzehn Uhr fünfzehn",
+            "**Viertel nach zwei**"
+          ],
+          [
+            "14:30",
+            "vierzehn Uhr dreißig",
+            "**halb drei**"
+          ],
+          [
+            "14:45",
+            "vierzehn Uhr fünfundvierzig",
+            "**Viertel vor drei**"
+          ],
+          [
+            "14:10",
+            "vierzehn Uhr zehn",
+            "zehn nach zwei"
+          ],
+          [
+            "14:50",
+            "vierzehn Uhr fünfzig",
+            "zehn vor drei"
+          ],
+          [
+            "14:25",
+            "vierzehn Uhr fünfundzwanzig",
+            "fünf vor halb drei"
+          ]
+        ],
+        "hinweis": "halb drei = 2:30, nicht 3:30! Die Deutschen zählen zur nächsten vollen Stunde hin. Das ist der klassische Hörfehler."
+      },
+      {
+        "t": "tabelle",
+        "h": "um, am, im — welche Präposition?",
+        "kopf": [
+          "Präposition",
+          "Wofür",
+          "Beispiel"
+        ],
+        "zeilen": [
+          [
+            "**um**",
+            "Uhrzeit",
+            "um acht Uhr, um halb drei"
+          ],
+          [
+            "**am**",
+            "Tage, Tageszeiten, Datum",
+            "am Montag, am Abend, am 3. Mai"
+          ],
+          [
+            "**im**",
+            "Monate, Jahreszeiten",
+            "im Januar, im Sommer"
+          ],
+          [
+            "**in**",
+            "Zeitraum in der Zukunft",
+            "in zwei Wochen, in einem Jahr"
+          ],
+          [
+            "**von … bis**",
+            "Zeitspanne",
+            "von acht bis fünf"
+          ],
+          [
+            "**seit**",
+            "Beginn in der Vergangenheit, dauert an",
+            "seit drei Jahren"
+          ],
+          [
+            "**vor**",
+            "vor einer Zeit",
+            "vor zwei Tagen"
+          ],
+          [
+            "(nichts)",
+            "nächste/letzte + Zeitwort",
+            "nächste Woche, letzten Monat"
+          ]
+        ],
+        "hinweis": "Ausnahme: in der Nacht (nicht am). Und: nächste Woche steht ohne Präposition."
+      },
+      {
+        "t": "regel",
+        "h": "Datum — Ordnungszahlen",
+        "punkte": [
+          "**1.–19.** → Endung **-te**: der ers**te**, drit**te** (unregelmäßig!), vier**te**, siebt**e** (unregelmäßig!)",
+          "**ab 20.** → Endung **-ste**: der zwanzig**ste**, einunddreißig**ste**",
+          "Frage: _**Der Wievielte** ist heute?_ → _Heute ist **der** 5. Mai. (der fünfte Mai)_",
+          "Mit *am*: _Ich habe **am** 3. Mai Geburtstag. (am dritten Mai)_ — Achtung, Dativ: **-ten**."
+        ]
+      }
+    ],
+    "en": "Two things trip everyone up in Hören: numbers run backwards (einundzwanzig = 21) and halb drei means 2:30, not 3:30.",
+    "fallen": [
+      "**halb drei** = **2:30**. Deutsche zählen vorwärts zur nächsten Stunde, nicht rückwärts von der letzten.",
+      "**am** Montag, aber **im** Januar, aber **um** acht Uhr. Nicht austauschbar.",
+      "Ordinalzahlen: **der dritte** und **der siebte** sind unregelmäßig (nicht *dreite*, *siebente*)."
+    ],
+    "pruefung": "Hören Teil 1 lebt davon: Durchsagen mit Uhrzeiten, Gleisnummern, Preisen. Ein falsch gehörtes *halb drei* kostet direkt einen Punkt.",
+    "ue": [
+      {
+        "t": "mc",
+        "f": "„Der Zug fährt um halb drei.“ Wann fährt er?",
+        "o": [
+          "2:30",
+          "3:30",
+          "3:00"
+        ],
+        "a": 0,
+        "w": "**halb drei** = 2:30. Man zählt zur nächsten vollen Stunde hin."
+      },
+      {
+        "t": "luecke",
+        "f": "Ich habe ___ Montag einen Termin.",
+        "a": [
+          "am"
+        ],
+        "w": "Wochentage → **am**."
+      },
+      {
+        "t": "luecke",
+        "f": "___ Sommer fahren wir immer ans Meer.",
+        "a": [
+          "im"
+        ],
+        "w": "Jahreszeiten und Monate → **im**."
+      },
+      {
+        "t": "mc",
+        "f": "Der Kurs beginnt ___ neun Uhr.",
+        "o": [
+          "am",
+          "im",
+          "um"
+        ],
+        "a": 2,
+        "w": "Uhrzeiten → **um**."
+      },
+      {
+        "t": "mc",
+        "f": "Wie schreibt man 47 aus?",
+        "o": [
+          "vierzigsieben",
+          "siebenundvierzig",
+          "vierzigundsieben"
+        ],
+        "a": 1,
+        "w": "Erst die Einer, dann die Zehner: **siebenundvierzig**."
+      },
+      {
+        "t": "luecke",
+        "f": "Ich habe am ___ (3.) Mai Geburtstag. (Wort ausschreiben)",
+        "a": [
+          "dritten"
+        ],
+        "w": "*am* + Dativ → **am dritten Mai** (unregelmäßig: nicht *dreiten*)."
+      }
+    ]
+  },
+  {
+    "id": "fragen",
+    "tier": 0,
+    "n": "A7",
+    "titel": "Fragen",
+    "unter": "W-Fragen, Ja/Nein-Fragen, doch",
+    "kern": "W-Frage: Fragewort, dann Verb. Ja/Nein-Frage: Verb ganz nach vorne.",
+    "bloecke": [
+      {
+        "t": "tabelle",
+        "h": "Die Fragewörter",
+        "kopf": [
+          "Fragewort",
+          "Fragt nach",
+          "Beispiel"
+        ],
+        "zeilen": [
+          [
+            "wer / wen / wem",
+            "Person (Nom. / Akk. / Dat.)",
+            "Wer kommt? Wen siehst du? Wem hilfst du?"
+          ],
+          [
+            "was",
+            "Sache",
+            "Was machst du?"
+          ],
+          [
+            "wo",
+            "Ort (wo?)",
+            "Wo wohnst du?"
+          ],
+          [
+            "wohin",
+            "Richtung (wohin?)",
+            "Wohin fährst du?"
+          ],
+          [
+            "woher",
+            "Herkunft",
+            "Woher kommst du?"
+          ],
+          [
+            "wann",
+            "Zeit",
+            "Wann beginnt der Kurs?"
+          ],
+          [
+            "wie",
+            "Art und Weise",
+            "Wie geht es dir?"
+          ],
+          [
+            "wie lange / wie oft",
+            "Dauer / Häufigkeit",
+            "Wie lange bleibst du?"
+          ],
+          [
+            "wie viel / wie viele",
+            "Menge (nicht zählbar / zählbar)",
+            "Wie viel kostet das? Wie viele Leute kommen?"
+          ],
+          [
+            "warum / wieso / weshalb",
+            "Grund",
+            "Warum kommst du nicht?"
+          ],
+          [
+            "welch- (welcher/welche/welches)",
+            "Auswahl aus bekannten Optionen",
+            "Welche Wohnung nimmst du?"
+          ],
+          [
+            "was für ein-",
+            "Art / Eigenschaft",
+            "Was für eine Wohnung suchst du?"
+          ]
+        ],
+        "hinweis": "wer wird dekliniert wie der: wer (Nom.), wen (Akk.), wem (Dat.). Das wird oft vergessen."
+      },
+      {
+        "t": "tabelle",
+        "h": "Die drei Fragetypen",
+        "kopf": [
+          "Typ",
+          "Wortstellung",
+          "Beispiel"
+        ],
+        "zeilen": [
+          [
+            "W-Frage",
+            "W-Wort – Verb – Subjekt",
+            "**Wann kommst du**?"
+          ],
+          [
+            "Ja/Nein-Frage",
+            "Verb – Subjekt",
+            "**Kommst du** morgen?"
+          ],
+          [
+            "indirekte Frage",
+            "Nebensatz — Verb ans Ende",
+            "Ich weiß nicht, **wann er kommt**."
+          ]
+        ],
+        "hinweis": "Bei der indirekten Ja/Nein-Frage steht ob: Ich weiß nicht, ob er kommt."
+      },
+      {
+        "t": "regel",
+        "h": "welcher oder was für ein?",
+        "punkte": [
+          "**welch-** = **Auswahl** aus bekannten Möglichkeiten. _Hier sind drei Wohnungen. **Welche** nimmst du?_ Es wird wie *der/die/das* dekliniert.",
+          "**was für ein-** = Frage nach der **Art / Eigenschaft**. _**Was für eine** Wohnung suchst du? — Eine helle mit Balkon._",
+          "Das *ein* in *was für ein* richtet sich nach dem Nomen, nicht nach *für*: _**Was für einen** Wagen fährst du?_ (Akkusativ)"
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "doch — die vierte Antwort",
+        "punkte": [
+          "Auf eine **verneinte Frage** antwortet man mit **doch**, wenn man widerspricht.",
+          "_Kommst du **nicht** mit? — **Doch!** (= Ja, ich komme.)_ / _— **Nein.** (= Ich komme nicht.)_",
+          "Ein *ja* wäre hier missverständlich. **doch** hat im Englischen keine Entsprechung — und wird in Hören genau deshalb gern geprüft."
+        ]
+      }
+    ],
+    "en": "'doch' is the answer English doesn't have: it contradicts a negative question. 'Kommst du nicht?' — 'Doch!' means yes, I am coming.",
+    "fallen": [
+      "**wer** wird dekliniert: _**Wem** gehört das?_ (nicht *Wer gehört das?*)",
+      "**wo** = Ort, **wohin** = Richtung. _**Wo** bist du?_ vs. _**Wohin** gehst du?_",
+      "In der **indirekten Frage** steht das Verb **am Ende**: _Ich weiß nicht, wann er **kommt**._"
+    ],
+    "pruefung": "Sprechen Teil 3 verlangt, dass du deinem Partner **Fragen stellst** — das wird explizit bewertet. Wer nicht fragt, verliert Punkte, auch wenn alles andere stimmt.",
+    "ue": [
+      {
+        "t": "mc",
+        "f": "___ hast du das Buch gegeben?",
+        "o": [
+          "Wer",
+          "Wen",
+          "Wem"
+        ],
+        "a": 2,
+        "w": "*geben* + Dativ (der Person) → **Wem**."
+      },
+      {
+        "t": "mc",
+        "f": "___ fährst du im Urlaub? — Nach Italien.",
+        "o": [
+          "Wo",
+          "Wohin",
+          "Woher"
+        ],
+        "a": 1,
+        "w": "Richtung → **Wohin**. (*Wo* wäre der Ort, *woher* die Herkunft.)"
+      },
+      {
+        "t": "luecke",
+        "f": "Ich weiß nicht, wann der Kurs ___ (beginnen). (indirekte Frage)",
+        "a": [
+          "beginnt"
+        ],
+        "w": "Indirekte Frage = Nebensatz → Verb **ans Ende**: *beginnt*."
+      },
+      {
+        "t": "luecke",
+        "f": "Ich weiß nicht, ___ er heute kommt. (indirekte Ja/Nein-Frage)",
+        "a": [
+          "ob"
+        ],
+        "w": "Indirekte Ja/Nein-Frage → **ob**."
+      },
+      {
+        "t": "mc",
+        "f": "„Magst du keinen Kaffee?“ — „___, ich trinke ihn sehr gern!“",
+        "o": [
+          "Ja",
+          "Doch",
+          "Nein"
+        ],
+        "a": 1,
+        "w": "Verneinte Frage + Widerspruch → **Doch**."
+      },
+      {
+        "t": "mc",
+        "f": "___ Wohnung suchst du? — Eine helle mit Balkon.",
+        "o": [
+          "Welche",
+          "Was für eine",
+          "Wie viele"
+        ],
+        "a": 1,
+        "w": "Gefragt ist nach der **Art**, nicht nach einer Auswahl → **Was für eine**."
+      }
+    ]
+  },
+  {
+    "id": "hauptsatz",
+    "tier": 1,
+    "n": "01",
+    "titel": "Satzbau im Hauptsatz",
+    "unter": "Verb auf Position 2 — immer",
+    "kern": "Das konjugierte Verb steht auf Position 2. Was auf Position 1 steht, ist frei.",
+    "bloecke": [
+      {
+        "t": "regel",
+        "h": "Die Grundregel",
+        "punkte": [
+          "**Position 2** heißt: das zweite **Satzglied**, nicht das zweite Wort. _**Mein alter Freund aus Berlin** | **kommt** | morgen._ — „Mein alter Freund aus Berlin“ ist **ein** Satzglied.",
+          "Steht auf Position 1 **nicht** das Subjekt, folgt das Subjekt **direkt nach dem Verb**. Das nennt man **Inversion**.",
+          "**Satzklammer:** Ist das Verb zweiteilig (Perfekt, Modalverb, trennbares Verb, Futur, Passiv), steht der zweite Teil **ganz am Ende**. Alles andere steht dazwischen."
+        ]
+      },
+      {
+        "t": "tabelle",
+        "h": "Die Satzklammer",
+        "kopf": [
+          "Position 1",
+          "Verb (P2)",
+          "Mittelfeld",
+          "Verb-Ende"
+        ],
+        "zeilen": [
+          [
+            "Ich",
+            "habe",
+            "gestern einen Brief",
+            "geschrieben."
+          ],
+          [
+            "Gestern",
+            "habe",
+            "ich einen Brief",
+            "geschrieben."
+          ],
+          [
+            "Einen Brief",
+            "habe",
+            "ich gestern",
+            "geschrieben."
+          ],
+          [
+            "Morgen",
+            "muss",
+            "ich sehr früh",
+            "aufstehen."
+          ],
+          [
+            "Der Vertrag",
+            "wird",
+            "morgen",
+            "unterschrieben."
+          ],
+          [
+            "—",
+            "Kommst",
+            "du morgen mit",
+            "?"
+          ],
+          [
+            "Wann",
+            "fängt",
+            "der Kurs",
+            "an?"
+          ]
+        ],
+        "hinweis": "Ja/Nein-Frage: Verb auf Position 1. W-Frage: W-Wort auf Position 1, Verb auf Position 2."
+      },
+      {
+        "t": "regel",
+        "h": "TeKaMoLo — die Reihenfolge im Mittelfeld",
+        "punkte": [
+          "**Te**mporal (wann?) → **Ka**usal (warum?) → **Mo**dal (wie?) → **Lo**kal (wo/wohin?)",
+          "_Ich fahre **morgen** (Te) **wegen der Prüfung** (Ka) **mit dem Zug** (Mo) **nach Berlin** (Lo)._",
+          "Das ist keine eiserne Regel, aber ein sicherer Standard — und in der Prüfung fällt sie nie negativ auf."
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "Objekte und Pronomen",
+        "punkte": [
+          "**Zwei Nomen:** Dativ vor Akkusativ. _Ich gebe **dem Kind** (D) **das Buch** (A)._",
+          "**Zwei Pronomen:** Akkusativ vor Dativ. _Ich gebe **es** (A) **ihm** (D)._",
+          "**Gemischt:** Das **Pronomen kommt zuerst**. _Ich gebe **ihm** das Buch._ / _Ich gebe **es** dem Kind._",
+          "Merksatz: **Pronomen sind ungeduldig** — sie drängeln nach vorne."
+        ]
+      }
+    ],
+    "en": "Everything else in German word order is a variation on this. If Position 2 isn't secure, every other rule collapses on top of it.",
+    "fallen": [
+      "„**Gestern ich habe** gearbeitet“ ist falsch. Position 1 ist besetzt (*gestern*), also muss das Verb sofort folgen: „Gestern **habe ich** gearbeitet.“",
+      "Ein Nebensatz am Satzanfang zählt als **Position 1**. Danach kommt sofort das Verb: _**Weil ich krank bin**, **bleibe** ich zu Hause._"
+    ],
+    "pruefung": "Betrifft jede Zeile, die du in Schreiben produzierst, und jede Antwort in Sprechen. Es gibt keine Aufgabe, die das nicht prüft.",
+    "ue": [
+      {
+        "t": "mc",
+        "f": "Nächste Woche ___ ich einen Deutschkurs.",
+        "o": [
+          "ich beginne",
+          "beginne ich",
+          "beginnen ich"
+        ],
+        "a": 1,
+        "w": "*Nächste Woche* besetzt Position 1 → das Verb muss sofort folgen, dann das Subjekt: **beginne ich**."
+      },
+      {
+        "t": "mc",
+        "f": "Wo steht das Subjekt hier: „Weil das Wetter schlecht war, ___ zu Hause.“",
+        "o": [
+          "wir blieben",
+          "blieben wir",
+          "wir sind geblieben"
+        ],
+        "a": 1,
+        "w": "Der Nebensatz ist Position 1. Danach kommt das Verb, dann das Subjekt: **blieben wir**."
+      },
+      {
+        "t": "luecke",
+        "f": "Ordne richtig: Ich gebe ___ (es / meinem Bruder). Zwei Wörter, richtige Reihenfolge.",
+        "a": [
+          "es meinem bruder"
+        ],
+        "w": "Pronomen zuerst: **es meinem Bruder**."
+      },
+      {
+        "t": "luecke",
+        "f": "Ordne richtig: Ich schenke ___ (ihm / es). Zwei Wörter.",
+        "a": [
+          "es ihm"
+        ],
+        "w": "Zwei Pronomen → **Akkusativ vor Dativ**: *es ihm*."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Satz nach TeKaMoLo:",
+        "chips": [
+          "ich",
+          "fahre",
+          "morgen",
+          "mit dem Bus",
+          "zur Arbeit"
+        ],
+        "a": "ich fahre morgen mit dem Bus zur Arbeit",
+        "w": "Temporal (*morgen*) → Modal (*mit dem Bus*) → Lokal (*zur Arbeit*)."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Satz mit Satzklammer (Perfekt):",
+        "chips": [
+          "gestern",
+          "habe",
+          "ich",
+          "meine Hausaufgaben",
+          "gemacht"
+        ],
+        "a": "gestern habe ich meine hausaufgaben gemacht",
+        "w": "*habe* auf Position 2, Partizip II schließt die Klammer am Ende."
+      }
+    ]
+  },
+  {
+    "id": "negation",
+    "tier": 1,
+    "n": "02",
+    "titel": "Negation",
+    "unter": "nicht oder kein?",
+    "kern": "kein verneint Nomen. nicht verneint alles andere. Und die Position von nicht ist nicht frei — sie folgt der Satzklammer, die du gerade gelernt hast.",
+    "bloecke": [
+      {
+        "t": "regel",
+        "h": "kein oder nicht?",
+        "punkte": [
+          "**kein** verneint ein Nomen mit **unbestimmtem Artikel** oder **ohne Artikel**. _Ich habe **kein** Auto._ / _Ich trinke **keinen** Kaffee._",
+          "**nicht** verneint alles andere: Verben, Adjektive, Adverbien und Nomen mit **bestimmtem Artikel** oder **Possessivartikel**. _Das ist **nicht** mein Auto._",
+          "*kein* wird dekliniert wie *ein*: kein**en**, kein**e**, kein**em** …"
+        ]
+      },
+      {
+        "t": "tabelle",
+        "h": "Wo steht nicht?",
+        "kopf": [
+          "Situation",
+          "Position",
+          "Beispiel"
+        ],
+        "zeilen": [
+          [
+            "ganzer Satz verneint",
+            "so weit hinten wie möglich",
+            "Ich kenne ihn **nicht**."
+          ],
+          [
+            "vor dem zweiten Verbteil",
+            "vor Infinitiv / Partizip / Präfix",
+            "Ich kann heute **nicht** kommen."
+          ],
+          [
+            "vor Adjektiv",
+            "direkt davor",
+            "Der Film war **nicht** gut."
+          ],
+          [
+            "vor Präpositionalangabe",
+            "direkt davor",
+            "Ich fahre **nicht** nach Berlin."
+          ],
+          [
+            "ein Teil verneint",
+            "direkt vor diesem Teil",
+            "**Nicht** ich habe angerufen, sondern er."
+          ]
+        ],
+        "hinweis": "Das ist dieselbe Satzklammer wie in Thema 01: das zweite Verbteil steht am Ende, und nicht drängt sich direkt davor."
+      },
+      {
+        "t": "bsp",
+        "h": "nicht oder kein — derselbe Satz, zwei Verneinungen",
+        "paare": [
+          [
+            "Ich habe **kein** Geld dabei.",
+            "Geld: Nomen ohne Artikel → kein"
+          ],
+          [
+            "Ich habe **das** Geld **nicht** dabei.",
+            "das Geld: bestimmter Artikel → nicht"
+          ],
+          [
+            "Er hat **keine** Zeit für mich.",
+            "Zeit: Nomen ohne Artikel → keine"
+          ],
+          [
+            "Er hat **meine** Zeit **nicht** respektiert.",
+            "meine Zeit: Possessivartikel → nicht"
+          ]
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "nicht …, sondern — der Widerspruch",
+        "punkte": [
+          "**sondern** folgt immer auf eine **Verneinung** und ersetzt sie durch etwas anderes: _Ich komme **nicht** heute, **sondern** morgen._",
+          "Bei zwei vollständigen Sätzen: _Er ist **kein** Lehrer, **sondern** Arzt._ — nicht *aber*, weil kein echter Gegensatz, sondern eine Korrektur vorliegt.",
+          "**nicht nur …, sondern auch** ist B1-Prüfungsstandard, besonders in Schreiben: _Sie spricht **nicht nur** Deutsch, **sondern auch** Französisch._"
+        ]
+      },
+      {
+        "t": "liste",
+        "h": "Weitere Verneinungswörter",
+        "items": [
+          [
+            "nie / niemals",
+            "Ich war **nie** in Japan."
+          ],
+          [
+            "nichts",
+            "Ich habe **nichts** gehört."
+          ],
+          [
+            "niemand",
+            "**Niemand** war zu Hause."
+          ],
+          [
+            "nirgends / nirgendwo",
+            "Ich finde ihn **nirgends**."
+          ],
+          [
+            "noch nicht",
+            "Er ist **noch nicht** da."
+          ],
+          [
+            "nicht mehr",
+            "Ich rauche **nicht mehr**."
+          ],
+          [
+            "kein … mehr",
+            "Ich habe **kein** Geld **mehr**."
+          ]
+        ]
+      }
+    ],
+    "en": "Two rules: kein for nouns, nicht for everything else. Then one placement rule: nicht goes as far right as it can, but always before the second verb part. sondern corrects a negation instead of just contrasting with it — that's why it isn't interchangeable with aber.",
+    "fallen": [
+      "Nicht *„Ich habe nicht ein Auto“*, sondern **Ich habe kein Auto**.",
+      "*nicht* steht **vor** dem Infinitiv, nicht dahinter: _Ich kann **nicht kommen**._",
+      "Gegenteil von *schon* ist **noch nicht**; Gegenteil von *noch* ist **nicht mehr**.",
+      "**aber** vs. **sondern**: _Er ist müde, **aber** er arbeitet weiter._ (echter Gegensatz) vs. _Er ist **nicht** müde, **sondern** krank._ (Korrektur nach Verneinung) — *aber* nach *nicht/kein* ist fast immer falsch."
+    ],
+    "pruefung": "Hören: eine falsch verstandene Verneinung dreht die Antwort komplett um. Die Distraktoren in Hören Teil 2 arbeiten genau damit. In Schreiben zeigt **nicht nur …, sondern auch** gehobenen Satzbau — genau das, was in „Aufgabenerfüllung“ und „sprachliche Mittel“ bewertet wird.",
+    "ue": [
+      {
+        "t": "mc",
+        "f": "Ich habe leider ___ Zeit.",
+        "o": [
+          "nicht",
+          "keine",
+          "kein"
+        ],
+        "a": 1,
+        "w": "*Zeit* ist ein Nomen ohne Artikel → **keine** (feminin)."
+      },
+      {
+        "t": "mc",
+        "f": "Das ist ___ mein Fahrrad.",
+        "o": [
+          "kein",
+          "nicht",
+          "keine"
+        ],
+        "a": 1,
+        "w": "*mein* ist ein Possessivartikel → **nicht**."
+      },
+      {
+        "t": "luecke",
+        "f": "Ich kann heute leider ___ kommen. (nicht / kein)",
+        "a": [
+          "nicht"
+        ],
+        "w": "Verneint wird das Verb → **nicht**, und zwar vor dem Infinitiv."
+      },
+      {
+        "t": "mc",
+        "f": "Ich rauche seit einem Jahr ___.",
+        "o": [
+          "nicht mehr",
+          "noch nicht",
+          "kein mehr"
+        ],
+        "a": 0,
+        "w": "Früher ja, jetzt nicht → **nicht mehr**."
+      },
+      {
+        "t": "mc",
+        "f": "Wo steht *nicht*? „Ich habe den Film ___ gesehen ___.“",
+        "o": [
+          "nicht / —",
+          "— / nicht",
+          "nicht / nicht"
+        ],
+        "a": 0,
+        "w": "*nicht* steht **vor** dem Partizip: *Ich habe den Film **nicht** gesehen.*"
+      },
+      {
+        "t": "mc",
+        "f": "Er ist müde, ___ er arbeitet weiter.",
+        "o": [
+          "sondern",
+          "aber",
+          "kein"
+        ],
+        "a": 1,
+        "w": "Echter Gegensatz ohne vorherige Verneinung → **aber**."
+      },
+      {
+        "t": "luecke",
+        "f": "Ich trinke ___ Kaffee, ___ Tee. (nicht/kein + sondern)",
+        "a": [
+          "keinen kaffee sondern tee"
+        ],
+        "w": "*Kaffee* ist ein Nomen ohne Artikel → **keinen**; die Korrektur danach verlangt **sondern**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den verneinten Satz:",
+        "chips": [
+          "ich",
+          "möchte",
+          "heute",
+          "nicht",
+          "ins Kino",
+          "gehen"
+        ],
+        "a": "ich möchte heute nicht ins kino gehen",
+        "w": "*nicht* steht vor der Präpositionalangabe und dem Infinitiv."
+      }
+    ]
+  },
+  {
+    "id": "nebensaetze",
+    "tier": 1,
+    "n": "03",
+    "titel": "Nebensätze",
+    "unter": "Verb ans Ende",
+    "kern": "Nach einer Nebensatz-Konjunktion wandert das konjugierte Verb ans Satzende.",
+    "bloecke": [
+      {
+        "t": "tabelle",
+        "h": "Die B1-Konjunktionen",
+        "kopf": [
+          "Konjunktion",
+          "Bedeutung",
+          "Beispiel"
+        ],
+        "zeilen": [
+          [
+            "weil / da",
+            "Grund",
+            "Ich bleibe zu Hause, weil ich krank bin."
+          ],
+          [
+            "dass",
+            "Inhalt",
+            "Ich hoffe, dass du kommst."
+          ],
+          [
+            "ob",
+            "indirekte Ja/Nein-Frage",
+            "Ich weiß nicht, ob er kommt."
+          ],
+          [
+            "wenn",
+            "Bedingung / wiederholt",
+            "Wenn es regnet, bleibe ich zu Hause."
+          ],
+          [
+            "als",
+            "einmalig, Vergangenheit",
+            "Als ich Kind war, wohnte ich in Rom."
+          ],
+          [
+            "obwohl",
+            "Gegensatz",
+            "Obwohl es regnet, gehe ich raus."
+          ],
+          [
+            "damit",
+            "Ziel",
+            "Ich spare, damit wir reisen können."
+          ],
+          [
+            "während",
+            "Gleichzeitigkeit",
+            "Während ich koche, deckt er den Tisch."
+          ],
+          [
+            "bevor",
+            "davor",
+            "Bevor ich gehe, rufe ich an."
+          ],
+          [
+            "nachdem",
+            "danach",
+            "Nachdem ich gegessen hatte, ging ich."
+          ],
+          [
+            "seitdem",
+            "seit wann",
+            "Seitdem ich hier wohne, bin ich glücklich."
+          ],
+          [
+            "falls",
+            "wenn (Bedingung)",
+            "Falls du Zeit hast, komm vorbei."
+          ],
+          [
+            "sobald",
+            "sofort danach",
+            "Sobald ich ankomme, melde ich mich."
+          ],
+          [
+            "solange",
+            "Zeitraum",
+            "Solange es regnet, bleiben wir hier."
+          ],
+          [
+            "sodass",
+            "Folge",
+            "Er sprach leise, sodass ich nichts verstand."
+          ]
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "Was am Ende steht",
+        "punkte": [
+          "**Einfaches Verb:** _..., weil ich müde **bin**._",
+          "**Trennbares Verb:** bleibt zusammen. _..., weil ich früh **aufstehe**._",
+          "**Modalverb:** Infinitiv + Modalverb. _..., weil ich arbeiten **muss**._",
+          "**Perfekt:** Partizip + *haben/sein*. _..., weil ich geschlafen **habe**._",
+          "**Perfekt + Modalverb:** doppelter Infinitiv, *haben* springt **davor**. _..., weil ich **hat** arbeiten müssen._ → korrekt: _..., weil ich **habe** arbeiten **müssen**._"
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "wenn oder als?",
+        "punkte": [
+          "**als** = **einmal** in der **Vergangenheit**. _**Als** ich 18 wurde, zog ich aus._",
+          "**wenn** = **jedes Mal** (Vergangenheit oder Gegenwart) oder eine **Bedingung**. _Immer **wenn** ich sie sah, lachte sie._ / _**Wenn** du willst, helfe ich._",
+          "Fauststregel: einmalig + Vergangenheit → immer **als**."
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "Nebensatz zuerst",
+        "punkte": [
+          "Steht der Nebensatz **vorne**, ist er **Position 1** — dann folgt sofort das Verb des Hauptsatzes.",
+          "_**Weil ich krank bin**, **bleibe** ich zu Hause._",
+          "Merke die Kollision in der Mitte: **…bin, bleibe…** — zwei Verben nebeneinander, getrennt durch das Komma. Das ist ein gutes Kontrollzeichen."
+        ]
+      }
+    ],
+    "en": "The most-tested structure at B1, and the one that most visibly separates A2 from B1 in the Sprechen exam.",
+    "fallen": [
+      "**weil** schickt das Verb ans Ende, **denn** nicht. _..., weil ich müde **bin**._ / _..., denn ich **bin** müde._",
+      "Bei doppeltem Infinitiv (Perfekt + Modalverb) steht *haben* **vor** den beiden Infinitiven, nicht dahinter."
+    ],
+    "pruefung": "Schreiben: jede Begründung braucht einen Nebensatz. Sprechen Teil 3: Rückfragen und Kommentare hängen an *dass* und *ob*.",
+    "ue": [
+      {
+        "t": "mc",
+        "f": "Ich komme später, weil ich noch zum Arzt ___.",
+        "o": [
+          "muss gehen",
+          "gehen muss",
+          "gehe müssen"
+        ],
+        "a": 1,
+        "w": "Im Nebensatz: Infinitiv + Modalverb am Ende → **gehen muss**."
+      },
+      {
+        "t": "mc",
+        "f": "___ ich klein war, hatten wir einen Hund.",
+        "o": [
+          "Wenn",
+          "Als",
+          "Ob"
+        ],
+        "a": 1,
+        "w": "Einmaliger Zeitraum in der Vergangenheit → **als**."
+      },
+      {
+        "t": "luecke",
+        "f": "Meine Vermieterin sagt, dass die Heizung morgen repariert ___.",
+        "a": [
+          "wird"
+        ],
+        "w": "Passiv im Nebensatz: das konjugierte *wird* geht ans Ende."
+      },
+      {
+        "t": "luecke",
+        "f": "Ich weiß noch nicht, ob der Kurs am Montag ___ (stattfinden).",
+        "a": [
+          "stattfindet"
+        ],
+        "w": "Trennbares Verb bleibt im Nebensatz zusammen: **stattfindet**."
+      },
+      {
+        "t": "mc",
+        "f": "Obwohl das Wetter schlecht ___, sind wir spazieren gegangen.",
+        "o": [
+          "war",
+          "ist gewesen war",
+          "wäre"
+        ],
+        "a": 0,
+        "w": "*obwohl* → Verb ans Ende: *schlecht war*."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Nebensatz: „Ich konnte nicht kommen, …“",
+        "chips": [
+          "weil",
+          "ich",
+          "meinen Zug",
+          "verpasst",
+          "habe"
+        ],
+        "a": "weil ich meinen zug verpasst habe",
+        "w": "Perfekt im Nebensatz: Partizip II, dann *habe* ganz am Ende."
+      },
+      {
+        "t": "satzbau",
+        "f": "Nebensatz zuerst — bau den ganzen Satz:",
+        "chips": [
+          "wenn",
+          "ich",
+          "Zeit",
+          "habe,",
+          "rufe",
+          "ich",
+          "dich",
+          "an"
+        ],
+        "a": "wenn ich zeit habe, rufe ich dich an",
+        "w": "Der Nebensatz ist Position 1 → danach sofort das Verb *rufe*, dann das Subjekt."
+      }
+    ]
+  },
+  {
+    "id": "konnektoren",
+    "tier": 1,
+    "n": "04",
+    "titel": "Konnektoren",
+    "unter": "weil / denn / deshalb / obwohl / trotzdem",
+    "kern": "Gleiche Bedeutung, drei völlig verschiedene Wortstellungen. Das ist der ganze Test.",
+    "bloecke": [
+      {
+        "t": "tabelle",
+        "h": "Drei Bautypen",
+        "kopf": [
+          "Typ",
+          "Wörter",
+          "Wortstellung"
+        ],
+        "zeilen": [
+          [
+            "Position 0",
+            "und, aber, oder, denn, sondern",
+            "danach ganz normaler Hauptsatz: Subjekt – Verb"
+          ],
+          [
+            "Position 1 (Adverb)",
+            "deshalb, deswegen, darum, daher, trotzdem, dann, außerdem, sonst, sowieso",
+            "besetzt Position 1 → Verb – Subjekt (Inversion)"
+          ],
+          [
+            "Nebensatz",
+            "weil, obwohl, wenn, dass, damit, …",
+            "Verb ans Ende"
+          ]
+        ]
+      },
+      {
+        "t": "bsp",
+        "h": "Ein Gedanke, drei Bauformen",
+        "paare": [
+          [
+            "Ich bleibe zu Hause, **weil** ich krank **bin**.",
+            "Nebensatz — Verb ans Ende"
+          ],
+          [
+            "Ich bleibe zu Hause, **denn** ich **bin** krank.",
+            "Position 0 — normale Stellung"
+          ],
+          [
+            "Ich bin krank, **deshalb bleibe ich** zu Hause.",
+            "Adverb — Inversion"
+          ],
+          [
+            "**Obwohl** ich krank **bin**, gehe ich zur Arbeit.",
+            "Gegensatz als Nebensatz"
+          ],
+          [
+            "Ich bin krank. **Trotzdem gehe ich** zur Arbeit.",
+            "Gegensatz als Adverb"
+          ]
+        ]
+      },
+      {
+        "t": "liste",
+        "h": "Zweiteilige Konnektoren (B1-Niveau)",
+        "items": [
+          [
+            "entweder … oder",
+            "Entweder wir fahren, oder wir bleiben."
+          ],
+          [
+            "weder … noch",
+            "Ich habe weder Zeit noch Geld."
+          ],
+          [
+            "nicht nur … sondern auch",
+            "Er spricht nicht nur Deutsch, sondern auch Spanisch."
+          ],
+          [
+            "sowohl … als auch",
+            "Sowohl die Miete als auch die Nebenkosten sind gestiegen."
+          ],
+          [
+            "zwar … aber",
+            "Die Wohnung ist zwar klein, aber sehr hell."
+          ],
+          [
+            "je … desto",
+            "Je mehr ich übe, desto besser werde ich."
+          ],
+          [
+            "einerseits … andererseits",
+            "Einerseits ist es teuer, andererseits sehr bequem."
+          ]
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "aber vs. sondern",
+        "punkte": [
+          "**sondern** braucht **vorher eine Verneinung** und **korrigiert** sie. _Er kommt **nicht** heute, **sondern** morgen._",
+          "**aber** schränkt nur ein. _Die Wohnung ist klein, **aber** günstig._"
+        ]
+      }
+    ],
+    "en": "German has a 'because' for every syntactic slot. Learn which slot each word occupies and the meaning takes care of itself.",
+    "fallen": [
+      "**trotzdem** ist **kein** *obwohl*. _**Obwohl** es regnet, gehe ich._ = _Es regnet. **Trotzdem gehe ich**._",
+      "**deshalb** ist keine Konjunktion — es verlangt Inversion. Nicht *„deshalb ich gehe“*, sondern *„deshalb **gehe ich**“*."
+    ],
+    "pruefung": "Lesen Teil 4 (Meinungstexte) lebt von diesen Wörtern. In Schreiben zeigen sie, dass du Argumente verbinden kannst — das steht direkt in den Bewertungskriterien.",
+    "ue": [
+      {
+        "t": "mc",
+        "f": "Ich nehme das Fahrrad, denn ___ kaputt.",
+        "o": [
+          "mein Auto ist",
+          "ist mein Auto",
+          "mein Auto kaputt ist"
+        ],
+        "a": 0,
+        "w": "Nach *denn* folgt ein normaler Hauptsatz: **mein Auto ist kaputt**."
+      },
+      {
+        "t": "mc",
+        "f": "Die Miete ist hoch. Deshalb ___ eine kleinere Wohnung.",
+        "o": [
+          "ich suche",
+          "suche ich",
+          "ich zu suchen"
+        ],
+        "a": 1,
+        "w": "*Deshalb* steht auf Position 1 → Inversion: **suche ich**."
+      },
+      {
+        "t": "luecke",
+        "f": "Er hat wenig Erfahrung. ___ (obwohl / trotzdem) hat er die Stelle bekommen.",
+        "a": [
+          "trotzdem"
+        ],
+        "w": "Zwei Hauptsätze → das Adverb **trotzdem**."
+      },
+      {
+        "t": "luecke",
+        "f": "___ (obwohl / trotzdem) er wenig Erfahrung hat, hat er die Stelle bekommen.",
+        "a": [
+          "obwohl"
+        ],
+        "w": "Das Verb *hat* steht am Ende → Nebensatz → **obwohl**."
+      },
+      {
+        "t": "mc",
+        "f": "Er kommt nicht am Montag, ___ am Dienstag.",
+        "o": [
+          "aber",
+          "sondern",
+          "denn"
+        ],
+        "a": 1,
+        "w": "Vorher steht eine Verneinung, die korrigiert wird → **sondern**."
+      },
+      {
+        "t": "mc",
+        "f": "___ die Wohnung teuer ist, nehme ich sie — sie ist perfekt.",
+        "o": [
+          "Trotzdem",
+          "Deshalb",
+          "Obwohl"
+        ],
+        "a": 2,
+        "w": "*ist* steht am Ende → Nebensatz → **Obwohl**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Satz mit „deshalb“:",
+        "chips": [
+          "deshalb",
+          "fahre",
+          "ich",
+          "lieber",
+          "mit dem Zug"
+        ],
+        "a": "deshalb fahre ich lieber mit dem zug",
+        "w": "Adverb auf Position 1 → Verb auf Position 2 → Subjekt."
+      }
+    ]
+  },
+  {
+    "id": "kasus",
+    "tier": 1,
+    "n": "05",
+    "titel": "Kasus, Artikel & Pronomen",
+    "unter": "Nominativ, Akkusativ, Dativ, Genitiv",
+    "kern": "Der Kasus kommt vom Verb oder von der Präposition — nie von der Bedeutung.",
+    "bloecke": [
+      {
+        "t": "tabelle",
+        "h": "Bestimmter Artikel",
+        "kopf": [
+          "",
+          "maskulin",
+          "feminin",
+          "neutral",
+          "Plural"
+        ],
+        "zeilen": [
+          [
+            "Nominativ",
+            "der",
+            "die",
+            "das",
+            "die"
+          ],
+          [
+            "Akkusativ",
+            "den",
+            "die",
+            "das",
+            "die"
+          ],
+          [
+            "Dativ",
+            "dem",
+            "der",
+            "dem",
+            "den + -n"
+          ],
+          [
+            "Genitiv",
+            "des + -(e)s",
+            "der",
+            "des + -(e)s",
+            "der"
+          ]
+        ],
+        "hinweis": "Im Dativ Plural bekommt das Nomen ein zusätzliches -n: mit den Kinder**n**, mit den Freund**en**."
+      },
+      {
+        "t": "tabelle",
+        "h": "Unbestimmter Artikel / kein / mein",
+        "kopf": [
+          "",
+          "maskulin",
+          "feminin",
+          "neutral",
+          "Plural"
+        ],
+        "zeilen": [
+          [
+            "Nominativ",
+            "ein",
+            "eine",
+            "ein",
+            "keine / meine"
+          ],
+          [
+            "Akkusativ",
+            "einen",
+            "eine",
+            "ein",
+            "keine / meine"
+          ],
+          [
+            "Dativ",
+            "einem",
+            "einer",
+            "einem",
+            "keinen / meinen"
+          ],
+          [
+            "Genitiv",
+            "eines",
+            "einer",
+            "eines",
+            "keiner / meiner"
+          ]
+        ],
+        "hinweis": "kein-, mein-, dein-, sein-, ihr-, unser-, euer- folgen exakt diesem Muster."
+      },
+      {
+        "t": "tabelle",
+        "h": "Personalpronomen",
+        "kopf": [
+          "Nominativ",
+          "Akkusativ",
+          "Dativ"
+        ],
+        "zeilen": [
+          [
+            "ich",
+            "mich",
+            "mir"
+          ],
+          [
+            "du",
+            "dich",
+            "dir"
+          ],
+          [
+            "er",
+            "ihn",
+            "ihm"
+          ],
+          [
+            "sie",
+            "sie",
+            "ihr"
+          ],
+          [
+            "es",
+            "es",
+            "ihm"
+          ],
+          [
+            "wir",
+            "uns",
+            "uns"
+          ],
+          [
+            "ihr",
+            "euch",
+            "euch"
+          ],
+          [
+            "sie / Sie",
+            "sie / Sie",
+            "ihnen / Ihnen"
+          ]
+        ]
+      },
+      {
+        "t": "liste",
+        "h": "Verben mit Dativ — auswendig lernen",
+        "items": [
+          [
+            "helfen",
+            "Ich helfe dir."
+          ],
+          [
+            "danken",
+            "Ich danke Ihnen."
+          ],
+          [
+            "gefallen",
+            "Die Wohnung gefällt mir."
+          ],
+          [
+            "gehören",
+            "Das Buch gehört meinem Bruder."
+          ],
+          [
+            "passen",
+            "Der Termin passt mir nicht."
+          ],
+          [
+            "schmecken",
+            "Das Essen schmeckt uns."
+          ],
+          [
+            "antworten",
+            "Er antwortet mir nicht."
+          ],
+          [
+            "folgen",
+            "Folgen Sie mir bitte."
+          ],
+          [
+            "gratulieren",
+            "Ich gratuliere dir!"
+          ],
+          [
+            "zuhören",
+            "Hör mir zu!"
+          ],
+          [
+            "glauben",
+            "Ich glaube dir."
+          ],
+          [
+            "fehlen",
+            "Du fehlst mir."
+          ],
+          [
+            "raten",
+            "Ich rate dir, früher zu gehen."
+          ],
+          [
+            "begegnen",
+            "Ich bin ihm gestern begegnet."
+          ]
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "n-Deklination (die „schwachen“ Nomen)",
+        "punkte": [
+          "Eine kleine Gruppe **maskuliner** Nomen bekommt in **allen Fällen außer Nominativ** ein **-n / -en**.",
+          "_der Student → den Student**en**, dem Student**en**_ · ebenso: **Kollege, Kunde, Junge, Mensch, Nachbar, Herr, Praktikant, Polizist, Journalist, Tourist, Experte, Name**.",
+          "_Ich habe mit meinem **Kollegen** gesprochen._ / _Kennst du diesen **Herrn**?_"
+        ]
+      }
+    ],
+    "en": "Cases are the load-bearing wall. Adjective endings, relative pronouns, prepositions and reflexives all sit on top of this table — learning it once pays for itself four times.",
+    "fallen": [
+      "*helfen, danken, gefallen* nehmen **Dativ**, obwohl sie im Englischen ein direktes Objekt haben. Nicht *„Ich helfe dich“*.",
+      "Dativ Plural: das **-n** am Nomen wird ständig vergessen. _mit den Kollegen, in den Häusern._"
+    ],
+    "pruefung": "Wird nie direkt gefragt — aber jeder Fehler hier ist in Schreiben sichtbar und kostet Punkte in der Kategorie „Korrektheit“.",
+    "ue": [
+      {
+        "t": "mc",
+        "f": "Kannst du ___ bitte helfen?",
+        "o": [
+          "mich",
+          "mir",
+          "ich"
+        ],
+        "a": 1,
+        "w": "*helfen* + **Dativ** → *mir*."
+      },
+      {
+        "t": "luecke",
+        "f": "Ich habe ___ (mein Kollege) das Dokument geschickt. (Dativ)",
+        "a": [
+          "meinem kollegen"
+        ],
+        "w": "Dativ + n-Deklination: **meinem Kollegen**."
+      },
+      {
+        "t": "mc",
+        "f": "Die neue Wohnung gefällt ___ sehr gut.",
+        "o": [
+          "uns",
+          "unser",
+          "wir"
+        ],
+        "a": 0,
+        "w": "*gefallen* + Dativ → **uns**."
+      },
+      {
+        "t": "luecke",
+        "f": "Ich fahre mit ___ (die Kinder) in den Urlaub. (Dativ Plural)",
+        "a": [
+          "den kindern"
+        ],
+        "w": "Dativ Plural: Artikel *den* **und** ein -n am Nomen: **den Kindern**."
+      },
+      {
+        "t": "mc",
+        "f": "Ich habe ___ Termin beim Arzt.",
+        "o": [
+          "ein",
+          "einen",
+          "einem"
+        ],
+        "a": 1,
+        "w": "*haben* + Akkusativ, maskulin → **einen**."
+      },
+      {
+        "t": "mc",
+        "f": "Kennst du diesen ___? (Herr)",
+        "o": [
+          "Herr",
+          "Herrn",
+          "Herres"
+        ],
+        "a": 1,
+        "w": "n-Deklination: im Akkusativ **Herrn**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Satz (Dativ vor Akkusativ):",
+        "chips": [
+          "ich",
+          "zeige",
+          "dem Kunden",
+          "die Wohnung"
+        ],
+        "a": "ich zeige dem kunden die wohnung",
+        "w": "Zwei Nomen → **Dativ vor Akkusativ**."
+      }
+    ]
+  },
+  {
+    "id": "adjektive",
+    "tier": 1,
+    "n": "06",
+    "titel": "Adjektivdeklination",
+    "unter": "der gute / ein guter / guter",
+    "kern": "Zeigt der Artikel das Geschlecht? Wenn ja, wird das Adjektiv schwach. Wenn nein, muss das Adjektiv einspringen.",
+    "bloecke": [
+      {
+        "t": "tabelle",
+        "h": "① Nach bestimmtem Artikel (der, die, das, dieser, jeder, welcher, alle)",
+        "kopf": [
+          "",
+          "maskulin",
+          "feminin",
+          "neutral",
+          "Plural"
+        ],
+        "zeilen": [
+          [
+            "Nom.",
+            "der gute Wein",
+            "die gute Idee",
+            "das gute Bier",
+            "die guten Weine"
+          ],
+          [
+            "Akk.",
+            "den guten Wein",
+            "die gute Idee",
+            "das gute Bier",
+            "die guten Weine"
+          ],
+          [
+            "Dat.",
+            "dem guten Wein",
+            "der guten Idee",
+            "dem guten Bier",
+            "den guten Weinen"
+          ],
+          [
+            "Gen.",
+            "des guten Weines",
+            "der guten Idee",
+            "des guten Bieres",
+            "der guten Weine"
+          ]
+        ],
+        "hinweis": "Nur zwei Endungen existieren hier: -e und -en. Die -e steht nur in fünf Feldern (Nom. Sg. alle drei + Akk. fem. + Akk. neutr.) — überall sonst -en."
+      },
+      {
+        "t": "tabelle",
+        "h": "② Nach unbestimmtem Artikel (ein, kein, mein, dein …)",
+        "kopf": [
+          "",
+          "maskulin",
+          "feminin",
+          "neutral",
+          "Plural"
+        ],
+        "zeilen": [
+          [
+            "Nom.",
+            "ein guter Wein",
+            "eine gute Idee",
+            "ein gutes Bier",
+            "keine guten Weine"
+          ],
+          [
+            "Akk.",
+            "einen guten Wein",
+            "eine gute Idee",
+            "ein gutes Bier",
+            "keine guten Weine"
+          ],
+          [
+            "Dat.",
+            "einem guten Wein",
+            "einer guten Idee",
+            "einem guten Bier",
+            "keinen guten Weinen"
+          ],
+          [
+            "Gen.",
+            "eines guten Weines",
+            "einer guten Idee",
+            "eines guten Bieres",
+            "keiner guten Weine"
+          ]
+        ],
+        "hinweis": "Drei Felder weichen von Tabelle ① ab: ein gut**er** (mask. Nom.), ein gut**es** (neutr. Nom.), ein gut**es** (neutr. Akk.). Genau dort zeigt „ein“ das Geschlecht nicht — also übernimmt das Adjektiv."
+      },
+      {
+        "t": "tabelle",
+        "h": "③ Ohne Artikel (Nullartikel)",
+        "kopf": [
+          "",
+          "maskulin",
+          "feminin",
+          "neutral",
+          "Plural"
+        ],
+        "zeilen": [
+          [
+            "Nom.",
+            "guter Wein",
+            "gute Milch",
+            "kaltes Wasser",
+            "gute Weine"
+          ],
+          [
+            "Akk.",
+            "guten Wein",
+            "gute Milch",
+            "kaltes Wasser",
+            "gute Weine"
+          ],
+          [
+            "Dat.",
+            "gutem Wein",
+            "guter Milch",
+            "kaltem Wasser",
+            "guten Weinen"
+          ],
+          [
+            "Gen.",
+            "guten Weines",
+            "guter Milch",
+            "guten Wassers",
+            "guter Weine"
+          ]
+        ],
+        "hinweis": "Hier übernimmt das Adjektiv einfach die Endung des bestimmten Artikels: de**r** → gute**r**, da**s** → kalte**s**, de**m** → gute**m**."
+      },
+      {
+        "t": "regel",
+        "h": "Der Trick, wenn du in der Prüfung zögerst",
+        "punkte": [
+          "Frage dich: **Sieht man am Artikel, welches Geschlecht und welcher Kasus?**",
+          "**Ja** (der, die, das, den, dem…) → Adjektiv nimmt **-e** oder **-en**. Im Zweifel **-en**, das ist statistisch fast immer richtig.",
+          "**Nein** (ein, kein Artikel) → das Adjektiv **muss** das Signal tragen: **-er, -es, -e, -em, -en**."
+        ]
+      },
+      {
+        "t": "liste",
+        "h": "Partizipien als Adjektive",
+        "items": [
+          [
+            "Partizip I (-end) = aktiv, gleichzeitig",
+            "das **weinende** Kind (= das Kind weint)"
+          ],
+          [
+            "Partizip II = passiv, abgeschlossen",
+            "das **gekochte** Ei (= das Ei wurde gekocht)"
+          ],
+          [
+            "dekliniert wie jedes Adjektiv",
+            "mit dem **reparierten** Auto"
+          ]
+        ]
+      }
+    ],
+    "en": "Nobody enjoys these tables — but this is the single most visible marker in Schreiben. Correct endings read as control; wrong ones read as A2.",
+    "fallen": [
+      "Nach **alle**, **diese**, **jede**, **welche** gilt Tabelle ① (wie *der/die/das*), nicht Tabelle ②.",
+      "Nach **viele, einige, mehrere, wenige** im Plural gilt Tabelle ③: _viele **junge** Leute_, _mit mehreren **guten** Freunden_.",
+      "**etwas / nichts / viel / wenig** + Adjektiv → großgeschrieben und mit **-es**: _etwas **Neues**, nichts **Besonderes**_."
+    ],
+    "pruefung": "Direkt in der Bewertungskategorie „Korrektheit“ des Moduls SCHREIBEN. Auch in Lesen Teil 2, wo Endungen Bedeutungsunterschiede tragen.",
+    "ue": [
+      {
+        "t": "luecke",
+        "f": "Ich suche eine ___ (günstig) Wohnung in der Nähe vom Zentrum.",
+        "a": [
+          "günstige"
+        ],
+        "w": "*eine* zeigt Femininum → schwache Endung **-e**."
+      },
+      {
+        "t": "luecke",
+        "f": "Er ist ein sehr ___ (zuverlässig) Kollege.",
+        "a": [
+          "zuverlässiger"
+        ],
+        "w": "*ein* zeigt Maskulinum **nicht** → das Adjektiv springt ein: **-er**."
+      },
+      {
+        "t": "mc",
+        "f": "Wir wohnen in einem ___ Haus am Stadtrand.",
+        "o": [
+          "altes",
+          "alten",
+          "alter"
+        ],
+        "a": 1,
+        "w": "Dativ nach *einem* → **-en**."
+      },
+      {
+        "t": "mc",
+        "f": "___ Wasser ist gut für die Gesundheit.",
+        "o": [
+          "Frisches",
+          "Frische",
+          "Frischer"
+        ],
+        "a": 0,
+        "w": "Nullartikel, Neutrum → das Adjektiv nimmt die Artikelendung: **-es** (wie *das*)."
+      },
+      {
+        "t": "luecke",
+        "f": "Ich habe mit meinem ___ (alt) Chef telefoniert.",
+        "a": [
+          "alten"
+        ],
+        "w": "Dativ nach *meinem* → **-en**."
+      },
+      {
+        "t": "luecke",
+        "f": "Auf der Party waren viele ___ (interessant) Leute.",
+        "a": [
+          "interessante"
+        ],
+        "w": "Nach *viele* gilt der Nullartikel-Typ → Plural Nominativ/Akkusativ: **-e**."
+      },
+      {
+        "t": "mc",
+        "f": "Ich möchte etwas ___ probieren.",
+        "o": [
+          "Neues",
+          "neue",
+          "Neuen"
+        ],
+        "a": 0,
+        "w": "*etwas* + Adjektiv → großgeschrieben, Endung **-es**: **etwas Neues**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Satz:",
+        "chips": [
+          "ich",
+          "habe",
+          "einen",
+          "interessanten",
+          "Artikel",
+          "gelesen"
+        ],
+        "a": "ich habe einen interessanten artikel gelesen",
+        "w": "Akkusativ maskulin nach *einen* → **-en**."
+      }
+    ]
+  },
+  {
+    "id": "praepositionen",
+    "tier": 1,
+    "n": "07",
+    "titel": "Präpositionen",
+    "unter": "Kasus & Wechselpräpositionen",
+    "kern": "Jede Präposition regiert einen festen Kasus. Neun davon regieren zwei — und dann entscheidet Bewegung.",
+    "bloecke": [
+      {
+        "t": "tabelle",
+        "h": "Feste Präpositionen",
+        "kopf": [
+          "Kasus",
+          "Präpositionen",
+          "Beispiel"
+        ],
+        "zeilen": [
+          [
+            "Akkusativ",
+            "für, um, durch, gegen, ohne, bis, entlang",
+            "Ich kaufe es für meinen Bruder."
+          ],
+          [
+            "Dativ",
+            "aus, außer, bei, mit, nach, seit, von, zu, gegenüber, ab",
+            "Ich wohne bei meiner Tante."
+          ],
+          [
+            "Genitiv",
+            "wegen, während, trotz, statt, innerhalb, außerhalb",
+            "Wegen des Streiks fiel der Zug aus."
+          ]
+        ],
+        "hinweis": "Eselsbrücke Akkusativ: FUDGOB — Für, Um, Durch, Gegen, Ohne, Bis."
+      },
+      {
+        "t": "tabelle",
+        "h": "Wechselpräpositionen — die neun",
+        "kopf": [
+          "Präposition",
+          "Wohin? → Akkusativ",
+          "Wo? → Dativ"
+        ],
+        "zeilen": [
+          [
+            "in",
+            "Ich gehe in den Park.",
+            "Ich bin im Park."
+          ],
+          [
+            "an",
+            "Ich hänge es an die Wand.",
+            "Es hängt an der Wand."
+          ],
+          [
+            "auf",
+            "Ich lege es auf den Tisch.",
+            "Es liegt auf dem Tisch."
+          ],
+          [
+            "über",
+            "Ich hänge die Lampe über den Tisch.",
+            "Die Lampe hängt über dem Tisch."
+          ],
+          [
+            "unter",
+            "Die Katze läuft unter das Bett.",
+            "Die Katze schläft unter dem Bett."
+          ],
+          [
+            "vor",
+            "Ich stelle das Auto vor das Haus.",
+            "Das Auto steht vor dem Haus."
+          ],
+          [
+            "hinter",
+            "Er geht hinter das Haus.",
+            "Er wartet hinter dem Haus."
+          ],
+          [
+            "neben",
+            "Setz dich neben mich.",
+            "Er sitzt neben mir."
+          ],
+          [
+            "zwischen",
+            "Ich stelle es zwischen die Bücher.",
+            "Es steht zwischen den Büchern."
+          ]
+        ]
+      },
+      {
+        "t": "liste",
+        "h": "Das Verb verrät den Kasus",
+        "items": [
+          [
+            "Bewegung → Akkusativ",
+            "stellen, legen, hängen, setzen, gehen, fahren, kommen"
+          ],
+          [
+            "Position → Dativ",
+            "stehen, liegen, hängen, sitzen, sein, bleiben, wohnen"
+          ]
+        ]
+      },
+      {
+        "t": "liste",
+        "h": "Verschmelzungen — im Alltag Pflicht",
+        "items": [
+          [
+            "in dem → **im**",
+            "Ich bin im Büro."
+          ],
+          [
+            "in das → **ins**",
+            "Ich gehe ins Büro."
+          ],
+          [
+            "an dem → **am**",
+            "Am Montag habe ich frei."
+          ],
+          [
+            "an das → **ans**",
+            "Wir fahren ans Meer."
+          ],
+          [
+            "zu dem → **zum**",
+            "Ich gehe zum Arzt."
+          ],
+          [
+            "zu der → **zur**",
+            "Ich fahre zur Arbeit."
+          ],
+          [
+            "bei dem → **beim**",
+            "Beim Essen spricht man nicht."
+          ],
+          [
+            "von dem → **vom**",
+            "Ich komme vom Bahnhof."
+          ],
+          [
+            "auf das → **aufs**",
+            "Er geht aufs Dach."
+          ]
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "nach / zu / in — wohin genau?",
+        "punkte": [
+          "**nach** + Städte, Länder ohne Artikel, Himmelsrichtungen: _nach München, nach Italien, nach Hause_",
+          "**in** + Länder **mit** Artikel, Gebäude: _in die Schweiz, in die Türkei, in die Stadt, ins Kino_",
+          "**zu** + Personen und Institutionen: _zum Arzt, zu meiner Freundin, zur Post_",
+          "Achtung: _**nach** Hause_ (wohin) vs. _**zu** Hause_ (wo)."
+        ]
+      }
+    ],
+    "en": "The two-way preposition test is one question: is something moving to a new place, or is it already sitting somewhere?",
+    "fallen": [
+      "*hängen* gibt es zweimal: _Ich hänge das Bild **an die** Wand_ (Akk., Bewegung) — _Das Bild hängt **an der** Wand_ (Dat., Position).",
+      "**seit** + Dativ und immer mit **Präsens**: _Ich lerne **seit einem Jahr** Deutsch._ (nicht *lernte*).",
+      "**wegen** + Genitiv in der Schriftsprache. Im Alltag hört man Dativ, aber in Schreiben besser Genitiv."
+    ],
+    "pruefung": "Lesen Teil 3 und Teil 5 (Anzeigen, Regeln) hängen an Präpositionen. In Schreiben sind sie in jedem zweiten Satz.",
+    "ue": [
+      {
+        "t": "mc",
+        "f": "Ich stelle die Flaschen ___ Kühlschrank.",
+        "o": [
+          "in dem",
+          "in den",
+          "in der"
+        ],
+        "a": 1,
+        "w": "*stellen* = Bewegung, wohin? → Akkusativ: **in den**."
+      },
+      {
+        "t": "mc",
+        "f": "Die Milch steht ___ Kühlschrank.",
+        "o": [
+          "im",
+          "in den",
+          "in die"
+        ],
+        "a": 0,
+        "w": "*stehen* = Position, wo? → Dativ: **im** (= in dem)."
+      },
+      {
+        "t": "luecke",
+        "f": "Wegen ___ (das schlechte Wetter) fiel der Ausflug aus. (Genitiv)",
+        "a": [
+          "des schlechten wetters"
+        ],
+        "w": "*wegen* + Genitiv: **des schlechten Wetters**."
+      },
+      {
+        "t": "luecke",
+        "f": "Seit ___ (ein Jahr) lerne ich Deutsch.",
+        "a": [
+          "einem jahr"
+        ],
+        "w": "*seit* + Dativ: **einem Jahr**."
+      },
+      {
+        "t": "mc",
+        "f": "Nächsten Sommer fahren wir ___ Schweiz.",
+        "o": [
+          "nach",
+          "in die",
+          "zu der"
+        ],
+        "a": 1,
+        "w": "Länder **mit Artikel** brauchen *in*: **in die Schweiz**."
+      },
+      {
+        "t": "mc",
+        "f": "Ich muss noch schnell ___ Arzt.",
+        "o": [
+          "nach dem",
+          "in den",
+          "zum"
+        ],
+        "a": 2,
+        "w": "Institutionen und Personen → *zu*: **zum Arzt**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Satz (wohin?):",
+        "chips": [
+          "ich",
+          "lege",
+          "das Buch",
+          "auf den Tisch"
+        ],
+        "a": "ich lege das buch auf den tisch",
+        "w": "*legen* = Bewegung → Akkusativ: *auf den Tisch*."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Satz (wo?):",
+        "chips": [
+          "das Buch",
+          "liegt",
+          "auf dem Tisch"
+        ],
+        "a": "das buch liegt auf dem tisch",
+        "w": "*liegen* = Position → Dativ: *auf dem Tisch*."
+      }
+    ]
+  },
+  {
+    "id": "konjunktiv2",
+    "tier": 2,
+    "n": "08",
+    "titel": "Konjunktiv II",
+    "unter": "würde, hätte, wäre, könnte",
+    "kern": "Höflichkeit, Vorschläge, Irreales. Der schnellste Weg, in Sprechen nach B1 zu klingen.",
+    "bloecke": [
+      {
+        "t": "tabelle",
+        "h": "Die Formen, die du wirklich brauchst",
+        "kopf": [
+          "Verb",
+          "Konjunktiv II",
+          "Beispiel"
+        ],
+        "zeilen": [
+          [
+            "sein",
+            "wäre",
+            "Das wäre super."
+          ],
+          [
+            "haben",
+            "hätte",
+            "Ich hätte gern einen Kaffee."
+          ],
+          [
+            "werden",
+            "würde",
+            "Ich würde gern mitkommen."
+          ],
+          [
+            "können",
+            "könnte",
+            "Könnten Sie mir helfen?"
+          ],
+          [
+            "müssen",
+            "müsste",
+            "Ich müsste eigentlich lernen."
+          ],
+          [
+            "sollen",
+            "sollte",
+            "Du solltest mehr schlafen."
+          ],
+          [
+            "dürfen",
+            "dürfte",
+            "Dürfte ich Sie kurz stören?"
+          ],
+          [
+            "wissen",
+            "wüsste",
+            "Ich wüsste gern mehr."
+          ],
+          [
+            "es gibt",
+            "es gäbe",
+            "Es gäbe eine bessere Lösung."
+          ],
+          [
+            "kommen",
+            "käme",
+            "Er käme gern, hat aber keine Zeit."
+          ],
+          [
+            "alle anderen",
+            "würde + Infinitiv",
+            "Ich würde ein Auto kaufen."
+          ]
+        ],
+        "hinweis": "Faustregel: sein, haben, werden und die Modalverben haben eigene Formen. Alles andere bildest du mit würde + Infinitiv."
+      },
+      {
+        "t": "liste",
+        "h": "Wofür man ihn benutzt",
+        "items": [
+          [
+            "Höfliche Bitte",
+            "**Könnten** Sie mir bitte sagen, wo der Ausgang ist?"
+          ],
+          [
+            "Höflicher Wunsch",
+            "Ich **hätte** gern die Rechnung."
+          ],
+          [
+            "Vorschlag",
+            "Wir **könnten** uns um sieben treffen."
+          ],
+          [
+            "Ratschlag",
+            "An deiner Stelle **würde** ich mit dem Chef sprechen."
+          ],
+          [
+            "Irreale Bedingung",
+            "**Wenn** ich Zeit **hätte**, **würde** ich einen Kurs machen."
+          ],
+          [
+            "Irrealer Wunsch",
+            "**Wenn** ich nur mehr Zeit **hätte**!"
+          ],
+          [
+            "Vorsichtige Meinung",
+            "Ich **würde sagen**, dass das keine gute Idee ist."
+          ]
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "Konjunktiv II der Vergangenheit",
+        "punkte": [
+          "Nur **eine** Form für alles: **hätte / wäre + Partizip II**.",
+          "_**Wenn** ich früher **gelernt hätte**, **hätte** ich die Prüfung bestanden._",
+          "_**Wenn** ich nicht so spät **losgefahren wäre**, **wäre** ich pünktlich **angekommen**._",
+          "Mit Modalverb: _Ich **hätte** früher **kommen sollen**._ (doppelter Infinitiv)"
+        ]
+      },
+      {
+        "t": "liste",
+        "h": "Redemittel für Sprechen Teil 1 (gemeinsam planen)",
+        "items": [
+          [
+            "Vorschlag machen",
+            "Wir **könnten** ja … / Wie **wäre es**, wenn wir …?"
+          ],
+          [
+            "Zustimmen",
+            "Das **wäre** super. / Damit **wäre** ich einverstanden."
+          ],
+          [
+            "Ablehnen (höflich)",
+            "Ehrlich gesagt **würde** ich lieber …"
+          ],
+          [
+            "Alternative",
+            "**Hättest** du auch Lust, …?"
+          ]
+        ]
+      }
+    ],
+    "en": "Sprechen Teil 1 is functionally a Konjunktiv II exam: you plan something together, and every polite suggestion runs through könnte / wäre / würde.",
+    "fallen": [
+      "Niemals *„würde haben“* oder *„würde sein“* — es heißt **hätte** und **wäre**.",
+      "**könnte** (Konjunktiv II, höflich) ≠ **konnte** (Präteritum, Vergangenheit). Ein Umlaut entscheidet.",
+      "In der Vergangenheit gibt es **kein** *würde*: nicht *„würde gelernt haben“*, sondern **hätte gelernt**."
+    ],
+    "pruefung": "Sprechen Teil 1 und Teil 3 direkt. In Schreiben Aufgabe 3 (formelle Mail) ist er Pflicht: *Ich würde mich freuen, wenn …*, *Könnten Sie mir bitte …*",
+    "ue": [
+      {
+        "t": "mc",
+        "f": "___ Sie mir bitte sagen, wo der Bahnhof ist?",
+        "o": [
+          "Können",
+          "Könnten",
+          "Konnten"
+        ],
+        "a": 1,
+        "w": "**Könnten** = Konjunktiv II, die höfliche Form. *Konnten* wäre Vergangenheit."
+      },
+      {
+        "t": "luecke",
+        "f": "Wenn ich reich ___ (sein), würde ich um die Welt reisen.",
+        "a": [
+          "wäre"
+        ],
+        "w": "*sein* hat eine eigene Form: **wäre**. Nie *würde sein*."
+      },
+      {
+        "t": "luecke",
+        "f": "Wenn wir mehr Zeit ___ (haben), könnten wir noch ins Museum gehen.",
+        "a": [
+          "hätten"
+        ],
+        "w": "*haben* → **hätten**."
+      },
+      {
+        "t": "mc",
+        "f": "Sprechen Teil 1 — welcher Vorschlag ist am besten bewertet?",
+        "o": [
+          "Wir machen das am Samstag.",
+          "Wir könnten das am Samstag machen. Was meinst du?",
+          "Ihr müsst am Samstag kommen."
+        ],
+        "a": 1,
+        "w": "Bewertet wird höfliches, kooperatives Vorschlagen: *Wir könnten …* + Rückfrage."
+      },
+      {
+        "t": "luecke",
+        "f": "An deiner Stelle ___ ich mit dem Chef sprechen.",
+        "a": [
+          "würde"
+        ],
+        "w": "Ratschlag: *An deiner Stelle* + **würde** + Infinitiv."
+      },
+      {
+        "t": "luecke",
+        "f": "Ich ___ (haben) gern noch einen Kaffee, bitte.",
+        "a": [
+          "hätte"
+        ],
+        "w": "Höflicher Wunsch im Restaurant: **hätte gern**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den irrealen Wunsch (Vergangenheit):",
+        "chips": [
+          "wenn",
+          "ich",
+          "mehr",
+          "geübt",
+          "hätte"
+        ],
+        "a": "wenn ich mehr geübt hätte",
+        "w": "Vergangenheit: Partizip II + *hätte* am Ende des Nebensatzes."
+      },
+      {
+        "t": "mc",
+        "f": "Ich ___ früher kommen sollen.",
+        "o": [
+          "habe",
+          "hätte",
+          "würde"
+        ],
+        "a": 1,
+        "w": "Irreales in der Vergangenheit mit Modalverb: **hätte** + doppelter Infinitiv."
+      }
+    ]
+  },
+  {
+    "id": "relativsaetze",
+    "tier": 2,
+    "n": "09",
+    "titel": "Relativsätze",
+    "unter": "der, den, dem, dessen",
+    "kern": "Genus kommt vom Bezugswort. Kasus kommt vom Verb im Relativsatz. Zwei getrennte Fragen.",
+    "bloecke": [
+      {
+        "t": "tabelle",
+        "h": "Relativpronomen",
+        "kopf": [
+          "",
+          "maskulin",
+          "feminin",
+          "neutral",
+          "Plural"
+        ],
+        "zeilen": [
+          [
+            "Nominativ",
+            "der",
+            "die",
+            "das",
+            "die"
+          ],
+          [
+            "Akkusativ",
+            "den",
+            "die",
+            "das",
+            "die"
+          ],
+          [
+            "Dativ",
+            "dem",
+            "der",
+            "dem",
+            "denen"
+          ],
+          [
+            "Genitiv",
+            "dessen",
+            "deren",
+            "dessen",
+            "deren"
+          ]
+        ],
+        "hinweis": "Identisch mit dem bestimmten Artikel — außer in drei Feldern: Dativ Plural **denen** und der ganze Genitiv (**dessen / deren**)."
+      },
+      {
+        "t": "bsp",
+        "h": "Der Kasus kommt vom Verb",
+        "paare": [
+          [
+            "Der Kollege, **der** neben mir sitzt.",
+            "*sitzen* → Subjekt → Nominativ"
+          ],
+          [
+            "Der Kollege, **den** ich gestern traf.",
+            "*treffen* → Akkusativobjekt"
+          ],
+          [
+            "Der Kollege, **dem** ich oft helfe.",
+            "*helfen* → Dativ"
+          ],
+          [
+            "Der Kollege, **dessen** Frau Ärztin ist.",
+            "Besitz → Genitiv"
+          ],
+          [
+            "Der Kollege, **mit dem** ich arbeite.",
+            "*mit* → Dativ, Präposition steht vorne"
+          ]
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "Mit Präposition",
+        "punkte": [
+          "Die Präposition steht **vor** dem Relativpronomen und bestimmt seinen Kasus.",
+          "_Die Firma, **bei der** ich mich beworben habe._ (bei + Dativ)",
+          "_Das Projekt, **an dem** wir arbeiten._ (arbeiten an + Dativ)",
+          "_Der Termin, **auf den** ich warte._ (warten auf + Akkusativ)"
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "wo und was",
+        "punkte": [
+          "**wo** für Orte — einfacher als *in dem / in der*. _Die Stadt, **wo** ich geboren bin._",
+          "**was** nach *alles, etwas, nichts, vieles, das* und nach einem ganzen Satz. _**Alles**, **was** du sagst, stimmt._ / _Er kam zu spät, **was** mich geärgert hat._"
+        ]
+      }
+    ],
+    "en": "The fastest way to make a Schreiben text look B1 instead of A2: two short sentences become one relative clause.",
+    "fallen": [
+      "Auch im Relativsatz gilt: **Verb ans Ende**.",
+      "Dativ Plural ist **denen**, nicht *den*: _die Kinder, **denen** ich geholfen habe_.",
+      "Verwechsle nicht **das** (Relativpronomen) mit **dass** (Konjunktion). Test: Kannst du *welches* einsetzen? Dann **das**."
+    ],
+    "pruefung": "In Lesen Teil 2 und 4 ständig. In Schreiben ein sichtbares Qualitätsmerkmal — ein korrekter Relativsatz pro Text lohnt sich.",
+    "ue": [
+      {
+        "t": "mc",
+        "f": "Das ist die Kollegin, ___ mir bei dem Projekt geholfen hat.",
+        "o": [
+          "die",
+          "der",
+          "den"
+        ],
+        "a": 0,
+        "w": "Sie ist **Subjekt** von *geholfen hat* → Nominativ feminin: **die**."
+      },
+      {
+        "t": "mc",
+        "f": "Das ist der Film, ___ ich dir empfohlen habe.",
+        "o": [
+          "der",
+          "den",
+          "dem"
+        ],
+        "a": 1,
+        "w": "*empfehlen* + Akkusativ (den Film) → **den**."
+      },
+      {
+        "t": "luecke",
+        "f": "Der Nachbar, ___ ich oft helfe, ist über achtzig.",
+        "a": [
+          "dem"
+        ],
+        "w": "*helfen* + **Dativ** → *dem*. Der Kasus kommt vom Verb."
+      },
+      {
+        "t": "luecke",
+        "f": "Die Firma, bei ___ ich mich beworben habe, ist in München.",
+        "a": [
+          "der"
+        ],
+        "w": "*bei* + Dativ, feminin → **bei der**."
+      },
+      {
+        "t": "mc",
+        "f": "Die Kinder, ___ ich das Buch geschenkt habe, waren begeistert.",
+        "o": [
+          "die",
+          "denen",
+          "deren"
+        ],
+        "a": 1,
+        "w": "Dativ Plural ist die Ausnahme: **denen**."
+      },
+      {
+        "t": "mc",
+        "f": "Alles, ___ er sagt, ist richtig.",
+        "o": [
+          "das",
+          "was",
+          "dass"
+        ],
+        "a": 1,
+        "w": "Nach *alles, etwas, nichts* steht **was**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Verbinde: „Das ist mein Freund. Sein Bruder wohnt in Berlin.“",
+        "chips": [
+          "das ist",
+          "mein Freund,",
+          "dessen",
+          "Bruder",
+          "in Berlin",
+          "wohnt"
+        ],
+        "a": "das ist mein freund, dessen bruder in berlin wohnt",
+        "w": "Besitz → Genitiv: **dessen** (mask./neutr.), **deren** (fem./Plural)."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Relativsatz mit Präposition:",
+        "chips": [
+          "das Projekt,",
+          "an dem",
+          "wir",
+          "gerade",
+          "arbeiten"
+        ],
+        "a": "das projekt, an dem wir gerade arbeiten",
+        "w": "*arbeiten an* + Dativ → *an dem*; Verb ans Ende."
+      }
+    ]
+  },
+  {
+    "id": "passiv",
+    "tier": 2,
+    "n": "10",
+    "titel": "Passiv",
+    "unter": "werden + Partizip II",
+    "kern": "Die Handlung zählt, nicht der Täter. Formal: werden + Partizip II.",
+    "bloecke": [
+      {
+        "t": "tabelle",
+        "h": "Alle B1-Zeitformen",
+        "kopf": [
+          "Zeit",
+          "Form",
+          "Beispiel"
+        ],
+        "zeilen": [
+          [
+            "Präsens",
+            "wird + Partizip II",
+            "Das Formular wird ausgefüllt."
+          ],
+          [
+            "Präteritum",
+            "wurde + Partizip II",
+            "Das Formular wurde ausgefüllt."
+          ],
+          [
+            "Perfekt",
+            "ist + Partizip II + worden",
+            "Das Formular ist ausgefüllt worden."
+          ],
+          [
+            "Plusquamperfekt",
+            "war + Partizip II + worden",
+            "Das Formular war ausgefüllt worden."
+          ],
+          [
+            "mit Modalverb",
+            "muss + Partizip II + werden",
+            "Das Formular muss ausgefüllt werden."
+          ],
+          [
+            "Futur",
+            "wird + Partizip II + werden",
+            "Das Formular wird ausgefüllt werden."
+          ]
+        ],
+        "hinweis": "Im Perfekt heißt es worden, nicht geworden. Das ist der klassische Fehler."
+      },
+      {
+        "t": "regel",
+        "h": "Vom Aktiv zum Passiv",
+        "punkte": [
+          "Das **Akkusativobjekt** des Aktivsatzes wird zum **Subjekt** des Passivsatzes.",
+          "_Aktiv: **Der Techniker** repariert **die Heizung**._",
+          "_Passiv: **Die Heizung** wird (**vom Techniker**) repariert._",
+          "Der Täter darf **weggelassen** werden — genau das ist oft der Zweck."
+        ]
+      },
+      {
+        "t": "liste",
+        "h": "Wer oder was handelt?",
+        "items": [
+          [
+            "**von** + Dativ (Person)",
+            "Die Heizung wird **vom Techniker** repariert."
+          ],
+          [
+            "**durch** + Akkusativ (Mittel/Ursache)",
+            "Das Haus wurde **durch ein Feuer** zerstört."
+          ]
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "Zustandspassiv — sein + Partizip II",
+        "punkte": [
+          "**werden** = der **Vorgang**. _Das Geschäft **wird** um 20 Uhr **geschlossen**._ (jetzt passiert es)",
+          "**sein** = das **Ergebnis**. _Das Geschäft **ist** seit 20 Uhr **geschlossen**._ (jetzt ist es zu)"
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "Passiv-Alternativen (in Lesen häufig)",
+        "punkte": [
+          "**man** + Aktiv: _**Man** repariert die Heizung morgen._",
+          "**sein + zu + Infinitiv**: _Das Formular **ist** bis Freitag **auszufüllen**._ (= muss ausgefüllt werden)",
+          "**sich lassen**: _Das Problem **lässt sich** leicht **lösen**._ (= kann gelöst werden)"
+        ]
+      }
+    ],
+    "en": "Passive dominates official German — notices, instructions, news, Behördenbriefe. You mainly need to recognise it in Lesen, but producing one clean passive sentence lifts your Schreiben.",
+    "fallen": [
+      "Perfekt Passiv: **worden**, nicht *geworden*. _Das Paket ist gestern zugestellt **worden**._",
+      "Bei Personen **von**, bei Ursachen **durch**. _vom Chef_ / _durch den Sturm_.",
+      "Verben ohne Akkusativobjekt (*helfen, gratulieren*) können kein normales Passiv bilden: _Mir **wird** geholfen._ (unpersönlich)"
+    ],
+    "pruefung": "Lesen Teil 3 und 5 (Regeln, Anzeigen, Hausordnungen) sind voll davon. In Hören bei Durchsagen: *Der Zug wird umgeleitet.*",
+    "ue": [
+      {
+        "t": "mc",
+        "f": "Die neue Straße ___ letztes Jahr gebaut.",
+        "o": [
+          "wird",
+          "wurde",
+          "ist geworden"
+        ],
+        "a": 1,
+        "w": "Präteritum Passiv: **wurde** + Partizip II."
+      },
+      {
+        "t": "luecke",
+        "f": "Der Vertrag muss bis Freitag unterschrieben ___.",
+        "a": [
+          "werden"
+        ],
+        "w": "Passiv mit Modalverb: Partizip II + **werden** (Infinitiv) am Ende."
+      },
+      {
+        "t": "luecke",
+        "f": "Das Paket ist gestern zugestellt ___.",
+        "a": [
+          "worden"
+        ],
+        "w": "Perfekt Passiv: *sein* + Partizip II + **worden** (nicht *geworden*)."
+      },
+      {
+        "t": "mc",
+        "f": "Formuliere im Passiv: „Der Techniker repariert die Heizung.“",
+        "o": [
+          "Die Heizung wird vom Techniker repariert.",
+          "Die Heizung wird durch den Techniker repariert.",
+          "Die Heizung ist vom Techniker repariert."
+        ],
+        "a": 0,
+        "w": "Person → **von** + Dativ: *vom Techniker*."
+      },
+      {
+        "t": "mc",
+        "f": "Welcher Satz beschreibt einen **Zustand**?",
+        "o": [
+          "Das Geschäft wird um 20 Uhr geschlossen.",
+          "Das Geschäft ist seit 20 Uhr geschlossen."
+        ],
+        "a": 1,
+        "w": "*sein* + Partizip II = Zustandspassiv (das Ergebnis). *werden* = der Vorgang."
+      },
+      {
+        "t": "mc",
+        "f": "Das Dach wurde ___ den Sturm beschädigt.",
+        "o": [
+          "von",
+          "durch",
+          "mit"
+        ],
+        "a": 1,
+        "w": "Ursache, keine Person → **durch** + Akkusativ."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Passivsatz (Präsens):",
+        "chips": [
+          "die Prüfung",
+          "wird",
+          "in vier Modulen",
+          "abgelegt"
+        ],
+        "a": "die prüfung wird in vier modulen abgelegt",
+        "w": "*wird* auf Position 2, Partizip II ganz am Ende."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Passivsatz mit Modalverb:",
+        "chips": [
+          "das Formular",
+          "muss",
+          "bis Montag",
+          "abgegeben",
+          "werden"
+        ],
+        "a": "das formular muss bis montag abgegeben werden",
+        "w": "Reihenfolge am Ende: Partizip II + *werden*."
+      }
+    ]
+  },
+  {
+    "id": "vergangenheit",
+    "tier": 2,
+    "n": "11",
+    "titel": "Perfekt & Präteritum",
+    "unter": "Welche Vergangenheit wann?",
+    "kern": "Sprechen: Perfekt für alles — außer sein, haben und Modalverben. Die stehen im Präteritum.",
+    "bloecke": [
+      {
+        "t": "regel",
+        "h": "Die Arbeitsteilung",
+        "punkte": [
+          "**Perfekt** = gesprochene Sprache, informelle Mails, Alltag. _Ich **habe** gestern **eingekauft**._",
+          "**Präteritum** = geschriebene Erzählung, Zeitungen, Literatur.",
+          "**Aber:** *sein* (**war**), *haben* (**hatte**) und die **Modalverben** (**konnte, musste, wollte, durfte, sollte**) stehen **auch im Gespräch** im Präteritum."
+        ]
+      },
+      {
+        "t": "tabelle",
+        "h": "Partizip II bilden",
+        "kopf": [
+          "Verbtyp",
+          "Muster",
+          "Beispiel"
+        ],
+        "zeilen": [
+          [
+            "regelmäßig",
+            "ge- + Stamm + -t",
+            "machen → **gemacht**"
+          ],
+          [
+            "unregelmäßig",
+            "ge- + Stamm(änderung) + -en",
+            "sprechen → **gesprochen**"
+          ],
+          [
+            "trennbar",
+            "Präfix + ge- + …",
+            "einkaufen → **eingekauft**"
+          ],
+          [
+            "untrennbar (be-, ver-, er-, ent-, emp-, miss-, zer-, ge-)",
+            "**kein ge-**",
+            "besuchen → **besucht**"
+          ],
+          [
+            "auf -ieren",
+            "**kein ge-**",
+            "studieren → **studiert**"
+          ]
+        ]
+      },
+      {
+        "t": "liste",
+        "h": "Perfekt mit sein — die Gruppen",
+        "items": [
+          [
+            "Bewegung von A nach B",
+            "gehen, fahren, fliegen, kommen, laufen, reisen, umziehen"
+          ],
+          [
+            "Zustandswechsel",
+            "aufstehen, einschlafen, aufwachen, wachsen, sterben, werden"
+          ],
+          [
+            "Drei Sonderfälle",
+            "**sein** (ist gewesen), **bleiben** (ist geblieben), **passieren** (ist passiert)"
+          ],
+          [
+            "Alles andere",
+            "**haben**"
+          ]
+        ]
+      },
+      {
+        "t": "tabelle",
+        "h": "Präteritum: die Formen, die du im Gespräch brauchst",
+        "kopf": [
+          "",
+          "sein",
+          "haben",
+          "können",
+          "müssen",
+          "wollen"
+        ],
+        "zeilen": [
+          [
+            "ich",
+            "war",
+            "hatte",
+            "konnte",
+            "musste",
+            "wollte"
+          ],
+          [
+            "du",
+            "warst",
+            "hattest",
+            "konntest",
+            "musstest",
+            "wolltest"
+          ],
+          [
+            "er/sie/es",
+            "war",
+            "hatte",
+            "konnte",
+            "musste",
+            "wollte"
+          ],
+          [
+            "wir",
+            "waren",
+            "hatten",
+            "konnten",
+            "mussten",
+            "wollten"
+          ],
+          [
+            "ihr",
+            "wart",
+            "hattet",
+            "konntet",
+            "musstet",
+            "wolltet"
+          ],
+          [
+            "sie/Sie",
+            "waren",
+            "hatten",
+            "konnten",
+            "mussten",
+            "wollten"
+          ]
+        ],
+        "hinweis": "Modalverben verlieren im Präteritum den Umlaut: müssen → musste, können → konnte."
+      },
+      {
+        "t": "liste",
+        "h": "Häufige unregelmäßige Partizipien",
+        "items": [
+          [
+            "gehen",
+            "ist gegangen"
+          ],
+          [
+            "fahren",
+            "ist gefahren"
+          ],
+          [
+            "kommen",
+            "ist gekommen"
+          ],
+          [
+            "essen",
+            "hat gegessen"
+          ],
+          [
+            "trinken",
+            "hat getrunken"
+          ],
+          [
+            "sprechen",
+            "hat gesprochen"
+          ],
+          [
+            "schreiben",
+            "hat geschrieben"
+          ],
+          [
+            "lesen",
+            "hat gelesen"
+          ],
+          [
+            "nehmen",
+            "hat genommen"
+          ],
+          [
+            "finden",
+            "hat gefunden"
+          ],
+          [
+            "helfen",
+            "hat geholfen"
+          ],
+          [
+            "bleiben",
+            "ist geblieben"
+          ],
+          [
+            "werden",
+            "ist geworden"
+          ],
+          [
+            "bringen",
+            "hat gebracht"
+          ],
+          [
+            "denken",
+            "hat gedacht"
+          ],
+          [
+            "kennen",
+            "hat gekannt"
+          ],
+          [
+            "verstehen",
+            "hat verstanden"
+          ],
+          [
+            "vergessen",
+            "hat vergessen"
+          ]
+        ]
+      }
+    ],
+    "en": "One rule covers almost all of speaking: Perfekt for everything, Präteritum for sein/haben/modals. Don't overthink the rest.",
+    "fallen": [
+      "_Ich **bin** nach Hause **gegangen**._ — nicht *habe gegangen*. Bewegung → **sein**.",
+      "Verben auf **-ieren** und mit untrennbarem Präfix bekommen **kein ge-**: *studiert*, *besucht*, *verstanden*, *bekommen*.",
+      "*bekommen* heißt **nicht** „become“ — es heißt **erhalten**. _Ich habe ein Paket bekommen._"
+    ],
+    "pruefung": "Schreiben Aufgabe 1 (informelle Mail über ein Erlebnis) verlangt fast nur Perfekt. Sprechen Teil 2, wenn du über eigene Erfahrungen berichtest.",
+    "ue": [
+      {
+        "t": "mc",
+        "f": "Ich ___ gestern zum Arzt gegangen.",
+        "o": [
+          "habe",
+          "bin",
+          "war"
+        ],
+        "a": 1,
+        "w": "*gehen* = Bewegung → Perfekt mit **sein**."
+      },
+      {
+        "t": "luecke",
+        "f": "Als Kind ___ (haben) ich einen Hund.",
+        "a": [
+          "hatte"
+        ],
+        "w": "*haben* benutzt man im Alltag im Präteritum: **hatte**."
+      },
+      {
+        "t": "luecke",
+        "f": "Ich ___ (müssen) gestern leider länger arbeiten.",
+        "a": [
+          "musste"
+        ],
+        "w": "Modalverben stehen fast immer im Präteritum: **musste** (ohne Umlaut)."
+      },
+      {
+        "t": "mc",
+        "f": "Sie hat zwei Jahre in Berlin ___.",
+        "o": [
+          "gestudiert",
+          "studiert",
+          "gestudieren"
+        ],
+        "a": 1,
+        "w": "Verben auf *-ieren* bekommen **kein ge-**: **studiert**."
+      },
+      {
+        "t": "mc",
+        "f": "Wir ___ letzten Sommer in Italien ___.",
+        "o": [
+          "haben / geblieben",
+          "sind / geblieben",
+          "sind / gebleibt"
+        ],
+        "a": 1,
+        "w": "*bleiben* gehört zu den drei Sonderfällen mit **sein**: *ist geblieben*."
+      },
+      {
+        "t": "luecke",
+        "f": "Gestern ___ ich meine Großeltern besucht. (haben oder sein?)",
+        "a": [
+          "habe"
+        ],
+        "w": "*besuchen* ist keine Bewegung von A nach B → **haben**."
+      },
+      {
+        "t": "mc",
+        "f": "Welche Form passt in eine informelle Mail an eine Freundin?",
+        "o": [
+          "Ich kaufte gestern ein neues Fahrrad.",
+          "Ich habe gestern ein neues Fahrrad gekauft."
+        ],
+        "a": 1,
+        "w": "Informell → **Perfekt**. *kaufte* klingt literarisch."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Perfektsatz:",
+        "chips": [
+          "wir",
+          "sind",
+          "im Sommer",
+          "nach Italien",
+          "gefahren"
+        ],
+        "a": "wir sind im sommer nach italien gefahren",
+        "w": "*fahren* = Bewegung → **sein**; Partizip II ans Ende."
+      }
+    ]
+  },
+  {
+    "id": "plusquamperfekt",
+    "tier": 2,
+    "n": "12",
+    "titel": "Plusquamperfekt",
+    "unter": "nachdem — was war zuerst?",
+    "kern": "Die Vorvergangenheit. Du brauchst sie im Grunde für ein einziges Wort: nachdem.",
+    "bloecke": [
+      {
+        "t": "regel",
+        "h": "Bildung",
+        "punkte": [
+          "**hatte / war + Partizip II** — also Perfekt, aber mit *hatte* statt *habe*.",
+          "_Ich **hatte** schon **gegessen**._ / _Er **war** schon **gegangen**._",
+          "Welches Hilfsverb? **Genau dasselbe wie im Perfekt.** Wer *ist gefahren* sagt, sagt *war gefahren*."
+        ]
+      },
+      {
+        "t": "tabelle",
+        "h": "Die Zeitenfolge",
+        "kopf": [
+          "Konjunktion",
+          "Nebensatz",
+          "Hauptsatz"
+        ],
+        "zeilen": [
+          [
+            "nachdem",
+            "Plusquamperfekt (früher)",
+            "Präteritum / Perfekt (später)"
+          ],
+          [
+            "bevor",
+            "Präteritum / Perfekt (später)",
+            "Präteritum / Perfekt (früher)"
+          ]
+        ],
+        "hinweis": "Nur bei nachdem verschieben sich die Zeiten. Bei bevor bleiben beide Teile in derselben Zeit."
+      },
+      {
+        "t": "bsp",
+        "h": "Dieselbe Reihenfolge, zwei Formulierungen",
+        "paare": [
+          [
+            "**Nachdem** ich gefrühstückt **hatte**, **fuhr** ich zur Arbeit.",
+            "erst frühstücken, dann fahren"
+          ],
+          [
+            "**Bevor** ich zur Arbeit **fuhr**, **frühstückte** ich.",
+            "dieselbe Reihenfolge, beide im Präteritum"
+          ],
+          [
+            "**Nachdem** er angekommen **war**, **rief** er seine Mutter **an**.",
+            "*ankommen* → Bewegung → *war*"
+          ]
+        ]
+      }
+    ],
+    "en": "Low-frequency in speaking, but examiners notice it. One correct nachdem-sentence in Schreiben is worth having ready.",
+    "fallen": [
+      "Nicht umdrehen: das **frühere** Ereignis steht im **Plusquamperfekt**, das spätere im Präteritum.",
+      "Im Nebensatz steht *hatte / war* **ganz am Ende**: _..., nachdem ich gegessen **hatte**._"
+    ],
+    "pruefung": "Erscheint in Lesen (Erzähltexte) und lohnt sich in Schreiben Aufgabe 1, wenn du einen Ablauf schilderst.",
+    "ue": [
+      {
+        "t": "luecke",
+        "f": "Nachdem ich die Prüfung bestanden ___, feierte ich mit Freunden.",
+        "a": [
+          "hatte"
+        ],
+        "w": "*nachdem* → Plusquamperfekt: **hatte** + Partizip II, ganz am Ende."
+      },
+      {
+        "t": "mc",
+        "f": "Nachdem er nach Hause ___, rief er seine Mutter an.",
+        "o": [
+          "gekommen war",
+          "kam",
+          "ist gekommen"
+        ],
+        "a": 0,
+        "w": "*kommen* = Bewegung → Plusquamperfekt mit **war**."
+      },
+      {
+        "t": "luecke",
+        "f": "Wir gingen erst essen, nachdem der Film zu Ende ___ (sein: Plusquamperfekt).",
+        "a": [
+          "gewesen war"
+        ],
+        "w": "Plusquamperfekt von *sein*: **war gewesen** → im Nebensatz *gewesen war*."
+      },
+      {
+        "t": "mc",
+        "f": "Welcher Satz ist korrekt?",
+        "o": [
+          "Nachdem ich aufgestanden bin, hatte ich geduscht.",
+          "Nachdem ich aufgestanden war, duschte ich."
+        ],
+        "a": 1,
+        "w": "Das **frühere** Ereignis (aufstehen) steht im Plusquamperfekt, das spätere im Präteritum."
+      },
+      {
+        "t": "mc",
+        "f": "___ ich das Formular abgeschickt hatte, bekam ich sofort eine Antwort.",
+        "o": [
+          "Bevor",
+          "Nachdem",
+          "Während"
+        ],
+        "a": 1,
+        "w": "Plusquamperfekt im Nebensatz → das signalisiert **nachdem**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Nebensatz:",
+        "chips": [
+          "nachdem",
+          "sie",
+          "den Vertrag",
+          "unterschrieben",
+          "hatte"
+        ],
+        "a": "nachdem sie den vertrag unterschrieben hatte",
+        "w": "Partizip II + *hatte* am Ende."
+      }
+    ]
+  },
+  {
+    "id": "modalverben",
+    "tier": 2,
+    "n": "13",
+    "titel": "Modalverben",
+    "unter": "können, müssen, dürfen, sollen, wollen, mögen",
+    "kern": "Sechs Verben, die die Haltung des Sprechers tragen. Ohne sie klingt jeder Satz wie ein Befehl.",
+    "bloecke": [
+      {
+        "t": "tabelle",
+        "h": "Bedeutung",
+        "kopf": [
+          "Verb",
+          "Bedeutung",
+          "Beispiel"
+        ],
+        "zeilen": [
+          [
+            "können",
+            "Fähigkeit, Möglichkeit",
+            "Ich kann Deutsch sprechen."
+          ],
+          [
+            "müssen",
+            "Notwendigkeit, Pflicht",
+            "Ich muss morgen arbeiten."
+          ],
+          [
+            "dürfen",
+            "Erlaubnis",
+            "Hier darf man nicht rauchen."
+          ],
+          [
+            "sollen",
+            "Auftrag von außen, Rat",
+            "Der Arzt sagt, ich soll mehr schlafen."
+          ],
+          [
+            "wollen",
+            "eigener Wille",
+            "Ich will nach Berlin ziehen."
+          ],
+          [
+            "möchten",
+            "höflicher Wunsch",
+            "Ich möchte einen Kaffee, bitte."
+          ],
+          [
+            "mögen",
+            "gern haben",
+            "Ich mag klassische Musik."
+          ]
+        ]
+      },
+      {
+        "t": "tabelle",
+        "h": "Präsens — die unregelmäßigen Singularformen",
+        "kopf": [
+          "",
+          "können",
+          "müssen",
+          "dürfen",
+          "sollen",
+          "wollen",
+          "möchten"
+        ],
+        "zeilen": [
+          [
+            "ich",
+            "kann",
+            "muss",
+            "darf",
+            "soll",
+            "will",
+            "möchte"
+          ],
+          [
+            "du",
+            "kannst",
+            "musst",
+            "darfst",
+            "sollst",
+            "willst",
+            "möchtest"
+          ],
+          [
+            "er/sie/es",
+            "kann",
+            "muss",
+            "darf",
+            "soll",
+            "will",
+            "möchte"
+          ],
+          [
+            "wir",
+            "können",
+            "müssen",
+            "dürfen",
+            "sollen",
+            "wollen",
+            "möchten"
+          ],
+          [
+            "ihr",
+            "könnt",
+            "müsst",
+            "dürft",
+            "sollt",
+            "wollt",
+            "möchtet"
+          ],
+          [
+            "sie/Sie",
+            "können",
+            "müssen",
+            "dürfen",
+            "sollen",
+            "wollen",
+            "möchten"
+          ]
+        ],
+        "hinweis": "ich und er/sie/es sind identisch und haben keine Endung. Der Vokal ändert sich im Singular (außer bei sollen)."
+      },
+      {
+        "t": "tabelle",
+        "h": "Präteritum — Umlaut fällt weg",
+        "kopf": [
+          "Präsens",
+          "Präteritum"
+        ],
+        "zeilen": [
+          [
+            "ich kann",
+            "ich konnte"
+          ],
+          [
+            "ich muss",
+            "ich musste"
+          ],
+          [
+            "ich darf",
+            "ich durfte"
+          ],
+          [
+            "ich soll",
+            "ich sollte"
+          ],
+          [
+            "ich will",
+            "ich wollte"
+          ],
+          [
+            "ich mag",
+            "ich mochte"
+          ]
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "Verneinung — der wichtigste Unterschied",
+        "punkte": [
+          "**nicht müssen** = es ist **nicht nötig**. _Du **musst nicht** kommen._ (aber du darfst)",
+          "**nicht dürfen** = es ist **verboten**. _Du **darfst nicht** kommen._ (Verbot!)",
+          "Diese zwei zu verwechseln ändert die Bedeutung komplett — und das wird in Hören gern geprüft."
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "Perfekt mit Modalverb",
+        "punkte": [
+          "**Doppelter Infinitiv:** _Ich **habe** arbeiten **müssen**._ — nicht *gemusst*.",
+          "Im Alltag benutzt man aber lieber das **Präteritum**: _Ich **musste** arbeiten._ Das ist immer sicher.",
+          "Ohne zweites Verb geht das Partizip: _Ich **habe** es nicht **gekonnt**._"
+        ]
+      }
+    ],
+    "en": "The müssen/dürfen negation trap is real and it's tested. 'Du musst nicht' means you don't have to; 'du darfst nicht' means you're forbidden.",
+    "fallen": [
+      "Nach Modalverben steht der **reine Infinitiv** — nie *zu*. _Ich muss **arbeiten**._",
+      "**möchten** ist höflicher als **wollen**. In der Prüfung (Restaurant, Amt, Bewerbung) immer *möchten*.",
+      "**sollen** ist keine eigene Meinung — es überbringt den Wunsch eines anderen."
+    ],
+    "pruefung": "Hören Teil 1 (Ansagen, Regeln) prüft *dürfen* vs. *müssen* systematisch. Sprechen: höfliche Formulierungen brauchen *könnte* und *möchte*.",
+    "ue": [
+      {
+        "t": "mc",
+        "f": "Hier ___ man nicht rauchen — es ist verboten.",
+        "o": [
+          "muss",
+          "darf",
+          "soll"
+        ],
+        "a": 1,
+        "w": "Verbot → **darf nicht**."
+      },
+      {
+        "t": "mc",
+        "f": "Du ___ nicht kommen, wenn du keine Zeit hast. Es ist kein Problem.",
+        "o": [
+          "darfst",
+          "musst",
+          "kannst"
+        ],
+        "a": 1,
+        "w": "„Es ist nicht nötig“ → **musst nicht**. *darfst nicht* wäre ein Verbot."
+      },
+      {
+        "t": "luecke",
+        "f": "Der Arzt sagt, ich ___ mehr Sport machen. (Rat von außen)",
+        "a": [
+          "soll"
+        ],
+        "w": "Ein Auftrag oder Rat von einer anderen Person → **sollen**."
+      },
+      {
+        "t": "luecke",
+        "f": "Ich ___ (möchten) bitte ein Glas Wasser.",
+        "a": [
+          "möchte"
+        ],
+        "w": "Höflicher Wunsch → **möchte**."
+      },
+      {
+        "t": "mc",
+        "f": "Gestern ___ ich leider länger arbeiten.",
+        "o": [
+          "habe gemusst",
+          "musste",
+          "muss"
+        ],
+        "a": 1,
+        "w": "Im Alltag steht das Modalverb in der Vergangenheit im **Präteritum**: *musste*."
+      },
+      {
+        "t": "mc",
+        "f": "Ich ___ die ganze Nacht arbeiten ___.",
+        "o": [
+          "habe / gemusst",
+          "habe / müssen",
+          "bin / müssen"
+        ],
+        "a": 1,
+        "w": "Perfekt mit Modalverb → **doppelter Infinitiv**: *habe arbeiten müssen*."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Satz:",
+        "chips": [
+          "ich",
+          "kann",
+          "leider",
+          "nicht",
+          "zur Party",
+          "kommen"
+        ],
+        "a": "ich kann leider nicht zur party kommen",
+        "w": "Modalverb auf Position 2, Infinitiv ganz ans Ende."
+      }
+    ]
+  },
+  {
+    "id": "verbpraep",
+    "tier": 2,
+    "n": "14",
+    "titel": "Verben mit Präposition",
+    "unter": "darauf, worauf, auf wen",
+    "kern": "Feste Paare, die man auswendig lernt. Und dann drei Regeln für da-, wo- und die Personenform.",
+    "bloecke": [
+      {
+        "t": "liste",
+        "h": "Die B1-Liste — Verb + Präposition (+ Kasus)",
+        "items": [
+          [
+            "sich freuen **auf** (Akk)",
+            "Zukunft: Ich freue mich auf den Urlaub."
+          ],
+          [
+            "sich freuen **über** (Akk)",
+            "Jetzt/Vergangenheit: Ich freue mich über dein Geschenk."
+          ],
+          [
+            "warten **auf** (Akk)",
+            "Ich warte auf den Bus."
+          ],
+          [
+            "achten **auf** (Akk)",
+            "Achte auf deine Gesundheit."
+          ],
+          [
+            "sich vorbereiten **auf** (Akk)",
+            "Ich bereite mich auf die Prüfung vor."
+          ],
+          [
+            "denken **an** (Akk)",
+            "Ich denke oft an dich."
+          ],
+          [
+            "sich erinnern **an** (Akk)",
+            "Erinnerst du dich an den Sommer?"
+          ],
+          [
+            "sich gewöhnen **an** (Akk)",
+            "Ich habe mich an das Wetter gewöhnt."
+          ],
+          [
+            "teilnehmen **an** (Dat)",
+            "Sie nimmt an dem Kurs teil."
+          ],
+          [
+            "arbeiten **an** (Dat)",
+            "Wir arbeiten an einem Projekt."
+          ],
+          [
+            "sich interessieren **für** (Akk)",
+            "Ich interessiere mich für Politik."
+          ],
+          [
+            "sich entscheiden **für** (Akk)",
+            "Wir haben uns für die Wohnung entschieden."
+          ],
+          [
+            "sich bedanken **für** (Akk)",
+            "Ich bedanke mich für Ihre Hilfe."
+          ],
+          [
+            "sich ärgern **über** (Akk)",
+            "Ich ärgere mich über den Lärm."
+          ],
+          [
+            "sich beschweren **über** (Akk)",
+            "Er beschwert sich über die Nachbarn."
+          ],
+          [
+            "sprechen / reden **über** (Akk)",
+            "Wir sprechen über das Problem."
+          ],
+          [
+            "nachdenken **über** (Akk)",
+            "Ich denke über einen Umzug nach."
+          ],
+          [
+            "sich kümmern **um** (Akk)",
+            "Sie kümmert sich um die Kinder."
+          ],
+          [
+            "sich bewerben **um** (Akk) / **bei** (Dat)",
+            "Ich bewerbe mich um die Stelle bei einer Firma."
+          ],
+          [
+            "bitten **um** (Akk)",
+            "Ich bitte Sie um Verständnis."
+          ],
+          [
+            "abhängen **von** (Dat)",
+            "Das hängt vom Wetter ab."
+          ],
+          [
+            "träumen **von** (Dat)",
+            "Ich träume von einem Haus."
+          ],
+          [
+            "gehören **zu** (Dat)",
+            "Das gehört zu meinen Aufgaben."
+          ],
+          [
+            "einladen **zu** (Dat)",
+            "Ich lade dich zu meiner Party ein."
+          ],
+          [
+            "Angst haben **vor** (Dat)",
+            "Ich habe Angst vor Spinnen."
+          ],
+          [
+            "sich treffen **mit** (Dat)",
+            "Ich treffe mich mit Freunden."
+          ],
+          [
+            "sich streiten **mit** (Dat)",
+            "Er streitet sich mit seinem Bruder."
+          ],
+          [
+            "helfen **bei** (Dat)",
+            "Kannst du mir beim Umzug helfen?"
+          ]
+        ]
+      },
+      {
+        "t": "tabelle",
+        "h": "Sache oder Person? Drei Formen",
+        "kopf": [
+          "",
+          "Sache",
+          "Person"
+        ],
+        "zeilen": [
+          [
+            "Aussage",
+            "Ich warte **darauf**.",
+            "Ich warte **auf ihn**."
+          ],
+          [
+            "Frage",
+            "**Worauf** wartest du?",
+            "**Auf wen** wartest du?"
+          ],
+          [
+            "mit Nebensatz",
+            "Ich freue mich **darauf**, dass du kommst.",
+            "—"
+          ]
+        ],
+        "hinweis": "Bei Vokalanfang schiebt sich ein r ein: da**r**auf, da**r**an, da**r**über, wo**r**auf, wo**r**über."
+      },
+      {
+        "t": "regel",
+        "h": "Das Präpositionaladverb als Brücke",
+        "punkte": [
+          "Folgt ein **Nebensatz** oder ein **Infinitivsatz**, kündigt **da(r)-** ihn an.",
+          "_Ich freue mich **darauf**, **dich zu sehen**._",
+          "_Ich denke **daran**, **dass ich morgen früh raus muss**._",
+          "_Es hängt **davon** ab, **ob es regnet**._"
+        ]
+      }
+    ],
+    "en": "There is no logic here — auf/an/über are not translatable one-to-one. This is a memorisation list, and the da-/wo- forms are the mechanics you bolt on top.",
+    "fallen": [
+      "**sich freuen auf** = Vorfreude (Zukunft). **sich freuen über** = Freude über etwas, das schon da ist.",
+      "**teilnehmen an** und **arbeiten an** nehmen **Dativ**, obwohl *an* auch Akkusativ kann. Bei festen Verben ist der Kasus fix.",
+      "Für Personen niemals *darauf/daran* — dort steht **Präposition + Pronomen**: _Ich denke **an sie**._"
+    ],
+    "pruefung": "Hören Teil 2 und 3 sind voll davon. In Schreiben braucht die formelle Mail *Ich bedanke mich für …*, *Ich bitte Sie um …*, *Ich würde mich freuen über …*",
+    "ue": [
+      {
+        "t": "luecke",
+        "f": "Ich warte schon seit einer Stunde ___ den Bus.",
+        "a": [
+          "auf"
+        ],
+        "w": "*warten* **auf** + Akkusativ."
+      },
+      {
+        "t": "mc",
+        "f": "Interessierst du dich ___ Politik?",
+        "o": [
+          "an",
+          "für",
+          "über"
+        ],
+        "a": 1,
+        "w": "*sich interessieren* **für** + Akkusativ."
+      },
+      {
+        "t": "mc",
+        "f": "— Ich fahre morgen in den Urlaub! — Schön, ich freue mich ___ für dich!",
+        "o": [
+          "darauf",
+          "darüber",
+          "davon"
+        ],
+        "a": 1,
+        "w": "Freude über etwas, das jetzt schon der Fall ist → **darüber**."
+      },
+      {
+        "t": "luecke",
+        "f": "___ denkst du gerade? (Frage nach einer Sache)",
+        "a": [
+          "woran"
+        ],
+        "w": "*denken an* + Sache → **woran**. Bei einer Person: *An wen denkst du?*"
+      },
+      {
+        "t": "luecke",
+        "f": "Der Kurs beginnt bald. Ich freue mich schon sehr ___. (Sache, Zukunft)",
+        "a": [
+          "darauf"
+        ],
+        "w": "*sich freuen auf* + Sache → **darauf**."
+      },
+      {
+        "t": "mc",
+        "f": "___ hast du dich beworben? (nach der Firma gefragt)",
+        "o": [
+          "Wobei",
+          "Bei wem",
+          "Worauf"
+        ],
+        "a": 1,
+        "w": "Nach einer Person oder Institution → Präposition + Fragewort: **Bei wem**."
+      },
+      {
+        "t": "mc",
+        "f": "Ob wir grillen, hängt ___ Wetter ab.",
+        "o": [
+          "von dem",
+          "vom",
+          "über das"
+        ],
+        "a": 1,
+        "w": "*abhängen von* + Dativ → **vom Wetter**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Satz mit da-Brücke:",
+        "chips": [
+          "ich",
+          "freue mich",
+          "darauf,",
+          "dich",
+          "zu sehen"
+        ],
+        "a": "ich freue mich darauf, dich zu sehen",
+        "w": "*darauf* kündigt den Infinitivsatz an."
+      }
+    ]
+  },
+  {
+    "id": "reflexiv",
+    "tier": 2,
+    "n": "15",
+    "titel": "Reflexive Verben",
+    "unter": "mich oder mir?",
+    "kern": "Nur ich und du unterscheiden Akkusativ und Dativ. Alles andere ist identisch — es ist ein Zwei-Formen-Problem, keine Tabelle.",
+    "bloecke": [
+      {
+        "t": "tabelle",
+        "h": "Reflexivpronomen",
+        "kopf": [
+          "",
+          "Akkusativ",
+          "Dativ"
+        ],
+        "zeilen": [
+          [
+            "ich",
+            "mich",
+            "mir"
+          ],
+          [
+            "du",
+            "dich",
+            "dir"
+          ],
+          [
+            "er/sie/es",
+            "sich",
+            "sich"
+          ],
+          [
+            "wir",
+            "uns",
+            "uns"
+          ],
+          [
+            "ihr",
+            "euch",
+            "euch"
+          ],
+          [
+            "sie/Sie",
+            "sich",
+            "sich"
+          ]
+        ],
+        "hinweis": "Nur zwei Zeilen unterscheiden sich. Wenn du mich/mir und dich/dir beherrschst, beherrschst du die ganze Tabelle."
+      },
+      {
+        "t": "regel",
+        "h": "Die Entscheidungsregel",
+        "punkte": [
+          "Es gibt nur **einen Akkusativ pro Satz**.",
+          "**Kein weiteres Objekt** → Reflexivpronomen im **Akkusativ**. _Ich wasche **mich**._",
+          "**Ein Akkusativobjekt kommt dazu** → Reflexivpronomen rutscht in den **Dativ**. _Ich wasche **mir die Hände**._"
+        ]
+      },
+      {
+        "t": "liste",
+        "h": "Häufige reflexive Verben (Akkusativ)",
+        "items": [
+          [
+            "sich freuen",
+            "Ich freue mich sehr."
+          ],
+          [
+            "sich beeilen",
+            "Beeil dich!"
+          ],
+          [
+            "sich erinnern an",
+            "Ich erinnere mich an ihn."
+          ],
+          [
+            "sich entscheiden für",
+            "Wir haben uns entschieden."
+          ],
+          [
+            "sich bewerben bei",
+            "Ich bewerbe mich bei einer Firma."
+          ],
+          [
+            "sich ärgern über",
+            "Er ärgert sich über den Lärm."
+          ],
+          [
+            "sich fühlen",
+            "Ich fühle mich nicht gut."
+          ],
+          [
+            "sich treffen mit",
+            "Wir treffen uns um acht."
+          ],
+          [
+            "sich setzen",
+            "Setzen Sie sich bitte."
+          ],
+          [
+            "sich interessieren für",
+            "Sie interessiert sich für Kunst."
+          ],
+          [
+            "sich vorbereiten auf",
+            "Ich bereite mich auf die Prüfung vor."
+          ],
+          [
+            "sich kümmern um",
+            "Er kümmert sich um alles."
+          ],
+          [
+            "sich verspäten",
+            "Der Zug hat sich verspätet."
+          ],
+          [
+            "sich unterhalten",
+            "Wir haben uns lange unterhalten."
+          ]
+        ]
+      },
+      {
+        "t": "liste",
+        "h": "Immer Dativ",
+        "items": [
+          [
+            "sich etwas vorstellen",
+            "Ich kann **mir** das nicht vorstellen."
+          ],
+          [
+            "sich etwas überlegen",
+            "Ich überlege **mir** das noch."
+          ],
+          [
+            "sich etwas ansehen",
+            "Sieh **dir** das mal an!"
+          ],
+          [
+            "sich etwas merken",
+            "Ich kann **mir** keine Namen merken."
+          ],
+          [
+            "sich etwas wünschen",
+            "Was wünschst du **dir**?"
+          ],
+          [
+            "sich die Zähne putzen",
+            "Ich putze **mir** die Zähne."
+          ],
+          [
+            "sich Sorgen machen",
+            "Mach **dir** keine Sorgen."
+          ],
+          [
+            "sich wehtun",
+            "Ich habe **mir** wehgetan."
+          ]
+        ]
+      }
+    ],
+    "en": "The mich/mir decision is easier than it looks: is there already an accusative object in the sentence? If yes, you go dative.",
+    "fallen": [
+      "*sich etwas vorstellen* (= imagine) ist **Dativ**: _Ich kann **mir** das vorstellen._ Aber *sich vorstellen* (= introduce oneself) ist **Akkusativ**: _Darf ich **mich** vorstellen?_",
+      "Im Nebensatz und bei Inversion rutscht das Reflexivpronomen nach vorne: _Gestern habe ich **mich** verspätet._"
+    ],
+    "pruefung": "Sprechen Teil 2 (Präsentation) lebt von *ich interessiere mich für*, *ich fühle mich*, *ich erinnere mich an*.",
+    "ue": [
+      {
+        "t": "luecke",
+        "f": "Ich muss ___ beeilen, sonst verpasse ich den Zug.",
+        "a": [
+          "mich"
+        ],
+        "w": "*sich beeilen* — kein weiteres Objekt → Akkusativ: **mich**."
+      },
+      {
+        "t": "luecke",
+        "f": "Nach dem Essen putze ich ___ immer die Zähne.",
+        "a": [
+          "mir"
+        ],
+        "w": "*die Zähne* ist schon Akkusativ → Reflexivpronomen in den Dativ: **mir**."
+      },
+      {
+        "t": "mc",
+        "f": "Kannst du ___ vorstellen, im Ausland zu arbeiten?",
+        "o": [
+          "dich",
+          "dir",
+          "du"
+        ],
+        "a": 1,
+        "w": "*sich etwas vorstellen* (= imagine) → Dativ: **dir**."
+      },
+      {
+        "t": "mc",
+        "f": "Darf ich ___ kurz vorstellen? Mein Name ist Anna.",
+        "o": [
+          "mich",
+          "mir",
+          "meiner"
+        ],
+        "a": 0,
+        "w": "*sich vorstellen* (= introduce oneself) → Akkusativ: **mich**. Dasselbe Verb, andere Bedeutung, anderer Kasus."
+      },
+      {
+        "t": "mc",
+        "f": "Erinnerst du ___ noch an unseren ersten Urlaub?",
+        "o": [
+          "dich",
+          "dir",
+          "sich"
+        ],
+        "a": 0,
+        "w": "*sich erinnern an* + Akkusativ → **dich**."
+      },
+      {
+        "t": "luecke",
+        "f": "Wir haben ___ für die günstigere Wohnung entschieden.",
+        "a": [
+          "uns"
+        ],
+        "w": "*sich entscheiden für* → **uns** (im Plural sowieso identisch)."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Satz:",
+        "chips": [
+          "ich",
+          "habe",
+          "mich",
+          "bei einer Firma",
+          "in München",
+          "beworben"
+        ],
+        "a": "ich habe mich bei einer firma in münchen beworben",
+        "w": "*sich bewerben bei* + Dativ; das Reflexivpronomen steht im Akkusativ."
+      }
+    ]
+  },
+  {
+    "id": "finalsaetze",
+    "tier": 3,
+    "n": "16",
+    "titel": "um … zu / damit",
+    "unter": "Wozu? Mit welchem Ziel?",
+    "kern": "Eine einzige Frage entscheidet: Ist das Subjekt in beiden Teilen dasselbe?",
+    "bloecke": [
+      {
+        "t": "tabelle",
+        "h": "Die Entscheidung",
+        "kopf": [
+          "Subjekte",
+          "Form",
+          "Beispiel"
+        ],
+        "zeilen": [
+          [
+            "gleich",
+            "um … zu + Infinitiv",
+            "Ich lerne, **um** die Prüfung **zu bestehen**. (ich lerne, ich bestehe)"
+          ],
+          [
+            "verschieden",
+            "damit + Nebensatz",
+            "Ich erkläre es langsam, **damit** alle mich **verstehen**. (ich erkläre, alle verstehen)"
+          ],
+          [
+            "gleich (auch möglich)",
+            "damit",
+            "Ich lerne, **damit** ich die Prüfung bestehe. (geht, klingt aber schwerfälliger)"
+          ]
+        ],
+        "hinweis": "damit geht immer. um … zu nur bei gleichem Subjekt. Im Zweifel also damit — aber um … zu klingt besser."
+      },
+      {
+        "t": "regel",
+        "h": "Wortstellung",
+        "punkte": [
+          "**um … zu:** *um* am Anfang, *zu* + Infinitiv **ganz am Ende**. _Ich spare Geld, **um** ein Auto **zu kaufen**._",
+          "Trennbare Verben: *zu* rutscht **in die Mitte**. _..., um früher **anzufangen**._",
+          "**damit:** ganz normaler Nebensatz, konjugiertes Verb ans Ende."
+        ]
+      },
+      {
+        "t": "liste",
+        "h": "Verwandte Konstruktionen",
+        "items": [
+          [
+            "**ohne … zu** (= und nicht)",
+            "Er ging weg, **ohne** sich **zu verabschieden**."
+          ],
+          [
+            "**anstatt … zu** (= statt)",
+            "**Anstatt zu lernen**, hat er ferngesehen."
+          ],
+          [
+            "**zu + Infinitiv nach Adjektiv**",
+            "Es ist wichtig, pünktlich **zu sein**."
+          ]
+        ]
+      }
+    ],
+    "en": "Same subject → um…zu. Different subjects → damit. That's the whole rule, and it's tested exactly that way.",
+    "fallen": [
+      "Bei **verschiedenen Subjekten** ist *um … zu* schlicht falsch. _Ich rufe an, **damit** du Bescheid weißt._ — nicht *um du Bescheid zu wissen*.",
+      "Nach *um* steht **kein** Subjekt. Das Subjekt ist automatisch dasselbe wie im Hauptsatz."
+    ],
+    "pruefung": "Schreiben: begründet, warum du etwas willst. Sprechen Teil 1: *Wir sollten früher losfahren, um pünktlich zu sein.*",
+    "ue": [
+      {
+        "t": "mc",
+        "f": "Ich spare Geld, ___ eine Reise nach Japan zu machen.",
+        "o": [
+          "damit",
+          "um",
+          "dass"
+        ],
+        "a": 1,
+        "w": "Gleiches Subjekt (ich spare / ich mache) → **um … zu**."
+      },
+      {
+        "t": "mc",
+        "f": "Ich schreibe alles auf, ___ mein Kollege es später nachlesen kann.",
+        "o": [
+          "um",
+          "damit",
+          "weil"
+        ],
+        "a": 1,
+        "w": "Verschiedene Subjekte (ich / mein Kollege) → **damit**."
+      },
+      {
+        "t": "luecke",
+        "f": "Wir treffen uns um acht, um rechtzeitig ___ (anfangen).",
+        "a": [
+          "anzufangen"
+        ],
+        "w": "Trennbares Verb: *zu* wandert in die Mitte → **anzufangen**."
+      },
+      {
+        "t": "luecke",
+        "f": "Er verließ das Haus, ohne sich ___ (verabschieden).",
+        "a": [
+          "zu verabschieden"
+        ],
+        "w": "*ohne … zu* + Infinitiv am Ende."
+      },
+      {
+        "t": "mc",
+        "f": "Welcher Satz ist korrekt?",
+        "o": [
+          "Ich rufe an, um du mir hilfst.",
+          "Ich rufe an, damit du mir hilfst.",
+          "Ich rufe an, um mir zu helfen."
+        ],
+        "a": 1,
+        "w": "Verschiedene Subjekte (ich / du) → nur **damit** ist möglich."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Finalsatz:",
+        "chips": [
+          "um",
+          "gesünder",
+          "zu",
+          "leben"
+        ],
+        "a": "um gesünder zu leben",
+        "w": "*zu* direkt vor dem Infinitiv am Ende."
+      }
+    ]
+  },
+  {
+    "id": "infinitivzu",
+    "tier": 3,
+    "n": "17",
+    "titel": "Infinitiv mit zu",
+    "unter": "Ich habe vor, … zu …",
+    "kern": "Nach bestimmten Verben und Ausdrücken. Und ganz sicher nicht nach Modalverben.",
+    "bloecke": [
+      {
+        "t": "liste",
+        "h": "Verben, die zu + Infinitiv verlangen",
+        "items": [
+          [
+            "versuchen",
+            "Ich versuche, früher aufzustehen."
+          ],
+          [
+            "vergessen",
+            "Ich habe vergessen, die Rechnung zu bezahlen."
+          ],
+          [
+            "anfangen / beginnen",
+            "Er fängt an, Deutsch zu lernen."
+          ],
+          [
+            "aufhören",
+            "Sie hat aufgehört zu rauchen."
+          ],
+          [
+            "hoffen",
+            "Ich hoffe, dich bald zu sehen."
+          ],
+          [
+            "vorhaben",
+            "Ich habe vor, nach Berlin zu ziehen."
+          ],
+          [
+            "beschließen",
+            "Wir haben beschlossen umzuziehen."
+          ],
+          [
+            "sich freuen",
+            "Ich freue mich, Sie kennenzulernen."
+          ],
+          [
+            "planen",
+            "Sie plant, ein Jahr im Ausland zu leben."
+          ],
+          [
+            "empfehlen",
+            "Ich empfehle dir, früher zu buchen."
+          ],
+          [
+            "erlauben / verbieten",
+            "Er erlaubt mir nicht, länger zu bleiben."
+          ],
+          [
+            "bitten",
+            "Ich bitte Sie, das Formular auszufüllen."
+          ]
+        ]
+      },
+      {
+        "t": "liste",
+        "h": "Ausdrücke mit zu + Infinitiv",
+        "items": [
+          [
+            "Lust haben",
+            "Hast du Lust, ins Kino zu gehen?"
+          ],
+          [
+            "Zeit haben",
+            "Ich habe keine Zeit, das zu machen."
+          ],
+          [
+            "Angst haben",
+            "Sie hat Angst, allein zu fliegen."
+          ],
+          [
+            "Es ist wichtig / schwer / leicht / möglich",
+            "Es ist wichtig, jeden Tag zu üben."
+          ],
+          [
+            "Es macht Spaß",
+            "Es macht Spaß, mit dir zu reden."
+          ]
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "Kein zu!",
+        "punkte": [
+          "**Modalverben:** _Ich muss **arbeiten**._ — nie *zu arbeiten*.",
+          "**sehen, hören, lassen, gehen, bleiben, fahren:** _Ich höre die Kinder **spielen**._ / _Ich gehe **einkaufen**._ / _Lass mich **helfen**._",
+          "**werden** (Futur): _Ich werde **kommen**._"
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "Trennbare Verben",
+        "punkte": [
+          "*zu* schiebt sich **zwischen Präfix und Stamm** und alles wird zusammengeschrieben.",
+          "einkaufen → **einzukaufen** · anrufen → **anzurufen** · mitkommen → **mitzukommen** · umziehen → **umzuziehen** · aufhören → **aufzuhören**"
+        ]
+      }
+    ],
+    "en": "The tell of a B1 writer: 'Ich habe vor, …' and 'Ich versuche, …' instead of 'Ich will' on repeat.",
+    "fallen": [
+      "Nach Modalverben **niemals** *zu*. Das ist der häufigste Fehler bei dieser Struktur.",
+      "Bei trennbaren Verben steht *zu* **in der Mitte**, nicht davor: *anzurufen*, nicht *zu anrufen*."
+    ],
+    "pruefung": "Schreiben Aufgabe 2 (Forumsbeitrag): *Ich finde es wichtig, dass …* / *Es ist schwer, … zu …* sind Standardbausteine.",
+    "ue": [
+      {
+        "t": "luecke",
+        "f": "Ich habe vor, nächstes Jahr nach Berlin ___ (umziehen).",
+        "a": [
+          "umzuziehen"
+        ],
+        "w": "Trennbares Verb: *zu* in die Mitte → **umzuziehen**."
+      },
+      {
+        "t": "mc",
+        "f": "Ich kann heute leider nicht ___.",
+        "o": [
+          "zu kommen",
+          "kommen",
+          "kommen zu"
+        ],
+        "a": 1,
+        "w": "Nach Modalverben steht der **reine Infinitiv** — kein *zu*."
+      },
+      {
+        "t": "luecke",
+        "f": "Hast du Lust, am Wochenende ins Kino ___ (gehen)?",
+        "a": [
+          "zu gehen"
+        ],
+        "w": "*Lust haben* + **zu** + Infinitiv."
+      },
+      {
+        "t": "mc",
+        "f": "Es ist wichtig, jeden Tag ein bisschen ___.",
+        "o": [
+          "üben",
+          "zu üben",
+          "geübt"
+        ],
+        "a": 1,
+        "w": "*Es ist wichtig,* … + **zu** + Infinitiv."
+      },
+      {
+        "t": "mc",
+        "f": "Welcher Satz ist korrekt?",
+        "o": [
+          "Ich höre die Kinder zu spielen.",
+          "Ich höre die Kinder spielen."
+        ],
+        "a": 1,
+        "w": "Nach *hören, sehen, lassen* steht der reine Infinitiv ohne *zu*."
+      },
+      {
+        "t": "luecke",
+        "f": "Vergiss nicht, mich später ___ (anrufen)!",
+        "a": [
+          "anzurufen"
+        ],
+        "w": "*vergessen* + *zu*; trennbares Verb → **anzurufen**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Satz:",
+        "chips": [
+          "ich",
+          "versuche,",
+          "früher",
+          "einzuschlafen"
+        ],
+        "a": "ich versuche, früher einzuschlafen",
+        "w": "*versuchen* + Infinitiv mit *zu*; trennbares Verb → *zu* in der Mitte."
+      }
+    ]
+  },
+  {
+    "id": "komparativ",
+    "tier": 3,
+    "n": "18",
+    "titel": "Komparativ & Superlativ",
+    "unter": "als, wie, je … desto",
+    "kern": "Vergleich mit als. Gleichheit mit wie. Diese beiden zu vertauschen ist der häufigste Fehler überhaupt.",
+    "bloecke": [
+      {
+        "t": "tabelle",
+        "h": "Die drei Stufen",
+        "kopf": [
+          "Positiv",
+          "Komparativ",
+          "Superlativ"
+        ],
+        "zeilen": [
+          [
+            "schnell",
+            "schneller",
+            "am schnellsten"
+          ],
+          [
+            "billig",
+            "billiger",
+            "am billigsten"
+          ],
+          [
+            "alt",
+            "älter",
+            "am ältesten"
+          ],
+          [
+            "groß",
+            "größer",
+            "am größten"
+          ],
+          [
+            "jung",
+            "jünger",
+            "am jüngsten"
+          ],
+          [
+            "warm",
+            "wärmer",
+            "am wärmsten"
+          ],
+          [
+            "gut",
+            "besser",
+            "am besten"
+          ],
+          [
+            "viel",
+            "mehr",
+            "am meisten"
+          ],
+          [
+            "gern",
+            "lieber",
+            "am liebsten"
+          ],
+          [
+            "hoch",
+            "höher",
+            "am höchsten"
+          ],
+          [
+            "nah",
+            "näher",
+            "am nächsten"
+          ],
+          [
+            "teuer",
+            "teurer",
+            "am teuersten"
+          ],
+          [
+            "dunkel",
+            "dunkler",
+            "am dunkelsten"
+          ]
+        ],
+        "hinweis": "Kurze Adjektive bekommen oft einen Umlaut: alt, jung, groß, warm, kalt, lang, stark, kurz, hart, dumm. Die letzten fünf Zeilen sind unregelmäßig — auswendig lernen."
+      },
+      {
+        "t": "regel",
+        "h": "Vergleichswörter",
+        "punkte": [
+          "**Ungleich → als.** _Berlin ist **größer als** München._",
+          "**Gleich → so … wie.** _München ist **so teuer wie** Hamburg._",
+          "Verstärkung: _**viel** größer_, _**etwas** teurer_, _**genauso** teuer wie_, _**nicht so** teuer wie_."
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "Superlativ: zwei Formen",
+        "punkte": [
+          "**Nach dem Verb → am …sten:** _Sie läuft **am schnellsten**._",
+          "**Vor dem Nomen → der/die/das …ste** (mit Adjektivendung!): _der **schnellste** Läufer_, _die **beste** Lösung_, _mit dem **günstigsten** Angebot_.",
+          "Nach *-d, -t, -s, -ß, -z* schiebt sich ein **e** ein: alt → am **ältesten**, kurz → am **kürzesten**."
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "je … desto",
+        "punkte": [
+          "**je** + Komparativ + Nebensatz (Verb ans Ende), dann **desto** + Komparativ + Verb + Subjekt.",
+          "_**Je** mehr ich **übe**, **desto** sicherer **werde ich**._",
+          "_**Je** früher du **buchst**, **desto** billiger **wird** es._",
+          "*desto* kann auch durch *umso* ersetzt werden."
+        ]
+      }
+    ],
+    "en": "'größer wie' is wrong — even though you'll hear Germans say it. In the exam, comparison is always als.",
+    "fallen": [
+      "**als** für Unterschiede, **wie** für Gleichheit. Nie *„größer wie“*.",
+      "Vor einem Nomen braucht der Superlativ eine **Adjektivendung**: *die beste Lösung*, nicht *die am besten Lösung*.",
+      "*teuer* verliert das e: **teurer**, nicht *teuerer*."
+    ],
+    "pruefung": "Sprechen Teil 1, wenn ihr zwei Optionen vergleicht. Lesen Teil 3 (Anzeigen vergleichen). Schreiben Aufgabe 2 beim Abwägen.",
+    "ue": [
+      {
+        "t": "mc",
+        "f": "Der Zug ist ___ das Auto.",
+        "o": [
+          "schneller wie",
+          "schneller als",
+          "so schneller wie"
+        ],
+        "a": 1,
+        "w": "Unterschied → Komparativ + **als**."
+      },
+      {
+        "t": "luecke",
+        "f": "Meine neue Wohnung ist ___ (groß) als die alte.",
+        "a": [
+          "größer"
+        ],
+        "w": "*groß* bekommt einen Umlaut: **größer**."
+      },
+      {
+        "t": "luecke",
+        "f": "Von allen Sportarten schwimme ich ___ (gern, Superlativ).",
+        "a": [
+          "am liebsten"
+        ],
+        "w": "gern → lieber → **am liebsten** (unregelmäßig)."
+      },
+      {
+        "t": "mc",
+        "f": "Diese Lösung ist ___ als die andere.",
+        "o": [
+          "gut",
+          "besser",
+          "am besten"
+        ],
+        "a": 1,
+        "w": "Komparativ von *gut* ist **besser**."
+      },
+      {
+        "t": "mc",
+        "f": "Mein Bruder ist ___ ich.",
+        "o": [
+          "so alt wie",
+          "so alt als",
+          "älter wie"
+        ],
+        "a": 0,
+        "w": "Gleichheit → **so … wie**."
+      },
+      {
+        "t": "mc",
+        "f": "Das war die ___ Entscheidung meines Lebens.",
+        "o": [
+          "am besten",
+          "beste",
+          "bester"
+        ],
+        "a": 1,
+        "w": "Superlativ vor dem Nomen → **die beste** (mit Adjektivendung)."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den je-desto-Satz:",
+        "chips": [
+          "je",
+          "mehr",
+          "man",
+          "übt,",
+          "desto",
+          "leichter",
+          "wird",
+          "es"
+        ],
+        "a": "je mehr man übt, desto leichter wird es",
+        "w": "*je* + Nebensatz (Verb am Ende), *desto* + Komparativ + Verb + Subjekt."
+      }
+    ]
+  },
+  {
+    "id": "indirekterede",
+    "tier": 3,
+    "n": "19",
+    "titel": "Indirekte Rede",
+    "unter": "Konjunktiv I — erkennen reicht",
+    "kern": "Du musst ihn kaum produzieren. Aber in Zeitungstexten in Lesen steht er überall, und wer ihn nicht erkennt, missversteht den Text.",
+    "bloecke": [
+      {
+        "t": "tabelle",
+        "h": "Konjunktiv I — die Formen, die wirklich vorkommen",
+        "kopf": [
+          "Indikativ",
+          "Konjunktiv I",
+          "Beispiel"
+        ],
+        "zeilen": [
+          [
+            "er ist",
+            "er **sei**",
+            "Er sagte, er sei krank."
+          ],
+          [
+            "sie sind",
+            "sie **seien**",
+            "Sie sagten, sie seien zufrieden."
+          ],
+          [
+            "er hat",
+            "er **habe**",
+            "Der Minister sagte, er habe nichts gewusst."
+          ],
+          [
+            "er kann",
+            "er **könne**",
+            "Sie meinte, sie könne nicht kommen."
+          ],
+          [
+            "er muss",
+            "er **müsse**",
+            "Er sagte, er müsse arbeiten."
+          ],
+          [
+            "er wird",
+            "er **werde**",
+            "Sie sagte, sie werde später kommen."
+          ],
+          [
+            "er kommt",
+            "er **komme**",
+            "Er sagte, er komme morgen."
+          ]
+        ],
+        "hinweis": "Erkennungszeichen: die Endung -e in der 3. Person Singular (er komme, er habe) — dort, wo der Indikativ -t hätte (er kommt, er hat)."
+      },
+      {
+        "t": "regel",
+        "h": "Wenn Konjunktiv I nicht funktioniert",
+        "punkte": [
+          "Sieht Konjunktiv I **genauso aus wie der Indikativ** (typisch im Plural: *sie haben* → *sie haben*), weicht man auf **Konjunktiv II** aus.",
+          "_Sie sagten, sie **hätten** keine Zeit._ (statt *haben*)",
+          "Im gesprochenen Alltag benutzt man ohnehin fast immer **Indikativ** oder **Konjunktiv II**: _Er sagt, dass er krank **ist**._"
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "Was du wirklich produzieren musst",
+        "punkte": [
+          "Für B1 reicht die **einfache Variante mit dass** + Indikativ: _Sie hat gesagt, **dass** sie später **kommt**._",
+          "Das ist korrekt, natürlich und wird nicht abgewertet.",
+          "Passe die **Pronomen und Zeitangaben** an: _„Ich komme morgen.“_ → _Er sagte, **dass er am nächsten Tag kommt**._"
+        ]
+      },
+      {
+        "t": "regel",
+        "h": "Vergangenheit in der indirekten Rede",
+        "punkte": [
+          "Immer **habe / sei + Partizip II** — egal, welche Vergangenheit im Original stand.",
+          "_„Ich war krank.“ / „Ich bin krank gewesen.“_ → _Er sagte, er **sei** krank **gewesen**._",
+          "_„Ich habe nichts gesagt.“_ → _Er behauptete, er **habe** nichts **gesagt**._"
+        ]
+      }
+    ],
+    "en": "This is a recognition skill, not a production skill. Newspapers in Lesen Teil 2 use it constantly — 'er habe' signals a reported claim, not a fact.",
+    "fallen": [
+      "*er **habe*** ≠ *er hat*. Der Konjunktiv I markiert: **das behauptet jemand**, der Autor macht es sich nicht zu eigen.",
+      "In der Prüfung verlangt niemand von dir aktiven Konjunktiv I. Nutze **dass** + Indikativ und konzentriere dich auf die Pronomen."
+    ],
+    "pruefung": "Lesen Teil 2 (Zeitungsartikel) — hier entscheidet das Erkennen darüber, ob du eine Aussage dem Autor oder einer zitierten Person zuordnest. Genau darauf zielen die Distraktoren.",
+    "ue": [
+      {
+        "t": "mc",
+        "f": "Was bedeutet: „Der Minister sagte, er habe von nichts gewusst.“?",
+        "o": [
+          "Der Autor bestätigt: Der Minister wusste nichts.",
+          "Der Minister behauptet das — der Autor sagt nicht, ob es stimmt."
+        ],
+        "a": 1,
+        "w": "Konjunktiv I markiert eine **wiedergegebene Behauptung**. Das ist in Lesen Teil 2 prüfungsrelevant."
+      },
+      {
+        "t": "luecke",
+        "f": "Direkt: „Ich bin müde.“ → Indirekt: Er sagt, er ___ müde. (Konjunktiv I)",
+        "a": [
+          "sei"
+        ],
+        "w": "*ist* → **sei**."
+      },
+      {
+        "t": "luecke",
+        "f": "Direkt: „Ich kann nicht kommen.“ → Sie sagt, sie ___ nicht kommen.",
+        "a": [
+          "könne"
+        ],
+        "w": "*kann* → **könne**."
+      },
+      {
+        "t": "mc",
+        "f": "Formuliere für die Prüfung (Schreiben) am sichersten:",
+        "o": [
+          "Sie sagte, sie komme später.",
+          "Sie hat gesagt, dass sie später kommt."
+        ],
+        "a": 1,
+        "w": "Beides ist korrekt — aber **dass + Indikativ** ist die natürliche B1-Variante und fehleranfälliger ist die andere."
+      },
+      {
+        "t": "mc",
+        "f": "„Sie sagten, sie ___ keine Zeit.“ Welche Form?",
+        "o": [
+          "haben",
+          "hätten",
+          "habe"
+        ],
+        "a": 1,
+        "w": "Konjunktiv I wäre *haben* — identisch mit dem Indikativ. Also weicht man auf Konjunktiv II aus: **hätten**."
+      },
+      {
+        "t": "luecke",
+        "f": "Direkt: „Ich habe nichts gesagt.“ → Er behauptete, er ___ nichts gesagt.",
+        "a": [
+          "habe"
+        ],
+        "w": "Vergangenheit in der indirekten Rede: **habe** + Partizip II."
+      }
+    ]
+  },
+  {
+    "id": "futur",
+    "tier": 3,
+    "n": "20",
+    "titel": "Futur I",
+    "unter": "werden + Infinitiv",
+    "kern": "Für Zukunft brauchst du meistens gar kein Futur — Präsens plus Zeitangabe reicht.",
+    "bloecke": [
+      {
+        "t": "regel",
+        "h": "Bildung",
+        "punkte": [
+          "**werden** (konjugiert) + **Infinitiv** am Ende.",
+          "_Ich **werde** morgen **anrufen**._ / _Sie **wird** bald **umziehen**._",
+          "*werden*: ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden."
+        ]
+      },
+      {
+        "t": "tabelle",
+        "h": "Wann benutzt man was?",
+        "kopf": [
+          "Bedeutung",
+          "Form",
+          "Beispiel"
+        ],
+        "zeilen": [
+          [
+            "Zukunft mit Zeitangabe",
+            "**Präsens** (Standard!)",
+            "Morgen fahre ich nach Berlin."
+          ],
+          [
+            "Vorhersage / Prognose",
+            "Futur I",
+            "Es wird morgen regnen."
+          ],
+          [
+            "Versprechen / feste Absicht",
+            "Futur I",
+            "Ich werde dich nicht enttäuschen."
+          ],
+          [
+            "Vermutung über die Gegenwart",
+            "Futur I + wohl",
+            "Er wird wohl im Stau stehen."
+          ]
+        ],
+        "hinweis": "Im Alltag benutzen Deutsche für die Zukunft fast immer das Präsens. Futur I klingt formeller oder betont."
+      },
+      {
+        "t": "regel",
+        "h": "Vorsicht: werden hat drei Jobs",
+        "punkte": [
+          "**Futur:** _Ich **werde** morgen **kommen**._ (werden + Infinitiv)",
+          "**Passiv:** _Das Auto **wird repariert**._ (werden + Partizip II)",
+          "**Vollverb (= to become):** _Er **wird** Arzt._ / _Es **wird** kalt._",
+          "Am Verb am Satzende erkennst du, welcher Fall vorliegt: Infinitiv → Futur, Partizip → Passiv, nichts → Vollverb."
+        ]
+      }
+    ],
+    "en": "German mostly does the future with the present tense. Futur I earns its keep for predictions, promises and speculation — and for telling werden's three jobs apart.",
+    "fallen": [
+      "Verwechsle **Futur** (*wird kommen*) nicht mit **Passiv** (*wird repariert*). Der Unterschied steckt im letzten Wort: Infinitiv oder Partizip II.",
+      "Perfekt von *werden* als Vollverb: _Er **ist** Arzt **geworden**._ — im Passiv dagegen: _Es **ist** repariert **worden**._"
+    ],
+    "pruefung": "Selten direkt geprüft. Wichtig ist, *werden* im Text richtig zuzuordnen — sonst liest du ein Passiv als Zukunft.",
+    "ue": [
+      {
+        "t": "mc",
+        "f": "Welcher Satz steht im **Passiv**?",
+        "o": [
+          "Das Auto wird repariert.",
+          "Das Auto wird fahren.",
+          "Er wird Mechaniker."
+        ],
+        "a": 0,
+        "w": "*repariert* ist ein **Partizip II** → Passiv. *fahren* wäre Infinitiv → Futur."
+      },
+      {
+        "t": "luecke",
+        "f": "Es ___ morgen wahrscheinlich regnen. (Futur)",
+        "a": [
+          "wird"
+        ],
+        "w": "Vorhersage → Futur I: **wird** + Infinitiv."
+      },
+      {
+        "t": "mc",
+        "f": "Wie sagt man Zukunft im Alltag am natürlichsten?",
+        "o": [
+          "Ich werde morgen nach Berlin fahren.",
+          "Morgen fahre ich nach Berlin."
+        ],
+        "a": 1,
+        "w": "Mit Zeitangabe reicht das **Präsens** — so sprechen Deutsche tatsächlich."
+      },
+      {
+        "t": "mc",
+        "f": "„Meine Schwester wird Ärztin.“ Was für ein *werden* ist das?",
+        "o": [
+          "Futur",
+          "Passiv",
+          "Vollverb (= to become)"
+        ],
+        "a": 2,
+        "w": "Kein Infinitiv, kein Partizip am Ende → **Vollverb**: sie wird Ärztin."
+      },
+      {
+        "t": "luecke",
+        "f": "Keine Sorge, ich ___ dich nicht enttäuschen. (Versprechen)",
+        "a": [
+          "werde"
+        ],
+        "w": "Festes Versprechen → Futur I: **werde**."
+      },
+      {
+        "t": "satzbau",
+        "f": "Bau den Futursatz:",
+        "chips": [
+          "ich",
+          "werde",
+          "dich",
+          "morgen",
+          "anrufen"
+        ],
+        "a": "ich werde dich morgen anrufen",
+        "w": "*werde* auf Position 2, Infinitiv ganz ans Ende."
+      }
+    ]
+  }
+]
